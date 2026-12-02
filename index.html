@@ -53,6 +53,17 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mute{color:var(--mute);font-size:14px}
 .pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:light-dark(#fbe3cf,#3a2416);color:light-dark(#8a3d00,#f6b47f);white-space:nowrap}
 a{color:var(--orange)}
+.wide{grid-column:1/-1}
+.qlist{display:grid;gap:14px;margin-top:8px}
+.q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.qh{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
+.qh b{font:700 22px/1.1 "Barlow Condensed",sans-serif}
+.qh span{color:var(--mute);font-size:14px;white-space:nowrap}
+.q p{margin:8px 0}
+.opts{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:6px}
+.opts li{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.opts li.ok{border-color:#2e9d6b;background:light-dark(#e8f6ef,#10301f);font-weight:600}
+.ans{margin-top:8px;font-size:15px}.ans b{color:light-dark(#1f7a50,#6fd3a3)}
 .find{margin:4px 0 16px}.find label{font-weight:600;font-size:14px}
 .findrow{display:flex;gap:8px;margin-top:6px}
 .findrow input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
@@ -108,12 +119,10 @@ footer{color:var(--mute);font-size:14px}
 
 <section class="band" style="padding-top:0">
  <div class="wrap grid">
-  <div class="card">
-   <h2>Quiz log</h2>
-   <table class="stack" id="log">
-    <thead><tr><th>Day</th><th>Date</th><th>Scenario</th><th>Answer</th></tr></thead>
-    <tbody></tbody>
-   </table>
+  <div class="card wide">
+   <h2>All quizzes</h2>
+   <p class="mute">Every scenario so far. Answers appear here the day after each quiz, when they're revealed on LinkedIn.</p>
+   <div id="log" class="qlist"></div>
   </div>
   <div class="card">
    <h2>Recognition</h2>
@@ -155,7 +164,12 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
  findForm.addEventListener('submit',e=>{e.preventDefault();lookup()});
  q.addEventListener('input',()=>{if(!q.value)lookup()});
  document.getElementById('standnote').textContent=ps.length?ps.length+' players so far.':'No scores yet. Be the first on the board.';
- document.querySelector('#log tbody').innerHTML=[...D.quizzes].reverse().map(q=>`<tr><td>${esc(q.day)}</td><td style="white-space:nowrap">${esc(q.date)}</td><td>${esc(q.scenario)}</td><td>${q.answer?esc(q.answer):'<span class="pill">Revealed tomorrow</span>'}</td></tr>`).join('');
+ document.getElementById('log').innerHTML=[...D.quizzes].reverse().map(q=>{
+  const key=(q.answer||'').trim().slice(0,1).toUpperCase();
+  const opts=(q.options||[]).map(o=>`<li class="${key&&o.trim().toUpperCase().startsWith(key)?'ok':''}">${esc(o)}</li>`).join('');
+  const ans=q.answer?`<div class="ans"><b>Answer: ${esc(q.answer)}</b>${q.explanation?' &middot; '+esc(q.explanation):''}</div>`:'<div class="ans"><span class="pill">Answer revealed tomorrow</span></div>';
+  const link=q.post?` <a href="${esc(q.post)}">${q.answer?'See the post':'Answer on LinkedIn'}</a>`:'';
+  return `<article class="q"><div class="qh"><b>Day ${esc(q.day)}: ${esc(q.title||'')}</b><span>${esc(q.date)}</span></div><p>${esc(q.question||q.scenario||'')}</p>${opts?`<ul class="opts">${opts}</ul>`:''}${ans}<p class="mute">${q.answer?'':'Still open.'}${link}</p></article>`}).join('');
 }).catch(()=>{document.getElementById('lanes').innerHTML='<div class="empty"><b>Scores are loading</b><span>Refresh in a moment.</span></div>'});
 </script>
 </body>

@@ -5,8 +5,17 @@
   {
    "day": 1,
    "date": "Dec 2",
-   "scenario": "Customer order line won't allocate, stock is on the shelf",
-   "answer": ""
+   "title": "Order won't allocate",
+   "question": "A customer order line won't allocate. The stock is physically on the shelf, and MMS002 shows it on hand. Which program do you open first to check the balance ID and its status?",
+   "options": [
+    "A) CRS610",
+    "B) PPS200",
+    "C) MMS060",
+    "D) OIS100"
+   ],
+   "answer": "",
+   "explanation": "",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7533979260831588352/"
   }
  ]
 }
