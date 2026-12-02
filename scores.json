@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-02",
+ "players": [],
+ "quizzes": [
+  {
+   "day": 1,
+   "date": "Dec 2",
+   "scenario": "Customer order line won't allocate, stock is on the shelf",
+   "answer": ""
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M3IOX Quiz Leaderboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly scoreboard for ERP, warehouse and teacher pros, plain and quick to scan
+   IDEA: a warehouse dock departure board, each player a "bay" with points as the load
+   PICTURE: a big lit board with the top 3 lanes and point bars, empty state before day 2
+   COLOUR and TYPE: M3IOX navy field, white board, orange accent; Barlow Condensed board digits + Inter
+   LAYOUT: board first, full width; then standings table, how points work, prizes, quiz log */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f5f9,#0b1630);--ink:light-dark(#0f1b33,#e8edf7);--mute:light-dark(#55627a,#9aa7c0);
+ --navy:#1f3864;--navy2:#162a4d;--orange:#f47c20;--line:light-dark(#dde3ee,#22345a);--card:light-dark(#fff,#111f3f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:32px;margin-bottom:14px}
+.hero{background:var(--navy);color:#fff}
+.hero p{color:#c9d4ea;max-width:62ch;margin:10px 0 0}
+.hero .tag{color:var(--orange);font-weight:600}
+.board{margin-top:clamp(22px,3vw,36px);background:var(--navy2);border-radius:14px;padding:clamp(14px,2.4vw,26px);box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#8fa3c8;font-size:13px;padding:0 4px 10px;border-bottom:1px solid #2a4170}
+.lane{display:grid;grid-template-columns:54px minmax(0,1fr) 88px;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid #22385f}
+.lane:last-child{border-bottom:0}
+.rank{font:700 40px/1 "Barlow Condensed",sans-serif;color:var(--orange);text-align:center}
+.who{font-weight:600;font-size:18px;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{height:12px;border-radius:6px;background:#22385f;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#f47c20,#ffb36b);border-radius:6px;transform-origin:left;animation:grow .9s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.bar i{animation:none}}
+.pts{font:700 clamp(30px,4vw,44px)/1 "Barlow Condensed",sans-serif;color:#fff;text-align:right;white-space:nowrap}
+.pts small{font-size:15px;color:#8fa3c8;margin-left:3px}
+.empty{color:#c9d4ea;padding:26px 6px;display:grid;gap:6px}
+.empty b{font:700 30px/1.1 "Barlow Condensed",sans-serif;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:500;font-size:13px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rules li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:baseline}
+.rules b{font:700 30px/1 "Barlow Condensed",sans-serif;color:var(--orange);text-align:right}
+.mute{color:var(--mute);font-size:14px}
+.pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:light-dark(#fde6d3,#3a2a1c);color:light-dark(#8a3d00,#ffbf88);white-space:nowrap}
+a{color:var(--orange)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}
+ .lane{grid-template-columns:40px minmax(0,1fr) 64px;gap:10px}.rank{font-size:30px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band hero">
+ <div class="wrap">
+  <h1>M3IOX Quiz Leaderboard</h1>
+  <p>Daily ERP, warehouse and classroom scenarios on LinkedIn at about 1 PM Central. Answer in the comments, earn points, and the top player on December 31 becomes <span class="tag">M3IOX Quiz Champion 2026</span>.</p>
+  <div class="board" aria-label="Top players">
+   <div class="bhead"><span>Top players</span><span id="updated"></span></div>
+   <div id="lanes"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid">
+  <div class="card">
+   <h2>Full standings</h2>
+   <table class="stack" id="standings">
+    <thead><tr><th>Rank</th><th>Player</th><th class="n">Correct</th><th class="n">Firsts</th><th class="n">Points</th></tr></thead>
+    <tbody></tbody>
+   </table>
+   <p class="mute" id="standnote"></p>
+  </div>
+  <div class="card">
+   <h2>How points work</h2>
+   <ul class="rules">
+    <li><b>3</b><span>First correct answer in the comments</span></li>
+    <li><b>1</b><span>Any other correct answer</span></li>
+    <li><b>+1</b><span>Bonus when your comment explains why your answer is right</span></li>
+   </ul>
+   <p class="mute">Opinion scenarios have no single right answer, so every thoughtful reply gets 1 point. Answers count until the next quiz goes live. One scored answer per person per quiz.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap grid">
+  <div class="card">
+   <h2>Quiz log</h2>
+   <table class="stack" id="log">
+    <thead><tr><th>Day</th><th>Date</th><th>Scenario</th><th>Answer</th></tr></thead>
+    <tbody></tbody>
+   </table>
+  </div>
+  <div class="card">
+   <h2>Recognition</h2>
+   <ul class="rules">
+    <li><b>Daily</b><span>Each quiz opens with yesterday's answer and a shout-out to who got it first.</span></li>
+    <li><b>Sat</b><span>Saturday's quiz shows the top 5 on LinkedIn.</span></li>
+    <li><b>Dec 31</b><span>The leader is named M3IOX Quiz Champion 2026.</span></li>
+   </ul>
+   <p class="mute">Follow <a href="https://www.linkedin.com/company/m3iox-llc/">M3IOX on LinkedIn</a> to catch each quiz. Questions: contact@m3iox.com</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Run by M3IOX LLC, Houston, Texas. Scores are checked by hand from public LinkedIn comments.</div></footer>
+
+
+<script>
+fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const ps=[...D.players].sort((a,b)=>b.points-a.points||b.firsts-a.firsts||a.name.localeCompare(b.name));
+ const [y,m,d]=D.updated.split('-').map(Number);
+ document.getElementById('updated').textContent='Updated '+new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+ const lanes=document.getElementById('lanes');
+ if(!ps.length){
+  lanes.innerHTML='<div class="empty"><b>Scores start tomorrow</b><span>Day 1\'s scenario is live on LinkedIn now. The first points go up when the answer is revealed on December 3.</span></div>';
+ }else{
+  const top=ps[0].points||1;
+  lanes.innerHTML=ps.slice(0,3).map((p,i)=>`<div class="lane"><div class="rank">${i+1}</div><div><div class="who">${esc(p.name)}</div><div class="bar"><i style="width:${Math.max(6,Math.round(p.points/top*100))}%"></i></div></div><div class="pts">${esc(p.points)}<small>pts</small></div></div>`).join('');
+ }
+ const tb=document.querySelector('#standings tbody');
+ tb.innerHTML=ps.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.name)}</td><td class="n">${esc(p.correct)}</td><td class="n">${esc(p.firsts)}</td><td class="n"><b>${esc(p.points)}</b></td></tr>`).join('');
+ document.getElementById('standnote').textContent=ps.length?ps.length+' players so far.':'No scores yet. Be the first on the board.';
+ document.querySelector('#log tbody').innerHTML=[...D.quizzes].reverse().map(q=>`<tr><td>${esc(q.day)}</td><td>${esc(q.date)}</td><td>${esc(q.scenario)}</td><td>${q.answer?esc(q.answer):'<span class="pill">Revealed tomorrow</span>'}</td></tr>`).join('');
+}).catch(()=>{document.getElementById('lanes').innerHTML='<div class="empty"><b>Scores are loading</b><span>Refresh in a moment.</span></div>'});
+</script>
+</body>
+</html>
