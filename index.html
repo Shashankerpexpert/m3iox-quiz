@@ -46,8 +46,8 @@ th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
 th{color:var(--mute);font-weight:500;font-size:13px}
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .rules{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.rules li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:baseline}
-.rules b{font:700 30px/1 "Barlow Condensed",sans-serif;color:var(--orange);text-align:right}
+.rules li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:baseline}
+.rules b{font:700 30px/1 "Barlow Condensed",sans-serif;color:var(--orange);text-align:right;white-space:nowrap}
 .mute{color:var(--mute);font-size:14px}
 .pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:light-dark(#fbe3cf,#3a2416);color:light-dark(#8a3d00,#f6b47f);white-space:nowrap}
 a{color:var(--orange)}
@@ -131,7 +131,7 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
  const tb=document.querySelector('#standings tbody');
  tb.innerHTML=ps.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.name)}</td><td class="n">${esc(p.correct)}</td><td class="n">${esc(p.firsts)}</td><td class="n"><b>${esc(p.points)}</b></td></tr>`).join('');
  document.getElementById('standnote').textContent=ps.length?ps.length+' players so far.':'No scores yet. Be the first on the board.';
- document.querySelector('#log tbody').innerHTML=[...D.quizzes].reverse().map(q=>`<tr><td>${esc(q.day)}</td><td>${esc(q.date)}</td><td>${esc(q.scenario)}</td><td>${q.answer?esc(q.answer):'<span class="pill">Revealed tomorrow</span>'}</td></tr>`).join('');
+ document.querySelector('#log tbody').innerHTML=[...D.quizzes].reverse().map(q=>`<tr><td>${esc(q.day)}</td><td style="white-space:nowrap">${esc(q.date)}</td><td>${esc(q.scenario)}</td><td>${q.answer?esc(q.answer):'<span class="pill">Revealed tomorrow</span>'}</td></tr>`).join('');
 }).catch(()=>{document.getElementById('lanes').innerHTML='<div class="empty"><b>Scores are loading</b><span>Refresh in a moment.</span></div>'});
 </script>
 </body>
