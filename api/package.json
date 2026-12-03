@@ -1,0 +1,9 @@
+{
+  "name": "m3iox-quiz-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stores M3IOX ERP quiz answers. No dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

@@ -1,9 +1,6 @@
-"""Score the quiz from the Google Form answers and rebuild the players list.
-
-scores.json holds:
-  "form":          link people press to lock in an answer
-  "responses_csv": the form's response sheet, published to the web as CSV
-Each form row: Timestamp, name (as on LinkedIn), quiz day, answer letter, why.
+"""Score the quiz from the answers people lock in on the leaderboard page and
+rebuild the players list. scores.json "answers_api" points at the quiz API
+(api/server.js), whose /answers only returns answers for closed quizzes.
 
 Rules (same as the page):
   - only quizzes whose answer has been revealed are scored
@@ -15,8 +12,6 @@ Rules (same as the page):
   - one scored answer per person per quiz (their first)
 Players are rebuilt from scratch on every run, so running it twice is safe.
 """
-import csv
-import io
 import json
 import re
 import sys
@@ -31,54 +26,21 @@ TZ = ZoneInfo("America/Chicago")
 DAY1 = datetime(2026, 12, 2, 13, 0, tzinfo=TZ)
 
 
-def col(headers, *words):
-    for i, h in enumerate(headers):
-        if any(w in h.lower() for w in words):
-            return i
-    return None
-
-
-def parse_ts(s):
-    s = s.strip()
-    for fmt in ("%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%m/%d/%Y %H:%M"):
-        try:
-            return datetime.strptime(s, fmt).replace(tzinfo=TZ)
-        except ValueError:
-            pass
-    return None
-
-
 def norm(name):
     return re.sub(r"\s+", " ", name).strip().lower()
 
 
 def main():
     data = json.loads(SCORES.read_text(encoding="utf-8"))
-    url = data.get("responses_csv", "").strip()
-    if not url:
-        print("No responses_csv set yet; nothing to score.")
+    api = data.get("answers_api", "").strip()
+    if not api:
+        print("No answers_api set yet; nothing to score.")
         return
-    with urllib.request.urlopen(url, timeout=60) as r:
-        rows = list(csv.reader(io.StringIO(r.read().decode("utf-8-sig"))))
-    if not rows:
-        print("Response sheet is empty.")
-        return
-    head, rows = rows[0], rows[1:]
-    c_ts, c_name = col(head, "timestamp"), col(head, "name")
-    c_day, c_ans, c_why = col(head, "day", "quiz"), col(head, "answer", "letter"), col(head, "why", "explain")
-    if None in (c_ts, c_name, c_day, c_ans):
-        sys.exit(f"Could not find the expected columns in: {head}")
-
     entries = []
-    for r in rows:
-        r += [""] * (len(head) - len(r))
-        ts, name = parse_ts(r[c_ts]), r[c_name].strip()
-        m = re.search(r"\d+", r[c_day])
-        if not (ts and name and m):
-            continue
-        letter = (re.search(r"[A-Da-d]", r[c_ans]) or [""])[0].upper()
-        why = r[c_why].strip() if c_why is not None else ""
-        entries.append((ts, int(m.group()), name, letter, why))
+    with urllib.request.urlopen(api.rstrip("/") + "/answers", timeout=60) as r:
+        for x in json.loads(r.read().decode())["answers"]:
+            ts = datetime.fromisoformat(x["ts"].replace("Z", "+00:00")).astimezone(TZ)
+            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", "")))
     entries.sort()
 
     players = {}

@@ -72,7 +72,7 @@ a{color:var(--orange)}
 .opts{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:6px}
 .opts li{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
 .opts li.ok{border-color:#2e9d6b;background:light-dark(#e8f6ef,#10301f);font-weight:600}
-.ans{margin-top:8px;font-size:15px}.lock{display:inline-block;margin-top:10px;padding:8px 16px;border-radius:999px;background:#fd803f;color:#fff;font-weight:600;text-decoration:none}.lock:hover{background:#e86a28}.ans b{color:light-dark(#1f7a50,#6fd3a3)}
+.ans{margin-top:8px;font-size:15px}.lockf{margin-top:12px;padding:14px;border-radius:12px;background:light-dark(#fff4ec,#2a1d14);display:grid;gap:8px}.lockf input[name=name],.lockf textarea{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid light-dark(#e2c9b6,#5a4030);background:light-dark(#fff,#1a120c);color:inherit}.letters{display:flex;gap:8px}.letters label{cursor:pointer}.letters input{position:absolute;opacity:0}.letters span{display:inline-grid;place-items:center;width:44px;height:40px;border-radius:8px;border:2px solid #fd803f;font-weight:700;color:#c25a1c}.letters input:checked+span{background:#fd803f;color:#fff}.letters input:focus-visible+span{outline:2px solid #006a8e}.lockf button{justify-self:start;padding:9px 18px;border:0;border-radius:999px;background:#fd803f;color:#fff;font:inherit;font-weight:600;cursor:pointer}.lockf button:disabled{opacity:.6}.lockf .msg{margin:0;font-size:14px}.ans b{color:light-dark(#1f7a50,#6fd3a3)}
 .find{margin:4px 0 16px}.find label{font-weight:600;font-size:14px}
 .findrow{display:flex;gap:8px;margin-top:6px}
 .findrow input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
@@ -121,7 +121,7 @@ footer{color:var(--mute);font-size:14px}
     <li><b>1</b><span>Any other correct answer</span></li>
     <li><b>+1</b><span>Bonus when you explain why your answer is right</span></li>
    </ul>
-   <p class="mute">Opinion scenarios have no single right answer, so every thoughtful reply gets 1 point. Comment on the LinkedIn post, then press <b>Lock in your answer</b> on the quiz below so it counts. Use the name on your LinkedIn profile. Answers count until the next quiz goes live, and only your first locked-in answer per quiz is scored.</p>
+   <p class="mute">Opinion scenarios have no single right answer, so every thoughtful reply gets 1 point. Comment on the LinkedIn post, then lock in your letter on the quiz below so it counts. Use the name on your LinkedIn profile. Answers count until the next quiz goes live, and only your first locked-in answer per quiz is scored.</p>
   </div>
  </div>
 </section>
@@ -173,14 +173,33 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
  findForm.addEventListener('submit',e=>{e.preventDefault();lookup()});
  q.addEventListener('input',()=>{if(!q.value)lookup()});
  document.getElementById('standnote').textContent=ps.length?ps.length+' players so far.':'No scores yet. Be the first on the board.';
+ window.__QUIZ_API__=D.answers_api||'';
  document.getElementById('log').innerHTML=[...D.quizzes].reverse().map(q=>{
   const key=(q.answer||'').trim().slice(0,1).toUpperCase();
   const opts=(q.options||[]).map(o=>`<li class="${key&&o.trim().toUpperCase().startsWith(key)?'ok':''}">${esc(o)}</li>`).join('');
   const ans=q.answer?`<div class="ans"><b>Answer: ${esc(q.answer)}</b>${q.explanation?' &middot; '+esc(q.explanation):''}</div>`:'<div class="ans"><span class="pill">Answer revealed tomorrow</span></div>';
-  const lock=(!q.answer&&D.form)?`<a class="lock" href="${esc(D.form)}" target="_blank" rel="noopener">Lock in your answer for Day ${esc(q.day)}</a>`:'';
+  const lock=(!q.answer&&D.answers_api)?`<form class="lockf" data-day="${esc(q.day)}"><b>Lock in your answer for Day ${esc(q.day)}</b><input name="name" placeholder="Your name, as on LinkedIn" maxlength="80" required><div class="letters">${(q.options&&q.options.length?['A','B','C','D']:[]).map(l=>`<label><input type="radio" name="letter" value="${l}" required><span>${l}</span></label>`).join('')}</div><textarea name="why" rows="2" maxlength="1000" placeholder="${q.options&&q.options.length?'Why? (optional, +1 point)':'Your answer and why'}"></textarea><button type="submit">Lock it in</button><p class="msg" role="status"></p></form>`:'';
   const link=q.post?` <a href="${esc(q.post)}">${q.answer?'See the post':'Answer on LinkedIn'}</a>`:'';
   return `<article class="q"><div class="qh"><b>Day ${esc(q.day)}: ${esc(q.title||'')}</b><span>${esc(q.date)}</span></div><p>${esc(q.question||q.scenario||'')}</p>${opts?`<ul class="opts">${opts}</ul>`:''}${ans}<p class="mute">${q.answer?'':'Still open.'}${link}</p>${lock}</article>`}).join('');
+ try{const n=localStorage.getItem('m3iox_name');if(n)document.querySelectorAll('.lockf input[name=name]').forEach(i=>i.value=n)}catch(_){}
 }).catch(()=>{document.getElementById('lanes').innerHTML='<div class="empty"><b>Scores are loading</b><span>Refresh in a moment.</span></div>'});
+</script>
+
+<script>
+document.addEventListener('submit',async e=>{
+ const f=e.target.closest('.lockf');if(!f)return;e.preventDefault();
+ const msg=f.querySelector('.msg'),btn=f.querySelector('button');
+ const fd=new FormData(f);const name=(fd.get('name')||'').trim();
+ try{localStorage.setItem('m3iox_name',name)}catch(_){}
+ btn.disabled=true;msg.textContent='Saving...';
+ try{
+  const api=window.__QUIZ_API__;
+  const r=await fetch(api.replace(/\/$/,'')+'/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,day:Number(f.dataset.day),letter:fd.get('letter')||'',why:fd.get('why')||''})});
+  const j=await r.json().catch(()=>({}));
+  msg.textContent=j.message||j.error||(r.ok?'Locked in.':'Could not save. Try again.');
+  if(r.ok){f.querySelectorAll('input,textarea,button').forEach(x=>x.disabled=true)}else btn.disabled=false;
+ }catch(_){msg.textContent='Could not reach the server. Try again in a minute.';btn.disabled=false}
+});
 </script>
 </body>
 </html>
