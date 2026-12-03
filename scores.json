@@ -1,21 +1,36 @@
 {
- "updated": "2026-12-02",
- "players": [],
- "quizzes": [
-  {
-   "day": 1,
-   "date": "Dec 2",
-   "title": "Order won't allocate",
-   "question": "A customer order line won't allocate. The stock is physically on the shelf, and MMS002 shows it on hand. Which program do you open first to check the balance ID and its status?",
-   "options": [
-    "A) CRS610",
-    "B) PPS200",
-    "C) MMS060",
-    "D) OIS100"
-   ],
-   "answer": "",
-   "explanation": "",
-   "post": "https://www.linkedin.com/feed/update/urn:li:share:7533979260831588352/"
-  }
- ]
+  "updated": "2026-12-03",
+  "players": [],
+  "quizzes": [
+    {
+      "day": 1,
+      "date": "Dec 2",
+      "title": "Order won't allocate",
+      "question": "A customer order line won't allocate. The stock is physically on the shelf, and MMS002 shows it on hand. Which program do you open first to check the balance ID and its status?",
+      "options": [
+        "A) CRS610",
+        "B) PPS200",
+        "C) MMS060",
+        "D) OIS100"
+      ],
+      "answer": "C) MMS060",
+      "explanation": "MMS060 shows each balance ID with its location and status. A blocked or wrong status is usually why stock on the shelf won't allocate.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7533979260831588352/"
+    },
+    {
+      "day": 2,
+      "date": "Dec 3",
+      "title": "Invoice blocked for payment (SAP)",
+      "question": "A vendor calls asking why they haven't been paid. AP posted their invoice in MIRO last week, but the invoice price came in 4% above the PO price, so SAP blocked it for payment. Purchasing confirms the new price is fine. Which transaction does AP use to review and release that blocked invoice?",
+      "options": [
+        "A) MIGO",
+        "B) MRBR",
+        "C) FB60",
+        "D) ME23N"
+      ],
+      "answer": "",
+      "explanation": "",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534331316016676864/"
+    }
+  ]
 }
