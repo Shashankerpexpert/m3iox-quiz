@@ -72,7 +72,7 @@ a{color:var(--orange)}
 .opts{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:6px}
 .opts li{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
 .opts li.ok{border-color:#2e9d6b;background:light-dark(#e8f6ef,#10301f);font-weight:600}
-.ans{margin-top:8px;font-size:15px}.ans b{color:light-dark(#1f7a50,#6fd3a3)}
+.ans{margin-top:8px;font-size:15px}.lock{display:inline-block;margin-top:10px;padding:8px 16px;border-radius:999px;background:#fd803f;color:#fff;font-weight:600;text-decoration:none}.lock:hover{background:#e86a28}.ans b{color:light-dark(#1f7a50,#6fd3a3)}
 .find{margin:4px 0 16px}.find label{font-weight:600;font-size:14px}
 .findrow{display:flex;gap:8px;margin-top:6px}
 .findrow input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
@@ -117,11 +117,11 @@ footer{color:var(--mute);font-size:14px}
   <div class="card">
    <h2>How points work</h2>
    <ul class="rules">
-    <li><b>3</b><span>First correct answer in the comments</span></li>
+    <li><b>3</b><span>First correct answer locked in</span></li>
     <li><b>1</b><span>Any other correct answer</span></li>
-    <li><b>+1</b><span>Bonus when your comment explains why your answer is right</span></li>
+    <li><b>+1</b><span>Bonus when you explain why your answer is right</span></li>
    </ul>
-   <p class="mute">Opinion scenarios have no single right answer, so every thoughtful reply gets 1 point. Answers count until the next quiz goes live. One scored answer per person per quiz.</p>
+   <p class="mute">Opinion scenarios have no single right answer, so every thoughtful reply gets 1 point. Comment on the LinkedIn post, then press <b>Lock in your answer</b> on the quiz below so it counts. Use the name on your LinkedIn profile. Answers count until the next quiz goes live, and only your first locked-in answer per quiz is scored.</p>
   </div>
  </div>
 </section>
@@ -177,8 +177,9 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
   const key=(q.answer||'').trim().slice(0,1).toUpperCase();
   const opts=(q.options||[]).map(o=>`<li class="${key&&o.trim().toUpperCase().startsWith(key)?'ok':''}">${esc(o)}</li>`).join('');
   const ans=q.answer?`<div class="ans"><b>Answer: ${esc(q.answer)}</b>${q.explanation?' &middot; '+esc(q.explanation):''}</div>`:'<div class="ans"><span class="pill">Answer revealed tomorrow</span></div>';
+  const lock=(!q.answer&&D.form)?`<a class="lock" href="${esc(D.form)}" target="_blank" rel="noopener">Lock in your answer for Day ${esc(q.day)}</a>`:'';
   const link=q.post?` <a href="${esc(q.post)}">${q.answer?'See the post':'Answer on LinkedIn'}</a>`:'';
-  return `<article class="q"><div class="qh"><b>Day ${esc(q.day)}: ${esc(q.title||'')}</b><span>${esc(q.date)}</span></div><p>${esc(q.question||q.scenario||'')}</p>${opts?`<ul class="opts">${opts}</ul>`:''}${ans}<p class="mute">${q.answer?'':'Still open.'}${link}</p></article>`}).join('');
+  return `<article class="q"><div class="qh"><b>Day ${esc(q.day)}: ${esc(q.title||'')}</b><span>${esc(q.date)}</span></div><p>${esc(q.question||q.scenario||'')}</p>${opts?`<ul class="opts">${opts}</ul>`:''}${ans}<p class="mute">${q.answer?'':'Still open.'}${link}</p>${lock}</article>`}).join('');
 }).catch(()=>{document.getElementById('lanes').innerHTML='<div class="empty"><b>Scores are loading</b><span>Refresh in a moment.</span></div>'});
 </script>
 </body>
