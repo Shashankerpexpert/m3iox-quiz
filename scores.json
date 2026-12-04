@@ -28,9 +28,24 @@
         "C) FB60",
         "D) ME23N"
       ],
+      "answer": "B) MRBR",
+      "explanation": "MRBR is SAP's Release Blocked Invoices transaction, where AP reviews invoices blocked for price or quantity variances and releases them for payment.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534331316016676864/"
+    },
+    {
+      "day": 3,
+      "date": "Dec 4",
+      "title": "Short-paid invoice (any ERP)",
+      "question": "A customer's invoice has terms of 2/10 net 30. They pay on day 25 and take the 2% discount anyway, so the payment comes in 2% short. Your AR clerk asks what to do with it.",
+      "options": [
+        "A) Write off the 2% as a discount, it's small",
+        "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
+        "C) Issue a 2% credit memo so the invoice closes",
+        "D) Reject the whole payment and send it back"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534331316016676864/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534693757204549633/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
