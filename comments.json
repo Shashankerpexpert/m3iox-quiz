@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "ts": "2026-12-02T14:04:32-06:00",
+    "name": "Bianca van Tol",
+    "day": 1,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-02T15:16:59-06:00",
+    "name": "William Vaughn",
+    "day": 1,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-02T20:37:03-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 1,
+    "letter": "C",
+    "why": "On-hand in MMS002 is just the total. Allocation works on the balance ID, so MMS060 shows its status. If it isn't status 2, the stock can't be allocated even though it's on the shelf.",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-02T22:34:28-06:00",
+    "name": "Richard Burchfiel",
+    "day": 1,
+    "letter": "C",
+    "why": "Power of deduction - CRS is usually master data and configuration, PPS is purchase orders, MMS is item master and sub categories of item master, OIS is customer order management. The answer would most likely be C.\n\nI’d check the MITBAL table to know lotless on hand inventory, and MITLOC for the specific item lot combination for status to see if it was available for allocation.",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-03T02:01:55-06:00",
+    "name": "Ahmed Ebrahim Mohammed",
+    "day": 1,
+    "letter": "C",
+    "why": "MMS002 only shows the total on hand. MMS060 shows each balance ID and its status, and the order won't allocate unless that status is 2 (approved). Stock in status 1 (under inspection) or 3 (rejected) is the usual culprit.",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-03T05:20:12-06:00",
+    "name": "Guilherme Galhardo",
+    "day": 1,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-03T05:51:51-06:00",
+    "name": "Simran Vishwakarma",
+    "day": 1,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin"
+  },
+  {
+    "ts": "2026-12-03T08:16:37-06:00",
+    "name": "Shraddha Pawan",
+    "day": 1,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin"
+  }
+]
