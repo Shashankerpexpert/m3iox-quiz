@@ -2,18 +2,18 @@
   "updated": "2026-12-05",
   "players": [
     {
+      "name": "Abhishek Agrawal",
+      "points": 6,
+      "correct": 2,
+      "firsts": 1,
+      "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+    },
+    {
       "name": "Bianca van Tol",
       "points": 3,
       "correct": 1,
       "firsts": 1,
       "profile": "https://www.linkedin.com/in/bianca-van-tol-6208b428/"
-    },
-    {
-      "name": "Abhishek Agrawal",
-      "points": 2,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
     },
     {
       "name": "Ahmed Ebrahim Mohammed",
