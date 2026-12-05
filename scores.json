@@ -100,9 +100,24 @@
         "C) Issue a 2% credit memo so the invoice closes",
         "D) Reject the whole payment and send it back"
       ],
+      "answer": "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
+      "explanation": "The 10-day discount window under 2/10 net 30 had passed, so the discount wasn't earned. You still apply the cash and track the gap as a deduction instead of writing it off or crediting it.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534693757204549633/"
+    },
+    {
+      "day": 4,
+      "date": "Dec 5",
+      "title": "New warehouse won't post (Business Central)",
+      "question": "Your company just opened a new warehouse, location code EAST. The first purchase receipt there fails with an error saying the posting setup doesn't exist for Location EAST and Inventory Posting Group RESALE. Purchasing is waiting. Which page do you fix?",
+      "options": [
+        "A) General Posting Setup",
+        "B) Inventory Posting Setup",
+        "C) Item Journal Templates",
+        "D) No. Series"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534693757204549633/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535056100493119488/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
