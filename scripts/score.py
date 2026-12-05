@@ -40,13 +40,18 @@ def main():
     if cfile.exists():
         for x in json.loads(cfile.read_text(encoding="utf-8")):
             ts = datetime.fromisoformat(x["ts"].replace("Z", "+00:00")).astimezone(TZ)
-            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", "")))
+            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", ""), x.get("profile", "")))
     if api:
       with urllib.request.urlopen(api.rstrip("/") + "/answers", timeout=60) as r:
         for x in json.loads(r.read().decode())["answers"]:
             ts = datetime.fromisoformat(x["ts"].replace("Z", "+00:00")).astimezone(TZ)
-            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", "")))
+            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", ""), ""))
     entries.sort()
+
+    profiles = {}
+    for e in entries:
+        if e[5].startswith("https://www.linkedin.com/in/"):
+            profiles.setdefault(norm(e[2]), e[5])
 
     players = {}
     for q in data.get("quizzes", []):
@@ -59,11 +64,13 @@ def main():
         opinion = not q.get("options") or key.lower().startswith("open")
         right = key[:1].upper()
         seen, first_given = set(), False
-        for ts, d, name, letter, why in entries:
+        for ts, d, name, letter, why, _ in entries:
             if d != day or not (opens <= ts < closes) or norm(name) in seen:
                 continue
             seen.add(norm(name))
             p = players.setdefault(norm(name), {"name": name, "points": 0, "correct": 0, "firsts": 0})
+            if profiles.get(norm(name)):
+                p["profile"] = profiles[norm(name)]
             if opinion:
                 if len(why) >= 20:
                     p["points"] += 1
