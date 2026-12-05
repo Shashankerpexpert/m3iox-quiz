@@ -70,5 +70,14 @@
     "why": "",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/shraddha-p-598872190/"
+  },
+  {
+    "ts": "2026-12-05T10:27:37-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 3,
+    "letter": "B",
+    "why": "The customer gets the 2% off only if they pay within 10 days. They paid on day 25, so they lost the discount. Take the payment, keep the missing 2% showing as still owed, and ask the customer to pay it. Don't write it off or issue a credit memo, because that gives them the discount they didn't earn.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
   }
 ]
