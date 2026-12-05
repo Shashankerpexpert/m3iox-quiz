@@ -83,6 +83,7 @@ tr.hit td{background:light-dark(#fff1e6,#2b2016)}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}
  .lane{grid-template-columns:40px minmax(0,1fr) 64px;gap:10px}.rank{font-size:30px}}
+.who a,#standings td a{color:inherit;text-decoration:underline;text-decoration-color:#fd803f;text-underline-offset:3px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -151,6 +152,7 @@ footer{color:var(--mute);font-size:14px}
 <script>
 fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const who=p=>/^https:\/\/www\.linkedin\.com\/in\/[^"<>\s]+$/.test(p.profile||'')?`<a href="${esc(p.profile)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name);
   const ps=[...D.players].sort((a,b)=>b.points-a.points||b.firsts-a.firsts||a.name.localeCompare(b.name));
  const [y,m,d]=D.updated.split('-').map(Number);
  document.getElementById('updated').textContent='Updated '+new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
@@ -159,10 +161,10 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
   lanes.innerHTML='<div class="empty"><b>Scores start tomorrow</b><span>Day 1\'s scenario is live on LinkedIn now. The first points go up when the answer is revealed on December 3.</span></div>';
  }else{
   const top=ps[0].points||1;
-  lanes.innerHTML=ps.slice(0,3).map((p,i)=>`<div class="lane"><div class="rank">${i+1}</div><div><div class="who">${esc(p.name)}</div><div class="bar"><i style="width:${Math.max(6,Math.round(p.points/top*100))}%"></i></div></div><div class="pts">${esc(p.points)}<small>pts</small></div></div>`).join('');
+  lanes.innerHTML=ps.slice(0,3).map((p,i)=>`<div class="lane"><div class="rank">${i+1}</div><div><div class="who">${who(p)}</div><div class="bar"><i style="width:${Math.max(6,Math.round(p.points/top*100))}%"></i></div></div><div class="pts">${esc(p.points)}<small>pts</small></div></div>`).join('');
  }
  const tb=document.querySelector('#standings tbody');
- tb.innerHTML=ps.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.name)}</td><td class="n">${esc(p.correct)}</td><td class="n">${esc(p.firsts)}</td><td class="n"><b>${esc(p.points)}</b></td></tr>`).join('');
+ tb.innerHTML=ps.map((p,i)=>`<tr><td>${i+1}</td><td>${who(p)}</td><td class="n">${esc(p.correct)}</td><td class="n">${esc(p.firsts)}</td><td class="n"><b>${esc(p.points)}</b></td></tr>`).join('');
  const findForm=document.getElementById('find'),q=document.getElementById('q'),me=document.getElementById('me');
  const norm=t=>t.toLowerCase().replace(/\s+/g,' ').trim();
  const lookup=()=>{const v=norm(q.value);[...tb.rows].forEach(r=>r.classList.remove('hit'));if(!v){me.textContent='';return}
