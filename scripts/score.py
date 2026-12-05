@@ -33,11 +33,16 @@ def norm(name):
 def main():
     data = json.loads(SCORES.read_text(encoding="utf-8"))
     api = data.get("answers_api", "").strip()
-    if not api:
-        print("No answers_api set yet; nothing to score.")
-        return
     entries = []
-    with urllib.request.urlopen(api.rstrip("/") + "/answers", timeout=60) as r:
+    # Answers read from the LinkedIn quiz comments (comments.json, written by
+    # the daily comment-reading task). Same fields as the API answers.
+    cfile = ROOT / "comments.json"
+    if cfile.exists():
+        for x in json.loads(cfile.read_text(encoding="utf-8")):
+            ts = datetime.fromisoformat(x["ts"].replace("Z", "+00:00")).astimezone(TZ)
+            entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", "")))
+    if api:
+      with urllib.request.urlopen(api.rstrip("/") + "/answers", timeout=60) as r:
         for x in json.loads(r.read().decode())["answers"]:
             ts = datetime.fromisoformat(x["ts"].replace("Z", "+00:00")).astimezone(TZ)
             entries.append((ts, int(x["day"]), x["name"], (x.get("letter") or "")[:1].upper(), x.get("why", "")))
