@@ -115,9 +115,24 @@
         "C) Item Journal Templates",
         "D) No. Series"
       ],
+      "answer": "B) Inventory Posting Setup",
+      "explanation": "In Business Central, every combination of location and inventory posting group needs its own line on the Inventory Posting Setup page, with the inventory accounts filled in, before stock can post to that location.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535056100493119488/"
+    },
+    {
+      "day": 5,
+      "date": "Dec 6",
+      "title": "Month-end close (NetSuite)",
+      "question": "It's the 3rd and finance is closing November. AP has finished, but someone keeps entering vendor bills dated November 30. AR still has a few customer invoices to post into November before the end of the day. On the Period Close Checklist, what do you do right now?",
+      "options": [
+        "A) Lock A/R",
+        "B) Lock A/P",
+        "C) Close the period",
+        "D) Revalue open foreign currency balances"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535056100493119488/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535418477654781952/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
