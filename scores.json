@@ -130,9 +130,24 @@
         "C) Close the period",
         "D) Revalue open foreign currency balances"
       ],
+      "answer": "B) Lock A/P",
+      "explanation": "On NetSuite's Period Close Checklist, Lock A/P stops new payables transactions in that period while AR can keep posting. Closing the period would lock everyone out.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535418477654781952/"
+    },
+    {
+      "day": 6,
+      "date": "Dec 7",
+      "title": "MRP ignores stock on hand (Epicor)",
+      "question": "Part 10-445 shows 500 on hand in your warehouse. Open demand is only 200. But every MRP run keeps suggesting a new purchase order for the full 200. Purchasing is annoyed, and the planner swears the stock is real and good. What's the most likely reason?",
+      "options": [
+        "A) MRP ran with the wrong cutoff date",
+        "B) The 500 are in a bin flagged non-nettable",
+        "C) The part's lead time is too long",
+        "D) The customer orders are firmed"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535418477654781952/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535780897950941185/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
