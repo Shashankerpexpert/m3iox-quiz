@@ -145,9 +145,24 @@
         "C) The part's lead time is too long",
         "D) The customer orders are firmed"
       ],
+      "answer": "B) The 500 are in a bin flagged non-nettable",
+      "explanation": "Epicor MRP ignores non-nettable bins when it nets supply against demand, so it plans as if the stock isn't there.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535780897950941185/"
+    },
+    {
+      "day": 7,
+      "date": "Dec 8",
+      "title": "EDI orders stopped arriving (any ERP)",
+      "question": "Your biggest retail customer sends orders by EDI. Since Friday, none of their 850 purchase orders have turned into sales orders. The customer swears they sent them. Your ERP shows no errors and nothing is stuck in sales. What do you check first?",
+      "options": [
+        "A) Restart the ERP application server",
+        "B) Check the EDI or integration error queue for rejected 850s",
+        "C) Ask the customer to email the POs instead",
+        "D) Have customer service key the orders by hand"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535780897950941185/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536143249498021888/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
