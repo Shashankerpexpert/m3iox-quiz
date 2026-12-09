@@ -79,5 +79,14 @@
     "why": "The customer gets the 2% off only if they pay within 10 days. They paid on day 25, so they lost the discount. Take the payment, keep the missing 2% showing as still owed, and ask the customer to pay it. Don't write it off or issue a credit memo, because that gives them the discount they didn't earn.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-09T10:05:44-06:00",
+    "name": "SignalEDI",
+    "day": 7,
+    "letter": "B",
+    "why": "and it's not even close. Restarting the ERP server for missing 850s is like rebooting your car because the gas station ran out of fuel: dramatic, satisfying, and completely unrelated to the problem. The error queue tells you whether the POs never arrived, arrived mangled, or arrived and got rejected for a bad mapping — check there first, then follow the trail. signaledi.com",
+    "source": "linkedin",
+    "profile": ""
   }
 ]
