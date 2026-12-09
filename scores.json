@@ -160,9 +160,24 @@
         "C) Ask the customer to email the POs instead",
         "D) Have customer service key the orders by hand"
       ],
+      "answer": "B) Check the EDI or integration error queue for rejected 850s",
+      "explanation": "When orders stop arriving with no error in the ERP itself, the usual cause is that the inbound documents failed validation upstream (unknown item, new ship-to, price mismatch) and are sitting in an error queue nobody watches.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536143249498021888/"
+    },
+    {
+      "day": 8,
+      "date": "Dec 9",
+      "title": "Customer return after invoicing (SAP Business One)",
+      "question": "A customer sends back 10 units. They were delivered and invoiced two weeks ago. The units are fine and can go back on the shelf, and the customer should get credit. Which document do you create in SAP Business One?",
+      "options": [
+        "A) Return, based on the delivery",
+        "B) A/R Credit Memo, based on the A/R Invoice",
+        "C) A/R Down Payment Invoice",
+        "D) Inventory Posting"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536143249498021888/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536505634603610112/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
