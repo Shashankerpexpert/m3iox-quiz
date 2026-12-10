@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "players": [
     {
       "name": "Abhishek Agrawal",
@@ -181,9 +181,24 @@
         "C) A/R Down Payment Invoice",
         "D) Inventory Posting"
       ],
+      "answer": "B) A/R Credit Memo based on the A/R Invoice",
+      "explanation": "In SAP Business One, once the goods are invoiced, the credit memo both credits the customer and puts the items back into stock. The Return document is for goods that were delivered but not yet invoiced.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536505634603610112/"
+    },
+    {
+      "day": 9,
+      "date": "Dec 10",
+      "title": "Spot the cutover mistake (any ERP)",
+      "question": "Spot the mistake in this go-live plan. 1. Friday 6 PM: freeze master data changes. 2. Saturday: load open POs and open sales orders. 3. Sunday: load opening inventory balances. 4. Monday 7 AM: users start working in the new ERP. 5. Monday afternoon: reconcile inventory value to the old system. Which step is the problem?",
+      "options": [
+        "A) Step 1",
+        "B) Step 2",
+        "C) Step 5",
+        "D) Nothing, the plan is fine"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536505634603610112/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536868046888505344/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
