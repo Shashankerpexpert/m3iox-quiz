@@ -88,5 +88,14 @@
     "why": "and it's not even close. Restarting the ERP server for missing 850s is like rebooting your car because the gas station ran out of fuel: dramatic, satisfying, and completely unrelated to the problem. The error queue tells you whether the POs never arrived, arrived mangled, or arrived and got rejected for a bad mapping — check there first, then follow the trail. signaledi.com",
     "source": "linkedin",
     "profile": ""
+  },
+  {
+    "ts": "2026-12-09T23:42:08-06:00",
+    "name": "Disha Gaikwad",
+    "day": 8,
+    "letter": "B",
+    "why": "Invoice already posted, so credit has to reverse it.\nReturn alone won't fix the receivables side.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/disha-gaikwad-ba8193321/"
   }
 ]
