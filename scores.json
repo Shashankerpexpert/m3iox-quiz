@@ -203,9 +203,24 @@
         "C) Step 5",
         "D) Nothing, the plan is fine"
       ],
+      "answer": "C) Step 5",
+      "explanation": "Inventory and open-order balances must be reconciled to the old system and signed off before users start transacting, not after. Once people post in the new system, a load error gets mixed in with real activity and is much harder to fix.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536868046888505344/"
+    },
+    {
+      "day": 10,
+      "date": "Dec 11",
+      "title": "Invoices missing from the GL (Oracle Fusion)",
+      "question": "Last week of the month. AP says every supplier invoice for the period is entered and validated in Oracle Fusion Payables, no holds. But the trial balance shows the AP liability account way short. The GL period is open. What's the most likely reason?",
+      "options": [
+        "A) The invoices still need a manager's approval to count",
+        "B) Create Accounting hasn't been run in final mode and transferred to the GL",
+        "C) The GL period has to be closed first",
+        "D) The suppliers' bank accounts aren't set up"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536868046888505344/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537230474004324352/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
