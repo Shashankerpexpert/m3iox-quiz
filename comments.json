@@ -97,5 +97,23 @@
     "why": "Invoice already posted, so credit has to reverse it.\nReturn alone won't fix the receivables side.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/disha-gaikwad-ba8193321/"
+  },
+  {
+    "ts": "2026-12-10T13:15:18-06:00",
+    "name": "Kelly Noto",
+    "day": 9,
+    "letter": "C",
+    "why": "",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-10T22:48:45-06:00",
+    "name": "Jonathan Pepper",
+    "day": 9,
+    "letter": "C",
+    "why": "By Monday afternoon users have been transacting for half a day, so you're reconciling a moving target. Inventory value gets reconciled and signed off on Sunday, before anyone is let in. If it doesn't tie out, that's your no-go trigger.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/jonpepper/"
   }
 ]
