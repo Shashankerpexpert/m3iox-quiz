@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "players": [
     {
       "name": "Abhishek Agrawal",
@@ -218,9 +218,24 @@
         "C) The GL period has to be closed first",
         "D) The suppliers' bank accounts aren't set up"
       ],
+      "answer": "B) Create Accounting hasn't been run in final mode and transferred to the GL",
+      "explanation": "In Oracle Fusion, validated Payables invoices only reach the general ledger after Subledger Accounting creates the final journal entries and transfers them. Validation alone doesn't touch the GL.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537230474004324352/"
+    },
+    {
+      "day": 11,
+      "date": "Dec 12",
+      "title": "Item missing in the new company (Dynamics 365 SCM)",
+      "question": "Your company just set up a second legal entity for a new plant. The product team created a new item in Product information management last week, and it works fine on sales orders in the main company. Someone in the new entity tries to add the same item to a sales order and the system can't find it. What's the first thing you check?",
+      "options": [
+        "A) Whether the product has been released to the new legal entity",
+        "B) Whether a sales price is set up for the item",
+        "C) Whether the warehouse in the new entity is blocked",
+        "D) Whether the customer is on credit hold"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537230474004324352/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537592781280653312/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
