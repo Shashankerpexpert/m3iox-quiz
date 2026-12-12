@@ -29,11 +29,25 @@
       "profile": "https://www.linkedin.com/in/bianca-van-tol-6208b428/"
     },
     {
+      "name": "Kelly Noto",
+      "points": 3,
+      "correct": 1,
+      "firsts": 1,
+      "profile": "https://www.linkedin.com/in/kellynoto/"
+    },
+    {
       "name": "Ahmed Ebrahim Mohammed",
       "points": 2,
       "correct": 1,
       "firsts": 0,
       "profile": "https://www.linkedin.com/in/ahmed9116/"
+    },
+    {
+      "name": "Jonathan Pepper",
+      "points": 2,
+      "correct": 1,
+      "firsts": 0,
+      "profile": "https://www.linkedin.com/in/jonpepper/"
     },
     {
       "name": "Richard Burchfiel",
