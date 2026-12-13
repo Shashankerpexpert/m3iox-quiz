@@ -247,9 +247,24 @@
         "C) Whether the warehouse in the new entity is blocked",
         "D) Whether the customer is on credit hold"
       ],
+      "answer": "A) Whether the product has been released to the new legal entity",
+      "explanation": "In Dynamics 365 Supply Chain Management a product created in Product information management has to be released to each legal entity before it can be used on orders there.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537592781280653312/"
+    },
+    {
+      "day": 12,
+      "date": "Dec 13",
+      "title": "Shipped but no revenue (Infor M3)",
+      "question": "It's the 30th. Your sales manager says a big batch of orders shipped yesterday, but finance doesn't see the revenue. The order lines are all sitting at status 66. What's going on?",
+      "options": [
+        "A) The picking lists were never reported",
+        "B) The lines are delivered but the invoices haven't been created yet",
+        "C) The customer's credit limit blocked them",
+        "D) The orders were shipped from the wrong warehouse"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537592781280653312/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537958573276925953/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
