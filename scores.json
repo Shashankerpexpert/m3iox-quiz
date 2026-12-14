@@ -262,9 +262,24 @@
         "C) The customer's credit limit blocked them",
         "D) The orders were shipped from the wrong warehouse"
       ],
+      "answer": "B) The lines are delivered but the invoices haven't been created yet",
+      "explanation": "In M3, status 66 means delivered; the line only moves to 77 once the invoice is created, and that's when it shows up as revenue.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537958573276925953/"
+    },
+    {
+      "day": 13,
+      "date": "Dec 14",
+      "title": "Machine booked to repairs (any ERP)",
+      "question": "A $48,000 packaging machine arrived December 10 and went into use on the 15th. AP posted the supplier invoice straight to the repairs and maintenance expense account. Your capitalization threshold is $5,000. The controller spots it during the year-end review. What's the right fix?",
+      "options": [
+        "A) Leave it, it's the same fiscal year either way",
+        "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
+        "C) Reverse the invoice and ask the supplier to rebill in January",
+        "D) Move it to prepaid expenses"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537958573276925953/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538319365176451072/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
