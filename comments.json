@@ -115,5 +115,14 @@
     "why": "By Monday afternoon users have been transacting for half a day, so you're reconciling a moving target. Inventory value gets reconciled and signed off on Sunday, before anyone is let in. If it doesn't tie out, that's your no-go trigger.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/jonpepper/"
+  },
+  {
+    "ts": "2026-12-13T19:55:37-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 12,
+    "letter": "B",
+    "why": "Status 66 is delivered, but invoicing is not done yet. Run the invoice batch in OIS180, then the lines go to 77 and finance sees the revenue.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
   }
 ]
