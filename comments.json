@@ -124,5 +124,14 @@
     "why": "Status 66 is delivered, but invoicing is not done yet. Run the invoice batch in OIS180, then the lines go to 77 and finance sees the revenue.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-14T17:03:09-06:00",
+    "name": "Kelly Noto",
+    "day": 13,
+    "letter": "B",
+    "why": "the accounting treatment within the year will allow for the asset recognition and the depreciation to begin. While it could be a prepaid expense, in this case it is above the capitalization threshold.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
   }
 ]
