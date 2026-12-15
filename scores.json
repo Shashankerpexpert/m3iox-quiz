@@ -283,9 +283,24 @@
         "C) Reverse the invoice and ask the supplier to rebill in January",
         "D) Move it to prepaid expenses"
       ],
+      "answer": "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
+      "explanation": "It's above the capitalization threshold, so it belongs on the balance sheet, and depreciation starts from when it went into use.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538319365176451072/"
+    },
+    {
+      "day": 14,
+      "date": "Dec 15",
+      "title": "Short pick on a picking list (Infor M3)",
+      "question": "A picker is working a picking list for a customer order. The line says 40 cartons from location A-12. There are only 32 on the shelf. The truck leaves in an hour and the supervisor wants the list closed. What's the right move in M3?",
+      "options": [
+        "A) Report all 40 as picked so the list closes, and sort it out after",
+        "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
+        "C) Delete the order line and re-enter it tomorrow",
+        "D) Change the item's default location and rerun allocation"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538319365176451072/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538684484485951488/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
