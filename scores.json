@@ -298,9 +298,24 @@
         "C) Delete the order line and re-enter it tomorrow",
         "D) Change the item's default location and rerun allocation"
       ],
+      "answer": "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
+      "explanation": "Reporting the full quantity puts phantom stock out the door and the balance goes wrong; the shortfall should follow the order type's backorder rules.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538684484485951488/"
+    },
+    {
+      "day": 15,
+      "date": "Dec 16",
+      "title": "Expired tax exemption (any ERP)",
+      "question": "A long-time customer is set up as tax exempt in your ERP, so no sales tax is charged on their invoices. During a year-end review, someone notices their exemption certificate on file expired in October. They've placed three orders since. Nobody's heard from them about a renewal. What should happen now?",
+      "options": [
+        "A) Nothing, they've always been exempt so it carries over",
+        "B) Start charging tax and update their setup until a valid certificate is on file",
+        "C) Keep them exempt but add a note on the customer record",
+        "D) Credit the three invoices and rebill them next year"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538684484485951488/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539042879399243776/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
