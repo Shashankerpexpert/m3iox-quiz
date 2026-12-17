@@ -313,9 +313,24 @@
         "C) Keep them exempt but add a note on the customer record",
         "D) Credit the three invoices and rebill them next year"
       ],
+      "answer": "B) Start charging tax and update their setup until a valid certificate is on file",
+      "explanation": "The exemption only holds while a valid certificate backs it; without one, the seller is on the hook for the uncollected tax.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539042879399243776/"
+    },
+    {
+      "day": 16,
+      "date": "Dec 17",
+      "title": "Supplier bank change by email (Infor M3)",
+      "question": "It's two days before your year-end payment run. AP gets an email from one of your bigger suppliers: their usual contact, their logo, saying they've changed banks, new account details attached, please update before the next payment. The supplier record in CRS620 still has the old bank. What do you do?",
+      "options": [
+        "A) Update the bank details in M3 right away so the payment isn't late",
+        "B) Reply to the email and ask them to confirm the new account",
+        "C) Call the supplier on the number already on file to confirm, and have a second person approve the change",
+        "D) Put the supplier on hold until next year"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539042879399243776/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539408753075347456/"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
