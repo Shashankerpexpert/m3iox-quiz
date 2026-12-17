@@ -151,5 +151,14 @@
     "why": "Report the 32 actually picked. The other 8 go on backorder and get fulfilled later through a PO, MO or DO (or a stock correction if the count was wrong), then delivered separately.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-16T19:33:58-06:00",
+    "name": "Kelly Noto",
+    "day": 15,
+    "letter": "B",
+    "why": "You should have exempt certificates on file. I would also investigate using 3rd party apps to help manage tax exemption certificates. Often a 3rd party that calculates your sales and use tax has an application that help manage exemption certificates and will send the reminders before the certificate expires.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
   }
 ]
