@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Cargo theft has moved to the dock door.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</guid><pubDate>Sat, 19 Dec 2026 07:47:00 -0600</pubDate><description>Cargo theft has moved to the dock door.
+
+According to Verisk CargoNet, one in four cargo thefts last quarter was a fictitious pickup. A truck shows up in the right colors, the paperwork looks fine, and the load drives away with someone who was never booked. Second-quarter theft losses were put at about $304.6 million, more than double a year earlier.
+
+This week Kayaan AI launched Shield, which locks the pickup until a live selfie matches the verified driver. Other vendors are doing similar things. The fact that &quot;is this actually the driver?&quot; now needs software tells you how good the fakes have become.
+
+What I&#x27;d check in any warehouse before peak ends:
+
+Pickup numbers and appointment times. Who sees them, and are they sitting in shared inboxes?
+
+Last-minute changes. A new driver name, a new truck number, or &quot;my dispatcher changed the trailer&quot; should be confirmed through a number you already have, not the one in the email.
+
+The release step in your WMS. Does someone have to confirm the carrier and driver before the shipment is closed, or does a scan at the door finish it?
+
+Most of this is process, not tools. But your system should make the right check the easy one.
+
+Have you seen a fake pickup attempt at one of your sites?
+
+#CargoTheft #Warehouse #SupplyChain</description></item><item><title>FedEx reported $22.9 billion in revenue for July to September 2026, up from $20.4 billion a year earlier....</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-3-feature-fedex-jul-sep-2026.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-3-feature-fedex-jul-sep-2026.html</guid><pubDate>Fri, 18 Dec 2026 17:27:00 -0600</pubDate><description>FedEx reported $22.9 billion in revenue for July to September 2026, up from $20.4 billion a year earlier. That&#x27;s about 12% more, from continuing operations, now that FedEx Freight has been separated out.
+
+They also moved their fiscal year to end on December 31, so the old December earnings date is gone. The next report is expected in early February.
+
+What drove it, per their release: higher package base yields, more package volume, and ongoing structural cost cuts.
+
+&quot;Higher yields&quot; is worth reading slowly if you&#x27;re a shipper. Yield is what FedEx earns per package. When it goes up, somebody&#x27;s freight bill went up with it. Some of that is price, some is surcharges, some is mix.
+
+So here&#x27;s the practical bit for a mid-size company. Don&#x27;t wait for the carrier&#x27;s annual rate letter to look at what you&#x27;re paying.
+
+Check what you&#x27;re actually paying per package by service and zone, not just the published rate.
+
+Look at how many of your shipments get surcharges like residential delivery or extra size, and whether a different box size would avoid them.
+
+Compare carriers on the lanes you actually ship, not on the national average.
+
+That&#x27;s why carrier rate shopping is built into WMSOX. You see the options side by side when you ship, not three weeks later on the invoice.
+
+Not investment advice, just what the numbers say about shipping costs.
+
+Shippers: what&#x27;s grown faster on your parcel bill this year, base rates or surcharges?
+
+#Logistics #Shipping #FedEx</description></item><item><title>Quiz: Today&#x27;s SAP S/4HANA, for the costing and inventory folks.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-2-game-sap-standard-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-2-game-sap-standard-price-variance.html</guid><pubDate>Fri, 18 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. A bank change that comes in by email gets confirmed by phone on the number you already have, and a second person approves it. That&#x27;s how invoice fraud gets stopped.
+
+Leaderboard right now: Kelly Noto 15, Abhishek Agrawal 10, Disha Gaikwad 4.
+
+Today&#x27;s SAP S/4HANA, for the costing and inventory folks.
+
+A raw material is set up with standard price control (price control S) at $10.00 per kg. A supplier raised prices, so the new purchase order is at $11.50 per kg. You receive 1,000 kg against that PO.
+
+What happens to the valuation?
+
+A) The material&#x27;s standard price updates to $11.50 automatically
+B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account
+C) The goods receipt is blocked until someone changes the standard
+D) The extra $1,500 is posted to the supplier&#x27;s account as a credit
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#SAP #Costing</description></item><item><title>Körber is taking back the part of Infios that builds custom warehouse systems for heavily automated sites....</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-1-korber-infios-global-solutions.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-1-korber-infios-global-solutions.html</guid><pubDate>Fri, 18 Dec 2026 08:08:00 -0600</pubDate><description>Körber is taking back the part of Infios that builds custom warehouse systems for heavily automated sites. The deal was announced this week. The Global Solutions business has about 600 people in Europe and does WMS and warehouse control systems for complex automation.
+
+Infios, which is Körber&#x27;s joint venture with KKR, keeps the product side and says it will focus on being a SaaS software company.
+
+I think that split says something useful for anyone picking a WMS.
+
+There are really two different jobs here.
+
+One is the big, automated DC with conveyors, shuttles and robots, where the WMS and control system are tuned for that one building. That&#x27;s custom work and it needs a team who does nothing else.
+
+The other is the regular warehouse, or ten of them. Racking, forklifts, handhelds, an ERP, maybe an online store. That needs standard software that works on day one and gets updated without a project every time.
+
+A lot of mid-size companies buy for the first job when they have the second. Then they spend two years configuring.
+
+We built WMSOX for the second job, and to work with whatever ERP is already in place.
+
+If you&#x27;ve picked a WMS recently: were you buying for the warehouse you have, or the one you hope to have in five years?
+
+#WMS #WarehouseAutomation #SupplyChain</description></item><item><title>Receiving is where most warehouse errors start. Get it wrong at the dock and every pick after that is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-3-feature-wmsox-vs-netsuite-wms-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-3-feature-wmsox-vs-netsuite-wms-receiving.html</guid><pubDate>Thu, 17 Dec 2026 17:39:00 -0600</pubDate><description>Receiving is where most warehouse errors start. Get it wrong at the dock and every pick after that is working from bad numbers.
+
+So here&#x27;s a fair look at how two systems handle it: NetSuite WMS and WMSOX.
+
+NetSuite WMS: if you run NetSuite, this is the native option. Per NetSuite&#x27;s docs, the WMS mobile app receives purchase orders, transfer orders and customer returns. With Inbound Shipment Management turned on, you can receive a whole inbound shipment covering several POs from the handheld, and there&#x27;s a Receive All option for a full line. It also supports GS1 barcode scanning. One setup note from their docs: inbound shipments need Advanced Bin/Numbered Inventory Management, basic bins aren&#x27;t supported.
+
+Where NetSuite WMS is strong: everything lives in one system. No integration to build, and receipts update the PO and inventory right away.
+
+WMSOX: receiving works the same way whatever ERP you&#x27;re on, through connectors for M3, SyteLine, NetSuite and SAP Business One, plus APIs for the rest. The part people like is photo-to-ASN. If a supplier doesn&#x27;t send an ASN, you snap the packing list and WMSOX builds one, so the team receives against something instead of a blank screen.
+
+Where WMSOX fits: 3PLs and companies with more than one ERP, or suppliers who never send clean ASNs.
+
+Watch out for, either way: receiving only stays accurate if people scan, not type. Train that first.
+
+If you&#x27;re comparing WMS options for a Houston warehouse, DM me and I&#x27;ll show you WMSOX receiving next to what you&#x27;re looking at.
+
+How many of your suppliers actually send a usable ASN, roughly?
+
+#WMS #NetSuite #Warehouse</description></item><item><title>Quiz: Infor M3 today, for the AP and master data folks.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-2-game-m3-supplier-bank-change.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-2-game-m3-supplier-bank-change.html</guid><pubDate>Thu, 17 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. A tax exemption only holds while a valid certificate backs it, so tax gets charged until a new one is on file.
+
+Leaderboard right now: Kelly Noto 11, Abhishek Agrawal 10, Disha Gaikwad 4.
+
+Infor M3 today, for the AP and master data folks.
+
+It&#x27;s two days before your year-end payment run. AP gets an email from one of your bigger suppliers. It&#x27;s their usual contact, their logo, and it says they&#x27;ve changed banks. New account details are attached, please update before the next payment.
+
+The supplier record in CRS620 still has the old bank. What do you do?
+
+A) Update the bank details in M3 right away so the payment isn&#x27;t late
+B) Reply to the email and ask them to confirm the new account
+C) Call the supplier on the number already on file to confirm, and have a second person approve the change
+D) Put the supplier on hold until next year
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #AccountsPayable</description></item><item><title>Arvato&#x27;s UK site at Hams Hall can now pick more than 26,000 orders a day at peak. Before the automation it...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-1-arvato-autostore-peak.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-1-arvato-autostore-peak.html</guid><pubDate>Thu, 17 Dec 2026 07:23:00 -0600</pubDate><description>Arvato&#x27;s UK site at Hams Hall can now pick more than 26,000 orders a day at peak. Before the automation it was 17,000.
+
+That&#x27;s from their update this week. The AutoStore system there is now 119,000 bins and over 203 robots, holding close to 1.2 million units.
+
+Big jump. And most of their customers are fashion brands, which means a lot of small orders and a lot of returns.
+
+What I&#x27;d point out to anyone reading this and thinking &quot;we need robots&quot;:
+
+A system like that only works because the stock data feeding it is right. Every bin has to hold what the system says it holds. If the item master is messy or receiving is sloppy, the robots will bring the wrong bin very quickly.
+
+So before automation, the boring steps still come first. Clean item data. Receiving that&#x27;s confirmed in the system the same day. Cycle counts that actually happen.
+
+Most mid-size warehouses I see around Houston aren&#x27;t ready for 200 robots. They&#x27;re ready for knowing where everything is, in real time, on a screen. That&#x27;s a big part of what we built WMSOX to do, and it&#x27;s also the groundwork if you automate later.
+
+If you&#x27;ve automated a warehouse: what had to be fixed in the data before the equipment would work right?
+
+#WarehouseAutomation #Logistics #Ecommerce</description></item><item><title>A lot of M3 shops have a CloudSuite move penciled in for next year. If that&#x27;s you, the plan probably has a...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-3-feature-m3-cloudsuite-test-list.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-3-feature-m3-cloudsuite-test-list.html</guid><pubDate>Wed, 16 Dec 2026 16:54:00 -0600</pubDate><description>A lot of M3 shops have a CloudSuite move penciled in for next year. If that&#x27;s you, the plan probably has a big box called &quot;testing&quot; and not much inside it.
+
+Here&#x27;s what I&#x27;d put in that box, in roughly the order it tends to bite.
+
+Your modifications. Anything built the old way has to be rebuilt or replaced as an extension in the cloud. Make a full list now, including the &quot;small&quot; ones somebody added in 2014.
+
+Integrations. Every MEC map, every EDI partner, every bank file. Test them with real messages, not three clean samples. The weird invoice from the one customer who sends everything in caps is the one that breaks.
+
+Printing and output. Pick lists, labels, invoices, packing slips. People forget these until the warehouse can&#x27;t print on day one.
+
+Big batch jobs. MRP, invoicing runs, month-end. Run them at full volume and time them.
+
+Roles and security. Users will try things they couldn&#x27;t do before, and some things they could. Test with real user roles, not an admin login.
+
+Month-end close, end to end. Not the steps one by one. The whole thing, with finance doing it.
+
+None of this is glamorous. It&#x27;s just the difference between a quiet go-live and a long first week.
+
+We help M3 teams plan and test CloudSuite moves, and support them after go-live. If yours is coming up, DM me and I&#x27;ll share the checklist we use.
+
+M3 folks who&#x27;ve already moved: what broke first that nobody had on the test plan?
+
+#InforM3 #CloudSuite #ERP</description></item><item><title>Quiz: Today&#x27;s an any-ERP sales tax one.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-2-game-expired-tax-certificate.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-2-game-expired-tax-certificate.html</guid><pubDate>Wed, 16 Dec 2026 13:04:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Report the 32 cartons actually picked and let the other 8 follow the order&#x27;s backorder rules. Reporting 40 sends stock out the door that was never there.
+
+Leaderboard right now: Abhishek Agrawal 8, Kelly Noto 7, Disha Gaikwad 4.
+
+Today&#x27;s an any-ERP sales tax one.
+
+A long-time customer is set up as tax exempt in your ERP, so no sales tax is charged on their invoices. During a year-end review, someone notices their exemption certificate on file expired in October. They&#x27;ve placed three orders since. Nobody&#x27;s heard from them about a renewal.
+
+What should happen now?
+
+A) Nothing, they&#x27;ve always been exempt so it carries over
+B) Start charging tax and update their setup until a valid certificate is on file
+C) Keep them exempt but add a note on the customer record
+D) Credit the three invoices and rebill them next year
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#ERP #SalesTax</description></item></channel></rss>
