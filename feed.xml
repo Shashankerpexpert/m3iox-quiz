@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 quiz, warehouse edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</guid><pubDate>Sat, 19 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. With price control S the stock stays at the $10 standard and the $1,500 goes to price difference.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</guid><pubDate>Sat, 19 Dec 2026 17:41:00 -0600</pubDate><description>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.
+
+Finance owns it. Operations owns parts of it. A partner supports it. The security team watches email, laptops and the network, but nobody on that team really looks at who&#x27;s doing what inside the ERP.
+
+Now add AI to that picture.
+
+An Onapsis survey of US security leaders found 58% of companies had put AI apps or agents into their ERP systems in the last six months. Around 69% said their current defenses can&#x27;t reliably detect AI-based attacks on those systems. And when asked what would make them trust AI in the ERP, stronger access control came out on top.
+
+So the risk isn&#x27;t some new super-hacker. It&#x27;s an agent or integration getting access to an ERP that was already a blind spot.
+
+A few practical things, no matter what ERP you run:
+
+Know which AI tools or integrations touch the ERP today. Write it down.
+
+Give each one its own user, with only the access it needs. No shared admin accounts.
+
+Make sure ERP logs actually go somewhere the security team looks.
+
+Have one person on the business side and one on security who both own this.
+
+We spend a lot of time on this with M3 and other ERPs, because the integrations are where most of the quiet risk is.
+
+Does your security team have eyes inside your ERP, or does it stop at the login screen?
+
+#AISecurity #ERP #Cybersecurity</description></item><item><title>Quiz: Infor M3 quiz, warehouse edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</guid><pubDate>Sat, 19 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. With price control S the stock stays at the $10 standard and the $1,500 goes to price difference.
 
 Leaderboard right now: Kelly Noto 15, Abhishek Agrawal 10, Disha Gaikwad 4.
 
@@ -162,26 +186,4 @@ Most mid-size warehouses I see around Houston aren&#x27;t ready for 200 robots. 
 
 If you&#x27;ve automated a warehouse: what had to be fixed in the data before the equipment would work right?
 
-#WarehouseAutomation #Logistics #Ecommerce</description></item><item><title>A lot of M3 shops have a CloudSuite move penciled in for next year. If that&#x27;s you, the plan probably has a...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-3-feature-m3-cloudsuite-test-list.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-3-feature-m3-cloudsuite-test-list.html</guid><pubDate>Wed, 16 Dec 2026 16:54:00 -0600</pubDate><description>A lot of M3 shops have a CloudSuite move penciled in for next year. If that&#x27;s you, the plan probably has a big box called &quot;testing&quot; and not much inside it.
-
-Here&#x27;s what I&#x27;d put in that box, in roughly the order it tends to bite.
-
-Your modifications. Anything built the old way has to be rebuilt or replaced as an extension in the cloud. Make a full list now, including the &quot;small&quot; ones somebody added in 2014.
-
-Integrations. Every MEC map, every EDI partner, every bank file. Test them with real messages, not three clean samples. The weird invoice from the one customer who sends everything in caps is the one that breaks.
-
-Printing and output. Pick lists, labels, invoices, packing slips. People forget these until the warehouse can&#x27;t print on day one.
-
-Big batch jobs. MRP, invoicing runs, month-end. Run them at full volume and time them.
-
-Roles and security. Users will try things they couldn&#x27;t do before, and some things they could. Test with real user roles, not an admin login.
-
-Month-end close, end to end. Not the steps one by one. The whole thing, with finance doing it.
-
-None of this is glamorous. It&#x27;s just the difference between a quiet go-live and a long first week.
-
-We help M3 teams plan and test CloudSuite moves, and support them after go-live. If yours is coming up, DM me and I&#x27;ll share the checklist we use.
-
-M3 folks who&#x27;ve already moved: what broke first that nobody had on the test plan?
-
-#InforM3 #CloudSuite #ERP</description></item></channel></rss>
+#WarehouseAutomation #Logistics #Ecommerce</description></item></channel></rss>
