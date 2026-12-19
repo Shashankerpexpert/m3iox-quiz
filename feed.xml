@@ -1,4 +1,40 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Cargo theft has moved to the dock door.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</guid><pubDate>Sat, 19 Dec 2026 07:47:00 -0600</pubDate><description>Cargo theft has moved to the dock door.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 quiz, warehouse edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</guid><pubDate>Sat, 19 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. With price control S the stock stays at the $10 standard and the $1,500 goes to price difference.
+
+Leaderboard right now: Kelly Noto 15, Abhishek Agrawal 10, Disha Gaikwad 4.
+
+Infor M3 quiz, warehouse edition.
+
+You&#x27;re running a cycle count on a fast-moving item in M3. The counter reports 92 for one location. On-hand in M3 says 100. The variance is waiting for approval.
+
+While the count was happening, the picking team kept working and reported a couple of pick lists from that same location.
+
+What&#x27;s the right move?
+
+A) Approve the -8 adjustment. The counter physically saw 92
+B) Check what was picked or moved from that location during the count, then recount before approving
+C) Block the item for all orders until year-end
+D) Ignore it. Eight units is under 10%, so it doesn&#x27;t matter
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #Inventory</description></item><item><title>Here&#x27;s what you&#x27;ll find on this page.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-6-company-welcome.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-6-company-welcome.html</guid><pubDate>Sat, 19 Dec 2026 11:41:00 -0600</pubDate><description>Here&#x27;s what you&#x27;ll find on this page.
+
+We&#x27;re M3IOX, a team that works on Infor M3 and other ERPs every day, plus WMSOX, our warehouse system that works with whatever ERP you already run.
+
+A few times a week we&#x27;ll post:
+
+What&#x27;s happening in supply chain and ERP, and what it means for a mid-size business.
+
+A scenario quiz on Infor M3 and other ERPs, with a running leaderboard. People have been sharp on these.
+
+Plain, practical notes on warehouse work, M3 projects, and keeping AI and integrations from becoming a security hole.
+
+If you work in ERP, finance, operations or a warehouse, follow along. And if there&#x27;s a topic you want us to cover, put it in the comments.
+
+contact@m3iox.com · +1 346 491 5231
+
+#InforM3 #ERP #WMS</description></item><item><title>Cargo theft has moved to the dock door.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</guid><pubDate>Sat, 19 Dec 2026 07:47:00 -0600</pubDate><description>Cargo theft has moved to the dock door.
 
 According to Verisk CargoNet, one in four cargo thefts last quarter was a fictitious pickup. A truck shows up in the right colors, the paperwork looks fine, and the load drives away with someone who was never booked. Second-quarter theft losses were put at about $304.6 million, more than double a year earlier.
 
@@ -148,22 +184,4 @@ We help M3 teams plan and test CloudSuite moves, and support them after go-live.
 
 M3 folks who&#x27;ve already moved: what broke first that nobody had on the test plan?
 
-#InforM3 #CloudSuite #ERP</description></item><item><title>Quiz: Today&#x27;s an any-ERP sales tax one.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-2-game-expired-tax-certificate.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-16-2-game-expired-tax-certificate.html</guid><pubDate>Wed, 16 Dec 2026 13:04:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Report the 32 cartons actually picked and let the other 8 follow the order&#x27;s backorder rules. Reporting 40 sends stock out the door that was never there.
-
-Leaderboard right now: Abhishek Agrawal 8, Kelly Noto 7, Disha Gaikwad 4.
-
-Today&#x27;s an any-ERP sales tax one.
-
-A long-time customer is set up as tax exempt in your ERP, so no sales tax is charged on their invoices. During a year-end review, someone notices their exemption certificate on file expired in October. They&#x27;ve placed three orders since. Nobody&#x27;s heard from them about a renewal.
-
-What should happen now?
-
-A) Nothing, they&#x27;ve always been exempt so it carries over
-B) Start charging tax and update their setup until a valid certificate is on file
-C) Keep them exempt but add a note on the customer record
-D) Credit the three invoices and rebill them next year
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#ERP #SalesTax</description></item></channel></rss>
+#InforM3 #CloudSuite #ERP</description></item></channel></rss>
