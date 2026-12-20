@@ -3,16 +3,16 @@
   "players": [
     {
       "name": "Kelly Noto",
-      "points": 19,
-      "correct": 5,
+      "points": 20,
+      "correct": 6,
       "firsts": 5,
       "profile": "https://www.linkedin.com/in/kellynoto/"
     },
     {
       "name": "Abhishek Agrawal",
-      "points": 10,
-      "correct": 4,
-      "firsts": 1,
+      "points": 14,
+      "correct": 5,
+      "firsts": 2,
       "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
     },
     {
