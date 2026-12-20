@@ -1,4 +1,70 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</guid><pubDate>Sat, 19 Dec 2026 17:41:00 -0600</pubDate><description>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Today&#x27;s is for anyone closing the books this month, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</guid><pubDate>Sun, 20 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Check what was picked from that location during the count and recount before approving.
+
+Leaderboard right now: Kelly Noto 19, Abhishek Agrawal 10, Disha Gaikwad 4.
+
+Today&#x27;s is for anyone closing the books this month, any ERP.
+
+Your fiscal year ends December 31. A shipment of raw material arrives on December 28 and is received in the ERP. The supplier&#x27;s invoice won&#x27;t show up until January 8.
+
+How should December&#x27;s books handle it?
+
+A) Do nothing until the invoice arrives. No invoice, no cost
+B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January
+C) Reverse the receipt and receive it again in January
+D) Post the whole amount straight to the supplier as if the invoice was already in
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#YearEnd #Accounting</description></item><item><title>Our first week with a page that actually posts. Here&#x27;s the short version of what came up.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-6-company-week-recap.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-6-company-week-recap.html</guid><pubDate>Sun, 20 Dec 2026 11:16:00 -0600</pubDate><description>Our first week with a page that actually posts. Here&#x27;s the short version of what came up.
+
+The quiz people argued about most: a supplier emails new bank details two days before the year-end payment run. The right call is to phone them on the number you already have and get a second person to approve. That one question covers a big share of real invoice fraud.
+
+The most useful warehouse topic: fake pickups. A truck with the right logo isn&#x27;t proof it&#x27;s the right driver.
+
+And on the ERP side, the gap we keep seeing is AI tools and integrations getting access to systems the security team never looks at.
+
+Leaderboard for the ERP quiz right now: Kelly Noto, Abhishek Agrawal and Disha Gaikwad at the top. You can still join this week: shashankerpexpert.github.io/m3iox-quiz
+
+What should we cover next week? Infor M3, warehouse, year-end close, something else?
+
+#InforM3 #ERP #SupplyChain</description></item><item><title>Sunday scoreboard for the ERP quiz.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-4-scoreboard-week3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-4-scoreboard-week3.html</guid><pubDate>Sun, 20 Dec 2026 11:16:00 -0600</pubDate><description>Sunday scoreboard for the ERP quiz.
+
+Kelly Noto 19
+Abhishek Agrawal 10
+Disha Gaikwad 4
+SignalEDI 4
+Bianca van Tol 3
+Shiva Sai 3
+
+Kelly has pulled clear this week, and first-correct answers are what did it. Thank you to everyone who&#x27;s been commenting, arguing about the options, and telling me when a question could&#x27;ve been worded better. That&#x27;s honestly the best part.
+
+There are still eleven quizzes left before the year ends, so nobody&#x27;s out of it. Infor M3 questions every other day, other ERPs in between.
+
+New this week: the M3IOX LLC company page now posts every day too. If you like this kind of content, give it a follow.
+
+Join in or check your score here:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #ERP</description></item><item><title>Ocean rates from Asia to Europe are climbing fast again.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-1-asia-europe-rates.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-1-asia-europe-rates.html</guid><pubDate>Sun, 20 Dec 2026 07:53:00 -0600</pubDate><description>Ocean rates from Asia to Europe are climbing fast again.
+
+Xeneta&#x27;s daily index had Far East to North Europe spot rates at $4,617 per 40-foot container on December 18, up about 15% in a single week. The Shanghai Containerized Freight Index was up around 2.6% on the week too.
+
+The usual pattern is back. Shippers try to get goods moving before Lunar New Year in February, carriers add surcharges, and spot prices jump.
+
+If you import, a few things are worth doing this week rather than in January:
+
+Look at which POs are actually due to ship before the holiday and which can wait. Not every order needs to fight for space.
+
+Check what landed cost your ERP is using for incoming goods. If freight is a fixed estimate from last summer, your margins on those items are already wrong.
+
+Talk to your forwarder about what&#x27;s contract and what&#x27;s spot. The difference matters a lot more in weeks like this.
+
+Freight cost is one of those numbers that quietly changes your item costs without anyone noticing until the month-end review.
+
+Importers: are you seeing these increases yet, or are you on contract rates?
+
+#Shipping #SupplyChain #Freight</description></item><item><title>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</guid><pubDate>Sat, 19 Dec 2026 17:41:00 -0600</pubDate><description>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.
 
 Finance owns it. Operations owns parts of it. A partner supports it. The security team watches email, laptops and the network, but nobody on that team really looks at who&#x27;s doing what inside the ERP.
 
@@ -152,38 +218,4 @@ If you&#x27;re comparing WMS options for a Houston warehouse, DM me and I&#x27;l
 
 How many of your suppliers actually send a usable ASN, roughly?
 
-#WMS #NetSuite #Warehouse</description></item><item><title>Quiz: Infor M3 today, for the AP and master data folks.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-2-game-m3-supplier-bank-change.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-2-game-m3-supplier-bank-change.html</guid><pubDate>Thu, 17 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. A tax exemption only holds while a valid certificate backs it, so tax gets charged until a new one is on file.
-
-Leaderboard right now: Kelly Noto 11, Abhishek Agrawal 10, Disha Gaikwad 4.
-
-Infor M3 today, for the AP and master data folks.
-
-It&#x27;s two days before your year-end payment run. AP gets an email from one of your bigger suppliers. It&#x27;s their usual contact, their logo, and it says they&#x27;ve changed banks. New account details are attached, please update before the next payment.
-
-The supplier record in CRS620 still has the old bank. What do you do?
-
-A) Update the bank details in M3 right away so the payment isn&#x27;t late
-B) Reply to the email and ask them to confirm the new account
-C) Call the supplier on the number already on file to confirm, and have a second person approve the change
-D) Put the supplier on hold until next year
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #AccountsPayable</description></item><item><title>Arvato&#x27;s UK site at Hams Hall can now pick more than 26,000 orders a day at peak. Before the automation it...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-1-arvato-autostore-peak.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-1-arvato-autostore-peak.html</guid><pubDate>Thu, 17 Dec 2026 07:23:00 -0600</pubDate><description>Arvato&#x27;s UK site at Hams Hall can now pick more than 26,000 orders a day at peak. Before the automation it was 17,000.
-
-That&#x27;s from their update this week. The AutoStore system there is now 119,000 bins and over 203 robots, holding close to 1.2 million units.
-
-Big jump. And most of their customers are fashion brands, which means a lot of small orders and a lot of returns.
-
-What I&#x27;d point out to anyone reading this and thinking &quot;we need robots&quot;:
-
-A system like that only works because the stock data feeding it is right. Every bin has to hold what the system says it holds. If the item master is messy or receiving is sloppy, the robots will bring the wrong bin very quickly.
-
-So before automation, the boring steps still come first. Clean item data. Receiving that&#x27;s confirmed in the system the same day. Cycle counts that actually happen.
-
-Most mid-size warehouses I see around Houston aren&#x27;t ready for 200 robots. They&#x27;re ready for knowing where everything is, in real time, on a screen. That&#x27;s a big part of what we built WMSOX to do, and it&#x27;s also the groundwork if you automate later.
-
-If you&#x27;ve automated a warehouse: what had to be fixed in the data before the equipment would work right?
-
-#WarehouseAutomation #Logistics #Ecommerce</description></item></channel></rss>
+#WMS #NetSuite #Warehouse</description></item></channel></rss>
