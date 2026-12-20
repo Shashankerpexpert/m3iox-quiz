@@ -1,4 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Today&#x27;s is for anyone closing the books this month, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</guid><pubDate>Sun, 20 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Check what was picked from that location during the count and recount before approving.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</guid><pubDate>Sun, 20 Dec 2026 17:49:00 -0600</pubDate><description>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly gets messy.
+
+Here&#x27;s what I look at when we pick up an M3 environment six months to a year after go-live:
+
+Old orders that never closed. Manufacturing orders and purchase orders from the cutover period, still open, still showing in planning and tying up numbers.
+
+The error queues nobody watches. MEC or ION messages failing every night, quietly, because the person who used to check them moved on.
+
+User access that only grew. People got extra roles during hypercare &quot;just for now&quot; and still have them.
+
+Workarounds that became the process. A spreadsheet next to M3 for something the system can actually do.
+
+Reports built for go-live that nobody opens anymore, and the ones people really need that never got built.
+
+None of this is dramatic. But a few hours of cleanup a month saves a lot of pain at year-end and before an upgrade or CloudSuite move.
+
+That&#x27;s a big part of what our M3 support work is: keeping the system clean, not just fixing tickets.
+
+If you run M3, which of these would you find first in yours?
+
+#InforM3 #ERP #M3Support</description></item><item><title>Quiz: Today&#x27;s is for anyone closing the books this month, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</guid><pubDate>Sun, 20 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Check what was picked from that location during the count and recount before approving.
 
 Leaderboard right now: Kelly Noto 19, Abhishek Agrawal 10, Disha Gaikwad 4.
 
@@ -200,22 +220,4 @@ We built WMSOX for the second job, and to work with whatever ERP is already in p
 
 If you&#x27;ve picked a WMS recently: were you buying for the warehouse you have, or the one you hope to have in five years?
 
-#WMS #WarehouseAutomation #SupplyChain</description></item><item><title>Receiving is where most warehouse errors start. Get it wrong at the dock and every pick after that is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-3-feature-wmsox-vs-netsuite-wms-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-17-3-feature-wmsox-vs-netsuite-wms-receiving.html</guid><pubDate>Thu, 17 Dec 2026 17:39:00 -0600</pubDate><description>Receiving is where most warehouse errors start. Get it wrong at the dock and every pick after that is working from bad numbers.
-
-So here&#x27;s a fair look at how two systems handle it: NetSuite WMS and WMSOX.
-
-NetSuite WMS: if you run NetSuite, this is the native option. Per NetSuite&#x27;s docs, the WMS mobile app receives purchase orders, transfer orders and customer returns. With Inbound Shipment Management turned on, you can receive a whole inbound shipment covering several POs from the handheld, and there&#x27;s a Receive All option for a full line. It also supports GS1 barcode scanning. One setup note from their docs: inbound shipments need Advanced Bin/Numbered Inventory Management, basic bins aren&#x27;t supported.
-
-Where NetSuite WMS is strong: everything lives in one system. No integration to build, and receipts update the PO and inventory right away.
-
-WMSOX: receiving works the same way whatever ERP you&#x27;re on, through connectors for M3, SyteLine, NetSuite and SAP Business One, plus APIs for the rest. The part people like is photo-to-ASN. If a supplier doesn&#x27;t send an ASN, you snap the packing list and WMSOX builds one, so the team receives against something instead of a blank screen.
-
-Where WMSOX fits: 3PLs and companies with more than one ERP, or suppliers who never send clean ASNs.
-
-Watch out for, either way: receiving only stays accurate if people scan, not type. Train that first.
-
-If you&#x27;re comparing WMS options for a Houston warehouse, DM me and I&#x27;ll show you WMSOX receiving next to what you&#x27;re looking at.
-
-How many of your suppliers actually send a usable ASN, roughly?
-
-#WMS #NetSuite #Warehouse</description></item></channel></rss>
+#WMS #WarehouseAutomation #SupplyChain</description></item></channel></rss>
