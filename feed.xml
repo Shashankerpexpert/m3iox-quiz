@@ -1,4 +1,52 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</guid><pubDate>Sun, 20 Dec 2026 17:49:00 -0600</pubDate><description>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly gets messy.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Monday, order-to-cash edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</guid><pubDate>Mon, 21 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. The receipt books the cost and a GR/IR liability in December; the January invoice just clears it.
+
+Leaderboard right now: Kelly Noto 20, Abhishek Agrawal 14, Disha Gaikwad 4.
+
+Infor M3 Monday, order-to-cash edition.
+
+A long-time customer places a rush order on December 21. M3 stops it for credit because the order would take them over their credit limit. Sales says they always pay, just a little late in December, and they want it shipped today.
+
+What&#x27;s the right way to handle it?
+
+A) Delete the order and enter it again in two smaller orders
+B) Raise the customer&#x27;s credit limit permanently so this stops happening
+C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why
+D) Have someone change the order status by hand so it skips the credit check
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #OrderToCash</description></item><item><title>Monday M3 tip from our team.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-6-company-m3-tip-views.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-6-company-m3-tip-views.html</guid><pubDate>Mon, 21 Dec 2026 11:27:00 -0600</pubDate><description>Monday M3 tip from our team.
+
+A lot of M3 users export a list to Excel every morning just to filter it, sort it and hide the columns they don&#x27;t need. Then they do it again tomorrow.
+
+Most M3 list programs let you save your own view instead. Pick the columns you care about, set the sort order and filters you use every day, and save it. Next time you open the program, it&#x27;s already the way you want it.
+
+It sounds small. Across a purchasing or customer service team, it can save hours a week and cut down on the old spreadsheets floating around.
+
+If your team still lives in exports, ask your M3 admin or partner to set up shared views for the most-used programs.
+
+Which M3 screen does your team export the most?
+
+#InforM3 #M3Tips #ERP</description></item><item><title>If you&#x27;re finishing a 2027 budget this week, here&#x27;s a number worth putting next to your freight and...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-1-kearney-costs-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-1-kearney-costs-2027.html</guid><pubDate>Mon, 21 Dec 2026 07:39:00 -0600</pubDate><description>If you&#x27;re finishing a 2027 budget this week, here&#x27;s a number worth putting next to your freight and warehouse lines.
+
+Kearney&#x27;s Supply Chain Institute expects global supply chain costs to rise somewhere between 2.7% and 6.7% by the second quarter of 2027, with big differences from market to market.
+
+That&#x27;s a wide range. Which end you land on depends a lot on where you buy, how you ship and how much of your cost is on spot rates.
+
+What I&#x27;d do with it:
+
+Don&#x27;t budget one flat increase across everything. Split it by lane and supplier region, because the spread is the whole story.
+
+Update the standard costs and landed cost estimates in your ERP early in the year, not after a quarter of margin surprises.
+
+Pick two or three numbers to watch monthly, like cost per shipment, freight as a percent of sales, and on-time receipts. If they move, you&#x27;ll see it before the quarter closes.
+
+Budgets usually break on the assumptions nobody revisits.
+
+How are you planning for supply chain costs in 2027? Flat increase, or lane by lane?
+
+#SupplyChain #Budget2027 #ERP</description></item><item><title>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</guid><pubDate>Sun, 20 Dec 2026 17:49:00 -0600</pubDate><description>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly gets messy.
 
 Here&#x27;s what I look at when we pick up an M3 environment six months to a year after go-live:
 
@@ -184,40 +232,4 @@ Not investment advice, just what the numbers say about shipping costs.
 
 Shippers: what&#x27;s grown faster on your parcel bill this year, base rates or surcharges?
 
-#Logistics #Shipping #FedEx</description></item><item><title>Quiz: Today&#x27;s SAP S/4HANA, for the costing and inventory folks.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-2-game-sap-standard-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-2-game-sap-standard-price-variance.html</guid><pubDate>Fri, 18 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. A bank change that comes in by email gets confirmed by phone on the number you already have, and a second person approves it. That&#x27;s how invoice fraud gets stopped.
-
-Leaderboard right now: Kelly Noto 15, Abhishek Agrawal 10, Disha Gaikwad 4.
-
-Today&#x27;s SAP S/4HANA, for the costing and inventory folks.
-
-A raw material is set up with standard price control (price control S) at $10.00 per kg. A supplier raised prices, so the new purchase order is at $11.50 per kg. You receive 1,000 kg against that PO.
-
-What happens to the valuation?
-
-A) The material&#x27;s standard price updates to $11.50 automatically
-B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account
-C) The goods receipt is blocked until someone changes the standard
-D) The extra $1,500 is posted to the supplier&#x27;s account as a credit
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#SAP #Costing</description></item><item><title>Körber is taking back the part of Infios that builds custom warehouse systems for heavily automated sites....</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-1-korber-infios-global-solutions.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-1-korber-infios-global-solutions.html</guid><pubDate>Fri, 18 Dec 2026 08:08:00 -0600</pubDate><description>Körber is taking back the part of Infios that builds custom warehouse systems for heavily automated sites. The deal was announced this week. The Global Solutions business has about 600 people in Europe and does WMS and warehouse control systems for complex automation.
-
-Infios, which is Körber&#x27;s joint venture with KKR, keeps the product side and says it will focus on being a SaaS software company.
-
-I think that split says something useful for anyone picking a WMS.
-
-There are really two different jobs here.
-
-One is the big, automated DC with conveyors, shuttles and robots, where the WMS and control system are tuned for that one building. That&#x27;s custom work and it needs a team who does nothing else.
-
-The other is the regular warehouse, or ten of them. Racking, forklifts, handhelds, an ERP, maybe an online store. That needs standard software that works on day one and gets updated without a project every time.
-
-A lot of mid-size companies buy for the first job when they have the second. Then they spend two years configuring.
-
-We built WMSOX for the second job, and to work with whatever ERP is already in place.
-
-If you&#x27;ve picked a WMS recently: were you buying for the warehouse you have, or the one you hope to have in five years?
-
-#WMS #WarehouseAutomation #SupplyChain</description></item></channel></rss>
+#Logistics #Shipping #FedEx</description></item></channel></rss>
