@@ -196,5 +196,23 @@
     "why": "the liability has been recorded. The Goods Received not Invoiced account needs to reflect as much. You also want to look at the flip side where an invoice has been received but the goods have not arrived. Look at the shipping terms to determine if you took possession on shipment, on arrival, or when the ship crosses the international date line.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-21T13:32:09-06:00",
+    "name": "Kelly Noto",
+    "day": 20,
+    "letter": "C",
+    "why": "The right answer is C. Have credit review the account and its various receivables. If credit agrees, then credit can release the order stop. Note: if anyone has a solution that secures the credit holds on an order so only those with a designated credit role can release, that would be great to hear about.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-22T00:37:56-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 20,
+    "letter": "C",
+    "why": "Credit control reviews and releases just this order. In M3 the order sits on a credit stop (CO stop 3) and the delivery can't create a picking list until someone releases it in OIS120. Splitting the order doesn't help because the check covers all the customer's open orders, and raising the limit for good is a different decision.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
   }
 ]
