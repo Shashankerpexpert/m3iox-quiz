@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Today&#x27;s works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</guid><pubDate>Tue, 22 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Credit control reviews the account and releases that one order with a note, without raising the limit for good.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</guid><pubDate>Tue, 22 Dec 2026 17:37:00 -0600</pubDate><description>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.
+
+Miss the cutoff by ten minutes and an order that was &quot;shipped today&quot; becomes a late Christmas gift.
+
+What I see go wrong most often isn&#x27;t speed. It&#x27;s order. Pickers work through orders in the sequence they came in, while the ground shipments that need to leave in the next hour sit behind next-day orders that have until 6 PM.
+
+Here&#x27;s what helps:
+
+Pick by cutoff, not by order date. Group the work by when each carrier leaves, and start with the earliest truck.
+
+Know your real cutoff, not the one on the website. If the driver comes at 3:30, the packing station&#x27;s cutoff is 3:00.
+
+Watch the gap live. If a wave is falling behind, someone should know at 1 PM, not at 3:25.
+
+This is how we built WMSOX. Pick work is planned around carrier cutoffs, and it does that the same way no matter which ERP the orders come from.
+
+What&#x27;s your trick for making the last truck of the day?
+
+#WMS #Warehouse #Shipping</description></item><item><title>Quiz: Today&#x27;s works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</guid><pubDate>Tue, 22 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Credit control reviews the account and releases that one order with a note, without raising the limit for good.
 
 Leaderboard right now: Kelly Noto 24, Abhishek Agrawal 14, Disha Gaikwad 4.
 
@@ -203,28 +221,4 @@ Freight cost is one of those numbers that quietly changes your item costs withou
 
 Importers: are you seeing these increases yet, or are you on contract rates?
 
-#Shipping #SupplyChain #Freight</description></item><item><title>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-3-feature-erp-black-box-ai.html</guid><pubDate>Sat, 19 Dec 2026 17:41:00 -0600</pubDate><description>Here&#x27;s a security gap I see in a lot of companies: the ERP sits outside the security team&#x27;s view.
-
-Finance owns it. Operations owns parts of it. A partner supports it. The security team watches email, laptops and the network, but nobody on that team really looks at who&#x27;s doing what inside the ERP.
-
-Now add AI to that picture.
-
-An Onapsis survey of US security leaders found 58% of companies had put AI apps or agents into their ERP systems in the last six months. Around 69% said their current defenses can&#x27;t reliably detect AI-based attacks on those systems. And when asked what would make them trust AI in the ERP, stronger access control came out on top.
-
-So the risk isn&#x27;t some new super-hacker. It&#x27;s an agent or integration getting access to an ERP that was already a blind spot.
-
-A few practical things, no matter what ERP you run:
-
-Know which AI tools or integrations touch the ERP today. Write it down.
-
-Give each one its own user, with only the access it needs. No shared admin accounts.
-
-Make sure ERP logs actually go somewhere the security team looks.
-
-Have one person on the business side and one on security who both own this.
-
-We spend a lot of time on this with M3 and other ERPs, because the integrations are where most of the quiet risk is.
-
-Does your security team have eyes inside your ERP, or does it stop at the login screen?
-
-#AISecurity #ERP #Cybersecurity</description></item></channel></rss>
+#Shipping #SupplyChain #Freight</description></item></channel></rss>
