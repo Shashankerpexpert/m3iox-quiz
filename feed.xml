@@ -1,4 +1,75 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Monday, order-to-cash edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</guid><pubDate>Mon, 21 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. The receipt books the cost and a GR/IR liability in December; the January invoice just clears it.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Today&#x27;s works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</guid><pubDate>Tue, 22 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Credit control reviews the account and releases that one order with a note, without raising the limit for good.
+
+Leaderboard right now: Kelly Noto 24, Abhishek Agrawal 14, Disha Gaikwad 4.
+
+Today&#x27;s works in any ERP.
+
+In November you shipped $40,000 of parts to a customer&#x27;s site on consignment. They only pay you for what they actually use. By December 31 they&#x27;ve used $15,000 worth and been invoiced for it. The other $25,000 is sitting on their shelves.
+
+Whose inventory is that $25,000 at year-end?
+
+A) The customer&#x27;s. It&#x27;s in their building
+B) Yours, until they use it or buy it
+C) Nobody&#x27;s until the customer sends a count
+D) Split 50/50 until it&#x27;s used
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#Inventory #YearEnd</description></item><item><title>The M3IOX Brief, Issue 1: Infor M3 and ERP jobs this week.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-7-company-brief-1.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-7-company-brief-1.html</guid><pubDate>Tue, 22 Dec 2026 07:48:00 -0600</pubDate><description>The M3IOX Brief, Issue 1: Infor M3 and ERP jobs this week.
+
+First, one of ours. M3IOX is hiring an SAP ECC Project Manager for an M&amp;A ERP integration in Lisle, IL (hybrid, 6+ month contract). If you&#x27;ve led SAP cutovers and carve-outs, send your resume to contact@m3iox.com.
+
+Then we checked the job boards so you don&#x27;t have to. 13 more openings, Infor M3 first:
+
+Infor M3: a CloudSuite technical consultant (remote, full time), an M3 financial consultant, a lead M3 consultant in Plano or remote, a 12-month senior functional and technical contract, an order management lead in Chicago, a material supply planner, and finance, supply chain and manufacturing roles in the US and Germany.
+
+Also Infor LN, SAP S/4HANA (procurement, functional, and a big ECC to S/4 manufacturing project), NetSuite and Oracle.
+
+Full list with links:
+shashankerpexpert.github.io/m3iox-quiz/brief/issue-1.html
+
+Know someone looking for an M3 or ERP role? Tag them below. Hiring? Send your opening to contact@m3iox.com and we&#x27;ll list it free next week.
+
+A new Brief every Tuesday. Follow the page so you don&#x27;t miss it.
+
+#InforM3 #ERPJobs #Hiring</description></item><item><title>The least loved job in a warehouse might be the first one robots really take over.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-1-unloading-robots.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-1-unloading-robots.html</guid><pubDate>Tue, 22 Dec 2026 07:48:00 -0600</pubDate><description>The least loved job in a warehouse might be the first one robots really take over.
+
+FedEx says it will expand its use of trailer loading and unloading robots after peak season. The robots at its Hagerstown, Maryland hub have already unloaded close to a million packages. And a new industry report says UPS plans to spend about $120 million on roughly 400 unloading robots.
+
+Unloading trailers is hot, heavy, repetitive work, and it&#x27;s hard to staff. So it makes sense that this is where the money is going.
+
+But a robot at the dock only helps if what comes after it keeps up:
+
+Receiving has to be ready for a steadier, faster flow of cartons, not bursts when a crew is free.
+
+Your system has to know what&#x27;s on the trailer before it opens, so cartons can go straight to put-away or cross-dock.
+
+Labels and ASNs have to be right. A robot will happily unload a wrong shipment very quickly.
+
+The bottleneck usually just moves one step down the line.
+
+If you run a DC, which part of receiving would you automate first?
+
+#Warehouse #Robotics #SupplyChain</description></item><item><title>&quot;Should we go with M3 or Business Central?&quot; comes up more than you&#x27;d think, usually from companies that...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-3-feature-m3-vs-business-central.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-3-feature-m3-vs-business-central.html</guid><pubDate>Mon, 21 Dec 2026 17:36:00 -0600</pubDate><description>&quot;Should we go with M3 or Business Central?&quot; comes up more than you&#x27;d think, usually from companies that are growing fast and feel squeezed by their current system.
+
+They&#x27;re built for different stages, and that&#x27;s the honest answer.
+
+Business Central is a good fit when you&#x27;re a smaller company with fairly standard processes, you want to be live quickly, and you&#x27;re comfortable with Microsoft partners adding apps for anything specialized.
+
+M3 makes more sense when manufacturing or distribution is the core of the business: several warehouses, multiple companies or countries, heavier supply chain planning, catch weight or lot control, and industry needs like food, fashion or equipment.
+
+Where people get it wrong:
+
+Picking the bigger system &quot;to grow into&quot; and then spending two years using a fraction of it.
+
+Picking the simpler one, then bolting on so many add-ons that it&#x27;s harder to run than the bigger system would have been.
+
+The question I always ask is: what will your operations look like in five years, and which system handles that without heavy customization?
+
+Have you been through this decision? Which way did you go, and would you choose the same again?
+
+#InforM3 #ERP #BusinessCentral</description></item><item><title>Quiz: Infor M3 Monday, order-to-cash edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</guid><pubDate>Mon, 21 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. The receipt books the cost and a GR/IR liability in December; the January invoice just clears it.
 
 Leaderboard right now: Kelly Noto 20, Abhishek Agrawal 14, Disha Gaikwad 4.
 
@@ -156,80 +227,4 @@ We spend a lot of time on this with M3 and other ERPs, because the integrations 
 
 Does your security team have eyes inside your ERP, or does it stop at the login screen?
 
-#AISecurity #ERP #Cybersecurity</description></item><item><title>Quiz: Infor M3 quiz, warehouse edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-2-game-m3-count-variance.html</guid><pubDate>Sat, 19 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. With price control S the stock stays at the $10 standard and the $1,500 goes to price difference.
-
-Leaderboard right now: Kelly Noto 15, Abhishek Agrawal 10, Disha Gaikwad 4.
-
-Infor M3 quiz, warehouse edition.
-
-You&#x27;re running a cycle count on a fast-moving item in M3. The counter reports 92 for one location. On-hand in M3 says 100. The variance is waiting for approval.
-
-While the count was happening, the picking team kept working and reported a couple of pick lists from that same location.
-
-What&#x27;s the right move?
-
-A) Approve the -8 adjustment. The counter physically saw 92
-B) Check what was picked or moved from that location during the count, then recount before approving
-C) Block the item for all orders until year-end
-D) Ignore it. Eight units is under 10%, so it doesn&#x27;t matter
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #Inventory</description></item><item><title>Here&#x27;s what you&#x27;ll find on this page.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-6-company-welcome.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-6-company-welcome.html</guid><pubDate>Sat, 19 Dec 2026 11:41:00 -0600</pubDate><description>Here&#x27;s what you&#x27;ll find on this page.
-
-We&#x27;re M3IOX, a team that works on Infor M3 and other ERPs every day, plus WMSOX, our warehouse system that works with whatever ERP you already run.
-
-A few times a week we&#x27;ll post:
-
-What&#x27;s happening in supply chain and ERP, and what it means for a mid-size business.
-
-A scenario quiz on Infor M3 and other ERPs, with a running leaderboard. People have been sharp on these.
-
-Plain, practical notes on warehouse work, M3 projects, and keeping AI and integrations from becoming a security hole.
-
-If you work in ERP, finance, operations or a warehouse, follow along. And if there&#x27;s a topic you want us to cover, put it in the comments.
-
-contact@m3iox.com · +1 346 491 5231
-
-#InforM3 #ERP #WMS</description></item><item><title>Cargo theft has moved to the dock door.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-19-1-fictitious-pickups.html</guid><pubDate>Sat, 19 Dec 2026 07:47:00 -0600</pubDate><description>Cargo theft has moved to the dock door.
-
-According to Verisk CargoNet, one in four cargo thefts last quarter was a fictitious pickup. A truck shows up in the right colors, the paperwork looks fine, and the load drives away with someone who was never booked. Second-quarter theft losses were put at about $304.6 million, more than double a year earlier.
-
-This week Kayaan AI launched Shield, which locks the pickup until a live selfie matches the verified driver. Other vendors are doing similar things. The fact that &quot;is this actually the driver?&quot; now needs software tells you how good the fakes have become.
-
-What I&#x27;d check in any warehouse before peak ends:
-
-Pickup numbers and appointment times. Who sees them, and are they sitting in shared inboxes?
-
-Last-minute changes. A new driver name, a new truck number, or &quot;my dispatcher changed the trailer&quot; should be confirmed through a number you already have, not the one in the email.
-
-The release step in your WMS. Does someone have to confirm the carrier and driver before the shipment is closed, or does a scan at the door finish it?
-
-Most of this is process, not tools. But your system should make the right check the easy one.
-
-Have you seen a fake pickup attempt at one of your sites?
-
-#CargoTheft #Warehouse #SupplyChain</description></item><item><title>FedEx reported $22.9 billion in revenue for July to September 2026, up from $20.4 billion a year earlier....</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-3-feature-fedex-jul-sep-2026.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-18-3-feature-fedex-jul-sep-2026.html</guid><pubDate>Fri, 18 Dec 2026 17:27:00 -0600</pubDate><description>FedEx reported $22.9 billion in revenue for July to September 2026, up from $20.4 billion a year earlier. That&#x27;s about 12% more, from continuing operations, now that FedEx Freight has been separated out.
-
-They also moved their fiscal year to end on December 31, so the old December earnings date is gone. The next report is expected in early February.
-
-What drove it, per their release: higher package base yields, more package volume, and ongoing structural cost cuts.
-
-&quot;Higher yields&quot; is worth reading slowly if you&#x27;re a shipper. Yield is what FedEx earns per package. When it goes up, somebody&#x27;s freight bill went up with it. Some of that is price, some is surcharges, some is mix.
-
-So here&#x27;s the practical bit for a mid-size company. Don&#x27;t wait for the carrier&#x27;s annual rate letter to look at what you&#x27;re paying.
-
-Check what you&#x27;re actually paying per package by service and zone, not just the published rate.
-
-Look at how many of your shipments get surcharges like residential delivery or extra size, and whether a different box size would avoid them.
-
-Compare carriers on the lanes you actually ship, not on the national average.
-
-That&#x27;s why carrier rate shopping is built into WMSOX. You see the options side by side when you ship, not three weeks later on the invoice.
-
-Not investment advice, just what the numbers say about shipping costs.
-
-Shippers: what&#x27;s grown faster on your parcel bill this year, base rates or surcharges?
-
-#Logistics #Shipping #FedEx</description></item></channel></rss>
+#AISecurity #ERP #Cybersecurity</description></item></channel></rss>
