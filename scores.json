@@ -1,412 +1,427 @@
 {
-  "updated": "2026-12-23",
-  "players": [
-    {
-      "name": "Kelly Noto",
-      "points": 28,
-      "correct": 8,
-      "firsts": 7,
-      "profile": "https://www.linkedin.com/in/kellynoto/"
-    },
-    {
-      "name": "Abhishek Agrawal",
-      "points": 16,
-      "correct": 6,
-      "firsts": 2,
-      "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
-    },
-    {
-      "name": "Disha Gaikwad",
-      "points": 4,
-      "correct": 1,
-      "firsts": 1,
-      "profile": "https://www.linkedin.com/in/disha-gaikwad-ba8193321/"
-    },
-    {
-      "name": "SignalEDI",
-      "points": 4,
-      "correct": 1,
-      "firsts": 1
-    },
-    {
-      "name": "Bianca van Tol",
-      "points": 3,
-      "correct": 1,
-      "firsts": 1,
-      "profile": "https://www.linkedin.com/in/bianca-van-tol-6208b428/"
-    },
-    {
-      "name": "Shiva Sai",
-      "points": 3,
-      "correct": 1,
-      "firsts": 1
-    },
-    {
-      "name": "Ahmed Ebrahim Mohammed",
-      "points": 2,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/ahmed9116/"
-    },
-    {
-      "name": "Jonathan Pepper",
-      "points": 2,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/jonpepper/"
-    },
-    {
-      "name": "Richard Burchfiel",
-      "points": 2,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/richard-burchfiel/"
-    },
-    {
-      "name": "Guilherme Galhardo",
-      "points": 1,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/guilherme-galhardo-484b69a3/"
-    },
-    {
-      "name": "Shraddha Pawan",
-      "points": 1,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/shraddha-p-598872190/"
-    },
-    {
-      "name": "Simran Vishwakarma",
-      "points": 1,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/simran-vishwakarma-80285115a/"
-    },
-    {
-      "name": "William Vaughn",
-      "points": 1,
-      "correct": 1,
-      "firsts": 0,
-      "profile": "https://www.linkedin.com/in/william-vaughn-5b980590/"
-    }
-  ],
-  "quizzes": [
-    {
-      "day": 1,
-      "date": "Dec 2",
-      "title": "Order won't allocate",
-      "question": "A customer order line won't allocate. The stock is physically on the shelf, and MMS002 shows it on hand. Which program do you open first to check the balance ID and its status?",
-      "options": [
-        "A) CRS610",
-        "B) PPS200",
-        "C) MMS060",
-        "D) OIS100"
-      ],
-      "answer": "C) MMS060",
-      "explanation": "MMS060 shows each balance ID with its location and status. A blocked or wrong status is usually why stock on the shelf won't allocate.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7533979260831588352/"
-    },
-    {
-      "day": 2,
-      "date": "Dec 3",
-      "title": "Invoice blocked for payment (SAP)",
-      "question": "A vendor calls asking why they haven't been paid. AP posted their invoice in MIRO last week, but the invoice price came in 4% above the PO price, so SAP blocked it for payment. Purchasing confirms the new price is fine. Which transaction does AP use to review and release that blocked invoice?",
-      "options": [
-        "A) MIGO",
-        "B) MRBR",
-        "C) FB60",
-        "D) ME23N"
-      ],
-      "answer": "B) MRBR",
-      "explanation": "MRBR is SAP's Release Blocked Invoices transaction, where AP reviews invoices blocked for price or quantity variances and releases them for payment.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534331316016676864/"
-    },
-    {
-      "day": 3,
-      "date": "Dec 4",
-      "title": "Short-paid invoice (any ERP)",
-      "question": "A customer's invoice has terms of 2/10 net 30. They pay on day 25 and take the 2% discount anyway, so the payment comes in 2% short. Your AR clerk asks what to do with it.",
-      "options": [
-        "A) Write off the 2% as a discount, it's small",
-        "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
-        "C) Issue a 2% credit memo so the invoice closes",
-        "D) Reject the whole payment and send it back"
-      ],
-      "answer": "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
-      "explanation": "The 10-day discount window under 2/10 net 30 had passed, so the discount wasn't earned. You still apply the cash and track the gap as a deduction instead of writing it off or crediting it.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7534693757204549633/"
-    },
-    {
-      "day": 4,
-      "date": "Dec 5",
-      "title": "New warehouse won't post (Business Central)",
-      "question": "Your company just opened a new warehouse, location code EAST. The first purchase receipt there fails with an error saying the posting setup doesn't exist for Location EAST and Inventory Posting Group RESALE. Purchasing is waiting. Which page do you fix?",
-      "options": [
-        "A) General Posting Setup",
-        "B) Inventory Posting Setup",
-        "C) Item Journal Templates",
-        "D) No. Series"
-      ],
-      "answer": "B) Inventory Posting Setup",
-      "explanation": "In Business Central, every combination of location and inventory posting group needs its own line on the Inventory Posting Setup page, with the inventory accounts filled in, before stock can post to that location.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535056100493119488/"
-    },
-    {
-      "day": 5,
-      "date": "Dec 6",
-      "title": "Month-end close (NetSuite)",
-      "question": "It's the 3rd and finance is closing November. AP has finished, but someone keeps entering vendor bills dated November 30. AR still has a few customer invoices to post into November before the end of the day. On the Period Close Checklist, what do you do right now?",
-      "options": [
-        "A) Lock A/R",
-        "B) Lock A/P",
-        "C) Close the period",
-        "D) Revalue open foreign currency balances"
-      ],
-      "answer": "B) Lock A/P",
-      "explanation": "On NetSuite's Period Close Checklist, Lock A/P stops new payables transactions in that period while AR can keep posting. Closing the period would lock everyone out.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535418477654781952/"
-    },
-    {
-      "day": 6,
-      "date": "Dec 7",
-      "title": "MRP ignores stock on hand (Epicor)",
-      "question": "Part 10-445 shows 500 on hand in your warehouse. Open demand is only 200. But every MRP run keeps suggesting a new purchase order for the full 200. Purchasing is annoyed, and the planner swears the stock is real and good. What's the most likely reason?",
-      "options": [
-        "A) MRP ran with the wrong cutoff date",
-        "B) The 500 are in a bin flagged non-nettable",
-        "C) The part's lead time is too long",
-        "D) The customer orders are firmed"
-      ],
-      "answer": "B) The 500 are in a bin flagged non-nettable",
-      "explanation": "Epicor MRP ignores non-nettable bins when it nets supply against demand, so it plans as if the stock isn't there.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7535780897950941185/"
-    },
-    {
-      "day": 7,
-      "date": "Dec 8",
-      "title": "EDI orders stopped arriving (any ERP)",
-      "question": "Your biggest retail customer sends orders by EDI. Since Friday, none of their 850 purchase orders have turned into sales orders. The customer swears they sent them. Your ERP shows no errors and nothing is stuck in sales. What do you check first?",
-      "options": [
-        "A) Restart the ERP application server",
-        "B) Check the EDI or integration error queue for rejected 850s",
-        "C) Ask the customer to email the POs instead",
-        "D) Have customer service key the orders by hand"
-      ],
-      "answer": "B) Check the EDI or integration error queue for rejected 850s",
-      "explanation": "When orders stop arriving with no error in the ERP itself, the usual cause is that the inbound documents failed validation upstream (unknown item, new ship-to, price mismatch) and are sitting in an error queue nobody watches.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536143249498021888/"
-    },
-    {
-      "day": 8,
-      "date": "Dec 9",
-      "title": "Customer return after invoicing (SAP Business One)",
-      "question": "A customer sends back 10 units. They were delivered and invoiced two weeks ago. The units are fine and can go back on the shelf, and the customer should get credit. Which document do you create in SAP Business One?",
-      "options": [
-        "A) Return, based on the delivery",
-        "B) A/R Credit Memo, based on the A/R Invoice",
-        "C) A/R Down Payment Invoice",
-        "D) Inventory Posting"
-      ],
-      "answer": "B) A/R Credit Memo based on the A/R Invoice",
-      "explanation": "In SAP Business One, once the goods are invoiced, the credit memo both credits the customer and puts the items back into stock. The Return document is for goods that were delivered but not yet invoiced.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536505634603610112/"
-    },
-    {
-      "day": 9,
-      "date": "Dec 10",
-      "title": "Spot the cutover mistake (any ERP)",
-      "question": "Spot the mistake in this go-live plan. 1. Friday 6 PM: freeze master data changes. 2. Saturday: load open POs and open sales orders. 3. Sunday: load opening inventory balances. 4. Monday 7 AM: users start working in the new ERP. 5. Monday afternoon: reconcile inventory value to the old system. Which step is the problem?",
-      "options": [
-        "A) Step 1",
-        "B) Step 2",
-        "C) Step 5",
-        "D) Nothing, the plan is fine"
-      ],
-      "answer": "C) Step 5",
-      "explanation": "Inventory and open-order balances must be reconciled to the old system and signed off before users start transacting, not after. Once people post in the new system, a load error gets mixed in with real activity and is much harder to fix.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7536868046888505344/"
-    },
-    {
-      "day": 10,
-      "date": "Dec 11",
-      "title": "Invoices missing from the GL (Oracle Fusion)",
-      "question": "Last week of the month. AP says every supplier invoice for the period is entered and validated in Oracle Fusion Payables, no holds. But the trial balance shows the AP liability account way short. The GL period is open. What's the most likely reason?",
-      "options": [
-        "A) The invoices still need a manager's approval to count",
-        "B) Create Accounting hasn't been run in final mode and transferred to the GL",
-        "C) The GL period has to be closed first",
-        "D) The suppliers' bank accounts aren't set up"
-      ],
-      "answer": "B) Create Accounting hasn't been run in final mode and transferred to the GL",
-      "explanation": "In Oracle Fusion, validated Payables invoices only reach the general ledger after Subledger Accounting creates the final journal entries and transfers them. Validation alone doesn't touch the GL.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537230474004324352/"
-    },
-    {
-      "day": 11,
-      "date": "Dec 12",
-      "title": "Item missing in the new company (Dynamics 365 SCM)",
-      "question": "Your company just set up a second legal entity for a new plant. The product team created a new item in Product information management last week, and it works fine on sales orders in the main company. Someone in the new entity tries to add the same item to a sales order and the system can't find it. What's the first thing you check?",
-      "options": [
-        "A) Whether the product has been released to the new legal entity",
-        "B) Whether a sales price is set up for the item",
-        "C) Whether the warehouse in the new entity is blocked",
-        "D) Whether the customer is on credit hold"
-      ],
-      "answer": "A) Whether the product has been released to the new legal entity",
-      "explanation": "In Dynamics 365 Supply Chain Management a product created in Product information management has to be released to each legal entity before it can be used on orders there.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537592781280653312/"
-    },
-    {
-      "day": 12,
-      "date": "Dec 13",
-      "title": "Shipped but no revenue (Infor M3)",
-      "question": "It's the 30th. Your sales manager says a big batch of orders shipped yesterday, but finance doesn't see the revenue. The order lines are all sitting at status 66. What's going on?",
-      "options": [
-        "A) The picking lists were never reported",
-        "B) The lines are delivered but the invoices haven't been created yet",
-        "C) The customer's credit limit blocked them",
-        "D) The orders were shipped from the wrong warehouse"
-      ],
-      "answer": "B) The lines are delivered but the invoices haven't been created yet",
-      "explanation": "In M3, status 66 means delivered; the line only moves to 77 once the invoice is created, and that's when it shows up as revenue.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7537958573276925953/"
-    },
-    {
-      "day": 13,
-      "date": "Dec 14",
-      "title": "Machine booked to repairs (any ERP)",
-      "question": "A $48,000 packaging machine arrived December 10 and went into use on the 15th. AP posted the supplier invoice straight to the repairs and maintenance expense account. Your capitalization threshold is $5,000. The controller spots it during the year-end review. What's the right fix?",
-      "options": [
-        "A) Leave it, it's the same fiscal year either way",
-        "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
-        "C) Reverse the invoice and ask the supplier to rebill in January",
-        "D) Move it to prepaid expenses"
-      ],
-      "answer": "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
-      "explanation": "It's above the capitalization threshold, so it belongs on the balance sheet, and depreciation starts from when it went into use.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538319365176451072/"
-    },
-    {
-      "day": 14,
-      "date": "Dec 15",
-      "title": "Short pick on a picking list (Infor M3)",
-      "question": "A picker is working a picking list for a customer order. The line says 40 cartons from location A-12. There are only 32 on the shelf. The truck leaves in an hour and the supervisor wants the list closed. What's the right move in M3?",
-      "options": [
-        "A) Report all 40 as picked so the list closes, and sort it out after",
-        "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
-        "C) Delete the order line and re-enter it tomorrow",
-        "D) Change the item's default location and rerun allocation"
-      ],
-      "answer": "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
-      "explanation": "Reporting the full quantity puts phantom stock out the door and the balance goes wrong; the shortfall should follow the order type's backorder rules.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7538684484485951488/"
-    },
-    {
-      "day": 15,
-      "date": "Dec 16",
-      "title": "Expired tax exemption (any ERP)",
-      "question": "A long-time customer is set up as tax exempt in your ERP, so no sales tax is charged on their invoices. During a year-end review, someone notices their exemption certificate on file expired in October. They've placed three orders since. Nobody's heard from them about a renewal. What should happen now?",
-      "options": [
-        "A) Nothing, they've always been exempt so it carries over",
-        "B) Start charging tax and update their setup until a valid certificate is on file",
-        "C) Keep them exempt but add a note on the customer record",
-        "D) Credit the three invoices and rebill them next year"
-      ],
-      "answer": "B) Start charging tax and update their setup until a valid certificate is on file",
-      "explanation": "The exemption only holds while a valid certificate backs it; without one, the seller is on the hook for the uncollected tax.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539042879399243776/"
-    },
-    {
-      "day": 16,
-      "date": "Dec 17",
-      "title": "Supplier bank change by email (Infor M3)",
-      "question": "It's two days before your year-end payment run. AP gets an email from one of your bigger suppliers: their usual contact, their logo, saying they've changed banks, new account details attached, please update before the next payment. The supplier record in CRS620 still has the old bank. What do you do?",
-      "options": [
-        "A) Update the bank details in M3 right away so the payment isn't late",
-        "B) Reply to the email and ask them to confirm the new account",
-        "C) Call the supplier on the number already on file to confirm, and have a second person approve the change",
-        "D) Put the supplier on hold until next year"
-      ],
-      "answer": "C) Call the supplier on the number already on file to confirm, and have a second person approve the change",
-      "explanation": "Bank changes by email are a classic invoice-fraud move; confirm on a number you already trust and use a second approver.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539408753075347456/"
-    },
-    {
-      "day": 17,
-      "date": "Dec 18",
-      "title": "Standard price vs PO price (SAP S/4HANA)",
-      "question": "A raw material is set up with standard price control (price control S) at $10.00 per kg. A supplier raised prices, so the new purchase order is at $11.50 per kg. You receive 1,000 kg against that PO. What happens to the valuation?",
-      "options": [
-        "A) The material's standard price updates to $11.50 automatically",
-        "B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account",
-        "C) The goods receipt is blocked until someone changes the standard",
-        "D) The extra $1,500 is posted to the supplier's account as a credit"
-      ],
-      "answer": "B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account",
-      "explanation": "With price control S the standard doesn't change on goods receipt; the PO-vs-standard gap posts as a price variance.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7539770739957354497/"
-    },
-    {
-      "day": 18,
-      "date": "Dec 19",
-      "title": "Cycle count variance during picking (Infor M3)",
-      "question": "You're running a cycle count on a fast-moving item in M3. The counter reports 92 for one location; M3 on-hand says 100. While the count was happening, the picking team reported a couple of pick lists from that same location. What's the right move?",
-      "options": [
-        "A) Approve the -8 adjustment. The counter physically saw 92",
-        "B) Check what was picked or moved from that location during the count, then recount before approving",
-        "C) Block the item for all orders until year-end",
-        "D) Ignore it. Eight units is under 10%, so it doesn't matter"
-      ],
-      "answer": "B) Check what was picked or moved from that location during the count, then recount before approving",
-      "explanation": "A count taken while picks are being reported can be off by exactly what was picked; reconcile and recount before posting the adjustment.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7540132412480126977/"
-    },
-    {
-      "day": 19,
-      "date": "Dec 20",
-      "title": "Goods received, invoice in January (any ERP)",
-      "question": "Your fiscal year ends December 31. Raw material arrives on December 28 and is received in the ERP. The supplier's invoice won't show up until January 8. How should December's books handle it?",
-      "options": [
-        "A) Do nothing until the invoice arrives. No invoice, no cost",
-        "B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January",
-        "C) Reverse the receipt and receive it again in January",
-        "D) Post the whole amount straight to the supplier as if the invoice was already in"
-      ],
-      "answer": "B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January",
-      "explanation": "The obligation exists when the goods arrive, so December carries the cost and the GR/IR liability.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7540496979659862016/"
-    },
-    {
-      "day": 20,
-      "date": "Dec 21",
-      "title": "Credit stop on a rush order (Infor M3)",
-      "question": "A long-time customer places a rush order on December 21. M3 stops it for credit because the order would take them over their credit limit. Sales says they always pay, just a little late in December, and they want it shipped today. What's the right way to handle it?",
-      "options": [
-        "A) Delete the order and enter it again in two smaller orders",
-        "B) Raise the customer's credit limit permanently so this stops happening",
-        "C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why",
-        "D) Have someone change the order status by hand so it skips the credit check"
-      ],
-      "answer": "C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why",
-      "explanation": "A one-off release with a reason keeps the control in place; raising the limit or bypassing the check removes it.",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7540858152620261377/"
-    },
-    {
-      "day": 21,
-      "date": "Dec 22",
-      "title": "Consignment stock at year-end (any ERP)",
-      "question": "In November you shipped $40,000 of parts to a customer's site on consignment. They only pay for what they use. By December 31 they've used $15,000 worth and been invoiced for it. The other $25,000 is on their shelves. Whose inventory is that $25,000 at year-end?",
-      "options": [
-        "A) The customer's. It's in their building",
-        "B) Yours, until they use it or buy it",
-        "C) Nobody's until the customer sends a count",
-        "D) Split 50/50 until it's used"
-      ],
-      "answer": "",
-      "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7541219717680844800/"
-    }
-  ],
-  "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
+ "updated": "2026-12-23",
+ "players": [
+  {
+   "name": "Kelly Noto",
+   "points": 28,
+   "correct": 8,
+   "firsts": 7,
+   "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+   "name": "Abhishek Agrawal",
+   "points": 16,
+   "correct": 6,
+   "firsts": 2,
+   "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+   "name": "Disha Gaikwad",
+   "points": 4,
+   "correct": 1,
+   "firsts": 1,
+   "profile": "https://www.linkedin.com/in/disha-gaikwad-ba8193321/"
+  },
+  {
+   "name": "SignalEDI",
+   "points": 4,
+   "correct": 1,
+   "firsts": 1
+  },
+  {
+   "name": "Bianca van Tol",
+   "points": 3,
+   "correct": 1,
+   "firsts": 1,
+   "profile": "https://www.linkedin.com/in/bianca-van-tol-6208b428/"
+  },
+  {
+   "name": "Shiva Sai",
+   "points": 3,
+   "correct": 1,
+   "firsts": 1
+  },
+  {
+   "name": "Ahmed Ebrahim Mohammed",
+   "points": 2,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/ahmed9116/"
+  },
+  {
+   "name": "Jonathan Pepper",
+   "points": 2,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/jonpepper/"
+  },
+  {
+   "name": "Richard Burchfiel",
+   "points": 2,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/richard-burchfiel/"
+  },
+  {
+   "name": "Guilherme Galhardo",
+   "points": 1,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/guilherme-galhardo-484b69a3/"
+  },
+  {
+   "name": "Shraddha Pawan",
+   "points": 1,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/shraddha-p-598872190/"
+  },
+  {
+   "name": "Simran Vishwakarma",
+   "points": 1,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/simran-vishwakarma-80285115a/"
+  },
+  {
+   "name": "William Vaughn",
+   "points": 1,
+   "correct": 1,
+   "firsts": 0,
+   "profile": "https://www.linkedin.com/in/william-vaughn-5b980590/"
+  }
+ ],
+ "quizzes": [
+  {
+   "day": 1,
+   "date": "Dec 2",
+   "title": "Order won't allocate",
+   "question": "A customer order line won't allocate. The stock is physically on the shelf, and MMS002 shows it on hand. Which program do you open first to check the balance ID and its status?",
+   "options": [
+    "A) CRS610",
+    "B) PPS200",
+    "C) MMS060",
+    "D) OIS100"
+   ],
+   "answer": "C) MMS060",
+   "explanation": "MMS060 shows each balance ID with its location and status. A blocked or wrong status is usually why stock on the shelf won't allocate.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7533979260831588352/"
+  },
+  {
+   "day": 2,
+   "date": "Dec 3",
+   "title": "Invoice blocked for payment (SAP)",
+   "question": "A vendor calls asking why they haven't been paid. AP posted their invoice in MIRO last week, but the invoice price came in 4% above the PO price, so SAP blocked it for payment. Purchasing confirms the new price is fine. Which transaction does AP use to review and release that blocked invoice?",
+   "options": [
+    "A) MIGO",
+    "B) MRBR",
+    "C) FB60",
+    "D) ME23N"
+   ],
+   "answer": "B) MRBR",
+   "explanation": "MRBR is SAP's Release Blocked Invoices transaction, where AP reviews invoices blocked for price or quantity variances and releases them for payment.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7534331316016676864/"
+  },
+  {
+   "day": 3,
+   "date": "Dec 4",
+   "title": "Short-paid invoice (any ERP)",
+   "question": "A customer's invoice has terms of 2/10 net 30. They pay on day 25 and take the 2% discount anyway, so the payment comes in 2% short. Your AR clerk asks what to do with it.",
+   "options": [
+    "A) Write off the 2% as a discount, it's small",
+    "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
+    "C) Issue a 2% credit memo so the invoice closes",
+    "D) Reject the whole payment and send it back"
+   ],
+   "answer": "B) Apply the payment, leave the 2% open as a deduction and contact the customer",
+   "explanation": "The 10-day discount window under 2/10 net 30 had passed, so the discount wasn't earned. You still apply the cash and track the gap as a deduction instead of writing it off or crediting it.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7534693757204549633/"
+  },
+  {
+   "day": 4,
+   "date": "Dec 5",
+   "title": "New warehouse won't post (Business Central)",
+   "question": "Your company just opened a new warehouse, location code EAST. The first purchase receipt there fails with an error saying the posting setup doesn't exist for Location EAST and Inventory Posting Group RESALE. Purchasing is waiting. Which page do you fix?",
+   "options": [
+    "A) General Posting Setup",
+    "B) Inventory Posting Setup",
+    "C) Item Journal Templates",
+    "D) No. Series"
+   ],
+   "answer": "B) Inventory Posting Setup",
+   "explanation": "In Business Central, every combination of location and inventory posting group needs its own line on the Inventory Posting Setup page, with the inventory accounts filled in, before stock can post to that location.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7535056100493119488/"
+  },
+  {
+   "day": 5,
+   "date": "Dec 6",
+   "title": "Month-end close (NetSuite)",
+   "question": "It's the 3rd and finance is closing November. AP has finished, but someone keeps entering vendor bills dated November 30. AR still has a few customer invoices to post into November before the end of the day. On the Period Close Checklist, what do you do right now?",
+   "options": [
+    "A) Lock A/R",
+    "B) Lock A/P",
+    "C) Close the period",
+    "D) Revalue open foreign currency balances"
+   ],
+   "answer": "B) Lock A/P",
+   "explanation": "On NetSuite's Period Close Checklist, Lock A/P stops new payables transactions in that period while AR can keep posting. Closing the period would lock everyone out.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7535418477654781952/"
+  },
+  {
+   "day": 6,
+   "date": "Dec 7",
+   "title": "MRP ignores stock on hand (Epicor)",
+   "question": "Part 10-445 shows 500 on hand in your warehouse. Open demand is only 200. But every MRP run keeps suggesting a new purchase order for the full 200. Purchasing is annoyed, and the planner swears the stock is real and good. What's the most likely reason?",
+   "options": [
+    "A) MRP ran with the wrong cutoff date",
+    "B) The 500 are in a bin flagged non-nettable",
+    "C) The part's lead time is too long",
+    "D) The customer orders are firmed"
+   ],
+   "answer": "B) The 500 are in a bin flagged non-nettable",
+   "explanation": "Epicor MRP ignores non-nettable bins when it nets supply against demand, so it plans as if the stock isn't there.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7535780897950941185/"
+  },
+  {
+   "day": 7,
+   "date": "Dec 8",
+   "title": "EDI orders stopped arriving (any ERP)",
+   "question": "Your biggest retail customer sends orders by EDI. Since Friday, none of their 850 purchase orders have turned into sales orders. The customer swears they sent them. Your ERP shows no errors and nothing is stuck in sales. What do you check first?",
+   "options": [
+    "A) Restart the ERP application server",
+    "B) Check the EDI or integration error queue for rejected 850s",
+    "C) Ask the customer to email the POs instead",
+    "D) Have customer service key the orders by hand"
+   ],
+   "answer": "B) Check the EDI or integration error queue for rejected 850s",
+   "explanation": "When orders stop arriving with no error in the ERP itself, the usual cause is that the inbound documents failed validation upstream (unknown item, new ship-to, price mismatch) and are sitting in an error queue nobody watches.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7536143249498021888/"
+  },
+  {
+   "day": 8,
+   "date": "Dec 9",
+   "title": "Customer return after invoicing (SAP Business One)",
+   "question": "A customer sends back 10 units. They were delivered and invoiced two weeks ago. The units are fine and can go back on the shelf, and the customer should get credit. Which document do you create in SAP Business One?",
+   "options": [
+    "A) Return, based on the delivery",
+    "B) A/R Credit Memo, based on the A/R Invoice",
+    "C) A/R Down Payment Invoice",
+    "D) Inventory Posting"
+   ],
+   "answer": "B) A/R Credit Memo based on the A/R Invoice",
+   "explanation": "In SAP Business One, once the goods are invoiced, the credit memo both credits the customer and puts the items back into stock. The Return document is for goods that were delivered but not yet invoiced.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7536505634603610112/"
+  },
+  {
+   "day": 9,
+   "date": "Dec 10",
+   "title": "Spot the cutover mistake (any ERP)",
+   "question": "Spot the mistake in this go-live plan. 1. Friday 6 PM: freeze master data changes. 2. Saturday: load open POs and open sales orders. 3. Sunday: load opening inventory balances. 4. Monday 7 AM: users start working in the new ERP. 5. Monday afternoon: reconcile inventory value to the old system. Which step is the problem?",
+   "options": [
+    "A) Step 1",
+    "B) Step 2",
+    "C) Step 5",
+    "D) Nothing, the plan is fine"
+   ],
+   "answer": "C) Step 5",
+   "explanation": "Inventory and open-order balances must be reconciled to the old system and signed off before users start transacting, not after. Once people post in the new system, a load error gets mixed in with real activity and is much harder to fix.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7536868046888505344/"
+  },
+  {
+   "day": 10,
+   "date": "Dec 11",
+   "title": "Invoices missing from the GL (Oracle Fusion)",
+   "question": "Last week of the month. AP says every supplier invoice for the period is entered and validated in Oracle Fusion Payables, no holds. But the trial balance shows the AP liability account way short. The GL period is open. What's the most likely reason?",
+   "options": [
+    "A) The invoices still need a manager's approval to count",
+    "B) Create Accounting hasn't been run in final mode and transferred to the GL",
+    "C) The GL period has to be closed first",
+    "D) The suppliers' bank accounts aren't set up"
+   ],
+   "answer": "B) Create Accounting hasn't been run in final mode and transferred to the GL",
+   "explanation": "In Oracle Fusion, validated Payables invoices only reach the general ledger after Subledger Accounting creates the final journal entries and transfers them. Validation alone doesn't touch the GL.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7537230474004324352/"
+  },
+  {
+   "day": 11,
+   "date": "Dec 12",
+   "title": "Item missing in the new company (Dynamics 365 SCM)",
+   "question": "Your company just set up a second legal entity for a new plant. The product team created a new item in Product information management last week, and it works fine on sales orders in the main company. Someone in the new entity tries to add the same item to a sales order and the system can't find it. What's the first thing you check?",
+   "options": [
+    "A) Whether the product has been released to the new legal entity",
+    "B) Whether a sales price is set up for the item",
+    "C) Whether the warehouse in the new entity is blocked",
+    "D) Whether the customer is on credit hold"
+   ],
+   "answer": "A) Whether the product has been released to the new legal entity",
+   "explanation": "In Dynamics 365 Supply Chain Management a product created in Product information management has to be released to each legal entity before it can be used on orders there.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7537592781280653312/"
+  },
+  {
+   "day": 12,
+   "date": "Dec 13",
+   "title": "Shipped but no revenue (Infor M3)",
+   "question": "It's the 30th. Your sales manager says a big batch of orders shipped yesterday, but finance doesn't see the revenue. The order lines are all sitting at status 66. What's going on?",
+   "options": [
+    "A) The picking lists were never reported",
+    "B) The lines are delivered but the invoices haven't been created yet",
+    "C) The customer's credit limit blocked them",
+    "D) The orders were shipped from the wrong warehouse"
+   ],
+   "answer": "B) The lines are delivered but the invoices haven't been created yet",
+   "explanation": "In M3, status 66 means delivered; the line only moves to 77 once the invoice is created, and that's when it shows up as revenue.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7537958573276925953/"
+  },
+  {
+   "day": 13,
+   "date": "Dec 14",
+   "title": "Machine booked to repairs (any ERP)",
+   "question": "A $48,000 packaging machine arrived December 10 and went into use on the 15th. AP posted the supplier invoice straight to the repairs and maintenance expense account. Your capitalization threshold is $5,000. The controller spots it during the year-end review. What's the right fix?",
+   "options": [
+    "A) Leave it, it's the same fiscal year either way",
+    "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
+    "C) Reverse the invoice and ask the supplier to rebill in January",
+    "D) Move it to prepaid expenses"
+   ],
+   "answer": "B) Reclassify it to a fixed asset with an in-service date of Dec 15",
+   "explanation": "It's above the capitalization threshold, so it belongs on the balance sheet, and depreciation starts from when it went into use.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7538319365176451072/"
+  },
+  {
+   "day": 14,
+   "date": "Dec 15",
+   "title": "Short pick on a picking list (Infor M3)",
+   "question": "A picker is working a picking list for a customer order. The line says 40 cartons from location A-12. There are only 32 on the shelf. The truck leaves in an hour and the supervisor wants the list closed. What's the right move in M3?",
+   "options": [
+    "A) Report all 40 as picked so the list closes, and sort it out after",
+    "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
+    "C) Delete the order line and re-enter it tomorrow",
+    "D) Change the item's default location and rerun allocation"
+   ],
+   "answer": "B) Report the 32 actually picked and let the 8 follow the order's backorder rules",
+   "explanation": "Reporting the full quantity puts phantom stock out the door and the balance goes wrong; the shortfall should follow the order type's backorder rules.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7538684484485951488/"
+  },
+  {
+   "day": 15,
+   "date": "Dec 16",
+   "title": "Expired tax exemption (any ERP)",
+   "question": "A long-time customer is set up as tax exempt in your ERP, so no sales tax is charged on their invoices. During a year-end review, someone notices their exemption certificate on file expired in October. They've placed three orders since. Nobody's heard from them about a renewal. What should happen now?",
+   "options": [
+    "A) Nothing, they've always been exempt so it carries over",
+    "B) Start charging tax and update their setup until a valid certificate is on file",
+    "C) Keep them exempt but add a note on the customer record",
+    "D) Credit the three invoices and rebill them next year"
+   ],
+   "answer": "B) Start charging tax and update their setup until a valid certificate is on file",
+   "explanation": "The exemption only holds while a valid certificate backs it; without one, the seller is on the hook for the uncollected tax.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7539042879399243776/"
+  },
+  {
+   "day": 16,
+   "date": "Dec 17",
+   "title": "Supplier bank change by email (Infor M3)",
+   "question": "It's two days before your year-end payment run. AP gets an email from one of your bigger suppliers: their usual contact, their logo, saying they've changed banks, new account details attached, please update before the next payment. The supplier record in CRS620 still has the old bank. What do you do?",
+   "options": [
+    "A) Update the bank details in M3 right away so the payment isn't late",
+    "B) Reply to the email and ask them to confirm the new account",
+    "C) Call the supplier on the number already on file to confirm, and have a second person approve the change",
+    "D) Put the supplier on hold until next year"
+   ],
+   "answer": "C) Call the supplier on the number already on file to confirm, and have a second person approve the change",
+   "explanation": "Bank changes by email are a classic invoice-fraud move; confirm on a number you already trust and use a second approver.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7539408753075347456/"
+  },
+  {
+   "day": 17,
+   "date": "Dec 18",
+   "title": "Standard price vs PO price (SAP S/4HANA)",
+   "question": "A raw material is set up with standard price control (price control S) at $10.00 per kg. A supplier raised prices, so the new purchase order is at $11.50 per kg. You receive 1,000 kg against that PO. What happens to the valuation?",
+   "options": [
+    "A) The material's standard price updates to $11.50 automatically",
+    "B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account",
+    "C) The goods receipt is blocked until someone changes the standard",
+    "D) The extra $1,500 is posted to the supplier's account as a credit"
+   ],
+   "answer": "B) Inventory is valued at $10.00 and the $1,500 difference goes to a price difference account",
+   "explanation": "With price control S the standard doesn't change on goods receipt; the PO-vs-standard gap posts as a price variance.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7539770739957354497/"
+  },
+  {
+   "day": 18,
+   "date": "Dec 19",
+   "title": "Cycle count variance during picking (Infor M3)",
+   "question": "You're running a cycle count on a fast-moving item in M3. The counter reports 92 for one location; M3 on-hand says 100. While the count was happening, the picking team reported a couple of pick lists from that same location. What's the right move?",
+   "options": [
+    "A) Approve the -8 adjustment. The counter physically saw 92",
+    "B) Check what was picked or moved from that location during the count, then recount before approving",
+    "C) Block the item for all orders until year-end",
+    "D) Ignore it. Eight units is under 10%, so it doesn't matter"
+   ],
+   "answer": "B) Check what was picked or moved from that location during the count, then recount before approving",
+   "explanation": "A count taken while picks are being reported can be off by exactly what was picked; reconcile and recount before posting the adjustment.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7540132412480126977/"
+  },
+  {
+   "day": 19,
+   "date": "Dec 20",
+   "title": "Goods received, invoice in January (any ERP)",
+   "question": "Your fiscal year ends December 31. Raw material arrives on December 28 and is received in the ERP. The supplier's invoice won't show up until January 8. How should December's books handle it?",
+   "options": [
+    "A) Do nothing until the invoice arrives. No invoice, no cost",
+    "B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January",
+    "C) Reverse the receipt and receive it again in January",
+    "D) Post the whole amount straight to the supplier as if the invoice was already in"
+   ],
+   "answer": "B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January",
+   "explanation": "The obligation exists when the goods arrive, so December carries the cost and the GR/IR liability.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7540496979659862016/"
+  },
+  {
+   "day": 20,
+   "date": "Dec 21",
+   "title": "Credit stop on a rush order (Infor M3)",
+   "question": "A long-time customer places a rush order on December 21. M3 stops it for credit because the order would take them over their credit limit. Sales says they always pay, just a little late in December, and they want it shipped today. What's the right way to handle it?",
+   "options": [
+    "A) Delete the order and enter it again in two smaller orders",
+    "B) Raise the customer's credit limit permanently so this stops happening",
+    "C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why",
+    "D) Have someone change the order status by hand so it skips the credit check"
+   ],
+   "answer": "C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why",
+   "explanation": "A one-off release with a reason keeps the control in place; raising the limit or bypassing the check removes it.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7540858152620261377/"
+  },
+  {
+   "day": 21,
+   "date": "Dec 22",
+   "title": "Consignment stock at year-end (any ERP)",
+   "question": "In November you shipped $40,000 of parts to a customer's site on consignment. They only pay for what they use. By December 31 they've used $15,000 worth and been invoiced for it. The other $25,000 is on their shelves. Whose inventory is that $25,000 at year-end?",
+   "options": [
+    "A) The customer's. It's in their building",
+    "B) Yours, until they use it or buy it",
+    "C) Nobody's until the customer sends a count",
+    "D) Split 50/50 until it's used"
+   ],
+   "answer": "B) Yours, until they use it or buy it",
+   "explanation": "Consignment stock stays the shipper's inventory until the customer uses or buys it, usually tracked in a separate consignment location.",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7541219717680844800/"
+  },
+  {
+   "day": 22,
+   "date": "Dec 23",
+   "title": "Short shelf life rejected at the dock (Infor M3)",
+   "question": "You sell a chilled, lot-controlled product with expiry dates. A grocery customer only accepts product with at least 30 days of shelf life left. M3 allocated a lot that expires in 9 days, and the customer rejected the pallet at their dock. What's the best fix so it doesn't happen again?",
+   "options": [
+    "A) Tell the warehouse to always check expiry dates by eye before loading",
+    "B) Stop using expiry dates for that item",
+    "C) Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left",
+    "D) Allocate everything manually for that customer from now on"
+   ],
+   "answer": "",
+   "explanation": "",
+   "post": "https://www.linkedin.com/feed/update/urn:li:share:7541581673801596928/"
+  }
+ ],
+ "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"
 }

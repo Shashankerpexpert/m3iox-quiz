@@ -1,4 +1,52 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</guid><pubDate>Tue, 22 Dec 2026 17:37:00 -0600</pubDate><description>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Wednesday, food and lot control edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</guid><pubDate>Wed, 23 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Consignment stock stays yours until the customer uses or buys it.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+Infor M3 Wednesday, food and lot control edition.
+
+You sell a chilled product with lot control and expiry dates. One big grocery customer only accepts product with at least 30 days of shelf life left. This morning M3 allocated a lot that expires in 9 days to their order, and the customer rejected the whole pallet at their dock.
+
+What&#x27;s the best fix so it doesn&#x27;t happen again?
+
+A) Tell the warehouse to always check expiry dates by eye before loading
+B) Stop using expiry dates for that item
+C) Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left
+D) Allocate everything manually for that customer from now on
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #FoodAndBeverage</description></item><item><title>A question for everyone who works in Infor M3.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-6-company-claude-m3-question.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-6-company-claude-m3-question.html</guid><pubDate>Wed, 23 Dec 2026 11:21:00 -0600</pubDate><description>A question for everyone who works in Infor M3.
+
+@[Infor](urn:li:organization:1711) and @[Anthropic](urn:li:organization:74126343) now have a connector that lets M3 users work with Claude: ask about a late order in plain language, see which production runs and customer deliveries depend on it, compare the options, and approve the fix. It runs through Infor Velocity Suite and keeps your existing M3 roles, permissions and approvals.
+
+We think the interesting part isn&#x27;t the chat. It&#x27;s the approval step. Today a buyer checks three screens and a spreadsheet before expediting a PO. If that becomes one conversation, the controls around who can approve what become the whole story.
+
+So we&#x27;re curious:
+
+Would you let an AI assistant suggest the fix and you click approve?
+
+Or do you want it to stop at &quot;here&#x27;s what I found&quot; and leave the action to you?
+
+Tell us in the comments. Buyers, planners and M3 admins especially.
+
+#InforM3 #AI #ERP</description></item><item><title>One detail from DHL Supply Chain&#x27;s peak season stood out to me: they rent some of their robots.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-1-dhl-rented-robots.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-1-dhl-rented-robots.html</guid><pubDate>Wed, 23 Dec 2026 07:53:00 -0600</pubDate><description>One detail from DHL Supply Chain&#x27;s peak season stood out to me: they rent some of their robots.
+
+According to Supply Chain Dive, DHL has kept holiday hiring steady for the past few years by giving robots more of the work. It buys some robots for use across sites and rents others just for the peak surge. The robots fetch items in the warehouse and bring them to the workers, so people walk a lot less.
+
+Renting for peak is a smart way to think about automation if you&#x27;re not DHL. You don&#x27;t have to bet the whole building on robots to get some of the benefit in the busiest six weeks of the year.
+
+But it only works if a few things are already in place:
+
+Your locations and inventory are accurate. A robot sent to an empty bin is just a fast way to waste a trip.
+
+Your WMS can hand out work to people and robots from the same queue.
+
+You can turn it on for November and back off in January without a six-month integration project each time.
+
+If you could add automation for just your peak weeks, which job would you hand off first?
+
+#Warehouse #Robotics #Peak</description></item><item><title>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</guid><pubDate>Tue, 22 Dec 2026 17:37:00 -0600</pubDate><description>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.
 
 Miss the cutoff by ten minutes and an order that was &quot;shipped today&quot; becomes a late Christmas gift.
 
@@ -173,52 +221,4 @@ D) Post the whole amount straight to the supplier as if the invoice was already 
 Comment your letter, then lock it in on the leaderboard so it counts:
 shashankerpexpert.github.io/m3iox-quiz
 
-#YearEnd #Accounting</description></item><item><title>Our first week with a page that actually posts. Here&#x27;s the short version of what came up.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-6-company-week-recap.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-6-company-week-recap.html</guid><pubDate>Sun, 20 Dec 2026 11:16:00 -0600</pubDate><description>Our first week with a page that actually posts. Here&#x27;s the short version of what came up.
-
-The quiz people argued about most: a supplier emails new bank details two days before the year-end payment run. The right call is to phone them on the number you already have and get a second person to approve. That one question covers a big share of real invoice fraud.
-
-The most useful warehouse topic: fake pickups. A truck with the right logo isn&#x27;t proof it&#x27;s the right driver.
-
-And on the ERP side, the gap we keep seeing is AI tools and integrations getting access to systems the security team never looks at.
-
-Leaderboard for the ERP quiz right now: Kelly Noto, Abhishek Agrawal and Disha Gaikwad at the top. You can still join this week: shashankerpexpert.github.io/m3iox-quiz
-
-What should we cover next week? Infor M3, warehouse, year-end close, something else?
-
-#InforM3 #ERP #SupplyChain</description></item><item><title>Sunday scoreboard for the ERP quiz.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-4-scoreboard-week3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-4-scoreboard-week3.html</guid><pubDate>Sun, 20 Dec 2026 11:16:00 -0600</pubDate><description>Sunday scoreboard for the ERP quiz.
-
-Kelly Noto 19
-Abhishek Agrawal 10
-Disha Gaikwad 4
-SignalEDI 4
-Bianca van Tol 3
-Shiva Sai 3
-
-Kelly has pulled clear this week, and first-correct answers are what did it. Thank you to everyone who&#x27;s been commenting, arguing about the options, and telling me when a question could&#x27;ve been worded better. That&#x27;s honestly the best part.
-
-There are still eleven quizzes left before the year ends, so nobody&#x27;s out of it. Infor M3 questions every other day, other ERPs in between.
-
-New this week: the M3IOX LLC company page now posts every day too. If you like this kind of content, give it a follow.
-
-Join in or check your score here:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #ERP</description></item><item><title>Ocean rates from Asia to Europe are climbing fast again.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-1-asia-europe-rates.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-1-asia-europe-rates.html</guid><pubDate>Sun, 20 Dec 2026 07:53:00 -0600</pubDate><description>Ocean rates from Asia to Europe are climbing fast again.
-
-Xeneta&#x27;s daily index had Far East to North Europe spot rates at $4,617 per 40-foot container on December 18, up about 15% in a single week. The Shanghai Containerized Freight Index was up around 2.6% on the week too.
-
-The usual pattern is back. Shippers try to get goods moving before Lunar New Year in February, carriers add surcharges, and spot prices jump.
-
-If you import, a few things are worth doing this week rather than in January:
-
-Look at which POs are actually due to ship before the holiday and which can wait. Not every order needs to fight for space.
-
-Check what landed cost your ERP is using for incoming goods. If freight is a fixed estimate from last summer, your margins on those items are already wrong.
-
-Talk to your forwarder about what&#x27;s contract and what&#x27;s spot. The difference matters a lot more in weeks like this.
-
-Freight cost is one of those numbers that quietly changes your item costs without anyone noticing until the month-end review.
-
-Importers: are you seeing these increases yet, or are you on contract rates?
-
-#Shipping #SupplyChain #Freight</description></item></channel></rss>
+#YearEnd #Accounting</description></item></channel></rss>
