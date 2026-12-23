@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Wednesday, food and lot control edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</guid><pubDate>Wed, 23 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Consignment stock stays yours until the customer uses or buys it.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</guid><pubDate>Wed, 23 Dec 2026 17:36:00 -0600</pubDate><description>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.
+
+To be fair, EWM is a very capable WMS. If you run SAP, have big, complex DCs with heavy automation, and a team that knows SAP well, it&#x27;s a strong choice. It&#x27;s tightly tied into SAP, and that&#x27;s a big advantage for an SAP shop.
+
+Where it gets harder is the mid-size picture:
+
+You don&#x27;t run SAP, or you run more than one ERP after an acquisition.
+
+Your warehouses are conventional. Racking, forklifts, handhelds, maybe a few conveyors.
+
+You don&#x27;t have SAP specialists in-house, and every change needs a project.
+
+That&#x27;s the gap we built WMSOX for. It works with whatever ERP you already have, M3, NetSuite, SAP, Dynamics or others, and it&#x27;s set up for regular warehouse work: receiving, put-away, picking by carrier cutoff, cycle counts, shipping.
+
+The honest test I&#x27;d use: how many of EWM&#x27;s big features would you actually turn on in year one? If the answer is &quot;a handful,&quot; you may be paying for a system you won&#x27;t use.
+
+Running EWM or looking at it? What made you choose it, or not?
+
+#WMS #SAPEWM #Warehouse</description></item><item><title>Quiz: Infor M3 Wednesday, food and lot control edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</guid><pubDate>Wed, 23 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Consignment stock stays yours until the customer uses or buys it.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -203,22 +221,4 @@ That&#x27;s a big part of what our M3 support work is: keeping the system clean,
 
 If you run M3, which of these would you find first in yours?
 
-#InforM3 #ERP #M3Support</description></item><item><title>Quiz: Today&#x27;s is for anyone closing the books this month, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-2-game-grni-year-end.html</guid><pubDate>Sun, 20 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Check what was picked from that location during the count and recount before approving.
-
-Leaderboard right now: Kelly Noto 19, Abhishek Agrawal 10, Disha Gaikwad 4.
-
-Today&#x27;s is for anyone closing the books this month, any ERP.
-
-Your fiscal year ends December 31. A shipment of raw material arrives on December 28 and is received in the ERP. The supplier&#x27;s invoice won&#x27;t show up until January 8.
-
-How should December&#x27;s books handle it?
-
-A) Do nothing until the invoice arrives. No invoice, no cost
-B) The receipt records the cost and a liability in December through the goods received not invoiced account, then it clears when the invoice is matched in January
-C) Reverse the receipt and receive it again in January
-D) Post the whole amount straight to the supplier as if the invoice was already in
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#YearEnd #Accounting</description></item></channel></rss>
+#InforM3 #ERP #M3Support</description></item></channel></rss>
