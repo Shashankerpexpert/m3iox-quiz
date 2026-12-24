@@ -1,4 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</guid><pubDate>Wed, 23 Dec 2026 17:36:00 -0600</pubDate><description>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</guid><pubDate>Thu, 24 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.
+
+A business customer emails on December 28: they want to return 200 units of an item they over-ordered for the holidays, and they&#x27;d like the credit right away so their January invoice is lower.
+
+What&#x27;s the usual best practice?
+
+A) Credit them now. They&#x27;re a good customer
+B) Issue a return authorization and credit them once the goods are received and inspected
+C) Refuse all returns after Christmas
+D) Credit half now and half when the goods arrive
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+Merry Christmas to everyone playing along.
+
+#Returns #OrderToCash</description></item><item><title>Myth vs reality, Christmas Eve edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-6-company-myth-data.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-6-company-myth-data.html</guid><pubDate>Thu, 24 Dec 2026 11:36:00 -0600</pubDate><description>Myth vs reality, Christmas Eve edition.
+
+Myth: &quot;Once we&#x27;re on the new ERP, our data problems go away.&quot;
+
+Reality: you move the data you have. Duplicate customers, old item numbers nobody uses, suppliers with three different addresses. All of it lands in the shiny new system unless someone cleans it first.
+
+What we&#x27;ve seen work on M3 and other ERP projects:
+
+Pick an owner for each kind of master data before the project starts, not during testing.
+
+Clean in the old system, early. It&#x27;s cheaper to fix a record once than to migrate it and fix it again.
+
+Decide what doesn&#x27;t come over at all. Items with no movement in years usually don&#x27;t need a new home.
+
+A quiet week between Christmas and New Year is actually a great time to start this.
+
+What&#x27;s the messiest data you&#x27;ve had to bring into a new system?
+
+Merry Christmas from all of us at M3IOX.
+
+#ERP #InforM3 #DataQuality</description></item><item><title>Christmas Eve feels like the right day to look back at what a year it&#x27;s been for anyone who moves goods.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-1-year-in-supply-chain.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-1-year-in-supply-chain.html</guid><pubDate>Thu, 24 Dec 2026 07:42:00 -0600</pubDate><description>Christmas Eve feels like the right day to look back at what a year it&#x27;s been for anyone who moves goods.
+
+Looking at the year-end roundups from Logistics Management and Supply Chain Dive, a few things stood out to me:
+
+The Supreme Court blocked the broad tariff plan, after months of companies rebuilding their sourcing around it.
+
+Strikes on Iran and the threat to the Strait of Hormuz snarled global shipping and pushed fuel costs around.
+
+FedEx finished spinning off FedEx Freight, and Amazon launched Supply Chain Services, which a lot of people read as a big shift in freight.
+
+Stockpiling drove import volumes, and ports kept building. Georgia got approval for a new terminal that will take Savannah to about 12 million TEUs.
+
+If I had to sum up 2026 in one line: the plan changed every quarter, and the companies that did well were the ones whose systems let them change with it.
+
+To everyone working a warehouse shift, driving a route, or closing the books today, thank you. Merry Christmas.
+
+What was the biggest supply chain surprise of the year for you?
+
+#SupplyChain #Logistics #YearInReview</description></item><item><title>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</guid><pubDate>Wed, 23 Dec 2026 17:36:00 -0600</pubDate><description>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.
 
 To be fair, EWM is a very capable WMS. If you run SAP, have big, complex DCs with heavy automation, and a team that knows SAP well, it&#x27;s a strong choice. It&#x27;s tightly tied into SAP, and that&#x27;s a big advantage for an SAP shop.
 
@@ -153,72 +211,4 @@ The question I always ask is: what will your operations look like in five years,
 
 Have you been through this decision? Which way did you go, and would you choose the same again?
 
-#InforM3 #ERP #BusinessCentral</description></item><item><title>Quiz: Infor M3 Monday, order-to-cash edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-2-game-m3-credit-stop.html</guid><pubDate>Mon, 21 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. The receipt books the cost and a GR/IR liability in December; the January invoice just clears it.
-
-Leaderboard right now: Kelly Noto 20, Abhishek Agrawal 14, Disha Gaikwad 4.
-
-Infor M3 Monday, order-to-cash edition.
-
-A long-time customer places a rush order on December 21. M3 stops it for credit because the order would take them over their credit limit. Sales says they always pay, just a little late in December, and they want it shipped today.
-
-What&#x27;s the right way to handle it?
-
-A) Delete the order and enter it again in two smaller orders
-B) Raise the customer&#x27;s credit limit permanently so this stops happening
-C) Credit control reviews the account and, if it makes sense, releases this one order with a note on why
-D) Have someone change the order status by hand so it skips the credit check
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #OrderToCash</description></item><item><title>Monday M3 tip from our team.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-6-company-m3-tip-views.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-6-company-m3-tip-views.html</guid><pubDate>Mon, 21 Dec 2026 11:27:00 -0600</pubDate><description>Monday M3 tip from our team.
-
-A lot of M3 users export a list to Excel every morning just to filter it, sort it and hide the columns they don&#x27;t need. Then they do it again tomorrow.
-
-Most M3 list programs let you save your own view instead. Pick the columns you care about, set the sort order and filters you use every day, and save it. Next time you open the program, it&#x27;s already the way you want it.
-
-It sounds small. Across a purchasing or customer service team, it can save hours a week and cut down on the old spreadsheets floating around.
-
-If your team still lives in exports, ask your M3 admin or partner to set up shared views for the most-used programs.
-
-Which M3 screen does your team export the most?
-
-#InforM3 #M3Tips #ERP</description></item><item><title>If you&#x27;re finishing a 2027 budget this week, here&#x27;s a number worth putting next to your freight and...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-1-kearney-costs-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-1-kearney-costs-2027.html</guid><pubDate>Mon, 21 Dec 2026 07:39:00 -0600</pubDate><description>If you&#x27;re finishing a 2027 budget this week, here&#x27;s a number worth putting next to your freight and warehouse lines.
-
-Kearney&#x27;s Supply Chain Institute expects global supply chain costs to rise somewhere between 2.7% and 6.7% by the second quarter of 2027, with big differences from market to market.
-
-That&#x27;s a wide range. Which end you land on depends a lot on where you buy, how you ship and how much of your cost is on spot rates.
-
-What I&#x27;d do with it:
-
-Don&#x27;t budget one flat increase across everything. Split it by lane and supplier region, because the spread is the whole story.
-
-Update the standard costs and landed cost estimates in your ERP early in the year, not after a quarter of margin surprises.
-
-Pick two or three numbers to watch monthly, like cost per shipment, freight as a percent of sales, and on-time receipts. If they move, you&#x27;ll see it before the quarter closes.
-
-Budgets usually break on the assumptions nobody revisits.
-
-How are you planning for supply chain costs in 2027? Flat increase, or lane by lane?
-
-#SupplyChain #Budget2027 #ERP</description></item><item><title>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-20-3-feature-m3-after-golive.html</guid><pubDate>Sun, 20 Dec 2026 17:49:00 -0600</pubDate><description>Go-live gets all the attention. The months after it are where an M3 system either settles in or slowly gets messy.
-
-Here&#x27;s what I look at when we pick up an M3 environment six months to a year after go-live:
-
-Old orders that never closed. Manufacturing orders and purchase orders from the cutover period, still open, still showing in planning and tying up numbers.
-
-The error queues nobody watches. MEC or ION messages failing every night, quietly, because the person who used to check them moved on.
-
-User access that only grew. People got extra roles during hypercare &quot;just for now&quot; and still have them.
-
-Workarounds that became the process. A spreadsheet next to M3 for something the system can actually do.
-
-Reports built for go-live that nobody opens anymore, and the ones people really need that never got built.
-
-None of this is dramatic. But a few hours of cleanup a month saves a lot of pain at year-end and before an upgrade or CloudSuite move.
-
-That&#x27;s a big part of what our M3 support work is: keeping the system clean, not just fixing tickets.
-
-If you run M3, which of these would you find first in yours?
-
-#InforM3 #ERP #M3Support</description></item></channel></rss>
+#InforM3 #ERP #BusinessCentral</description></item></channel></rss>
