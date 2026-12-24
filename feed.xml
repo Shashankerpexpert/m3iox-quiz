@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</guid><pubDate>Thu, 24 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</guid><pubDate>Thu, 24 Dec 2026 17:18:00 -0600</pubDate><description>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third quarter of 2026 (July to September).
+
+The growth was broad: about 13.1% in the Americas, 11.7% in Europe, the Middle East and Africa, and 9.9% in Asia-Pacific. They also said they expect the total contract value of new deals signed in 2026 to come in well above €8 billion, from a pipeline of more than €36 billion.
+
+The reason they gave is the interesting part. Manufacturers and retailers are restructuring their supply chains because of trade and geopolitical swings, and a lot of them are handing warehouse work to a partner instead of building it themselves.
+
+If you&#x27;re one of those companies, here&#x27;s what I&#x27;d watch when you outsource:
+
+Who owns the inventory data, and how fast you see it. Daily files aren&#x27;t enough anymore.
+
+How your ERP and the provider&#x27;s WMS talk to each other. Most outsourcing pain shows up as mismatched stock and late confirmations.
+
+What happens when you switch providers or bring work back in-house. Make sure your data and processes can move with you.
+
+Not investment advice, just what the numbers say about where warehouse work is going.
+
+Have you moved warehouse work to a 3PL this year, or brought it back?
+
+#Logistics #3PL #SupplyChain</description></item><item><title>Quiz: A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</guid><pubDate>Thu, 24 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -193,22 +211,4 @@ The bottleneck usually just moves one step down the line.
 
 If you run a DC, which part of receiving would you automate first?
 
-#Warehouse #Robotics #SupplyChain</description></item><item><title>&quot;Should we go with M3 or Business Central?&quot; comes up more than you&#x27;d think, usually from companies that...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-3-feature-m3-vs-business-central.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-21-3-feature-m3-vs-business-central.html</guid><pubDate>Mon, 21 Dec 2026 17:36:00 -0600</pubDate><description>&quot;Should we go with M3 or Business Central?&quot; comes up more than you&#x27;d think, usually from companies that are growing fast and feel squeezed by their current system.
-
-They&#x27;re built for different stages, and that&#x27;s the honest answer.
-
-Business Central is a good fit when you&#x27;re a smaller company with fairly standard processes, you want to be live quickly, and you&#x27;re comfortable with Microsoft partners adding apps for anything specialized.
-
-M3 makes more sense when manufacturing or distribution is the core of the business: several warehouses, multiple companies or countries, heavier supply chain planning, catch weight or lot control, and industry needs like food, fashion or equipment.
-
-Where people get it wrong:
-
-Picking the bigger system &quot;to grow into&quot; and then spending two years using a fraction of it.
-
-Picking the simpler one, then bolting on so many add-ons that it&#x27;s harder to run than the bigger system would have been.
-
-The question I always ask is: what will your operations look like in five years, and which system handles that without heavy customization?
-
-Have you been through this decision? Which way did you go, and would you choose the same again?
-
-#InforM3 #ERP #BusinessCentral</description></item></channel></rss>
+#Warehouse #Robotics #SupplyChain</description></item></channel></rss>
