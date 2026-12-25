@@ -1,4 +1,50 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</guid><pubDate>Thu, 24 Dec 2026 17:18:00 -0600</pubDate><description>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third quarter of 2026 (July to September).
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: A short Infor M3 one for Christmas Day.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</guid><pubDate>Fri, 25 Dec 2026 13:20:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Issue a return authorization and credit the customer once the goods are received and inspected.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+A short Infor M3 one for Christmas Day.
+
+A supplier invoice comes in for $10.80 per unit. The purchase order says $10.00. The goods were received in full, but the invoice won&#x27;t match because the price difference is over your tolerance.
+
+What should happen next?
+
+A) Change the price on the PO to $10.80 so the invoice matches
+B) Pay it. It&#x27;s only 8%
+C) Have the buyer check the agreed price, then either approve the variance with a reason or ask the supplier for a credit note
+D) Delete the invoice and wait for the supplier to call
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+Merry Christmas.
+
+#InforM3 #ProcureToPay</description></item><item><title>Merry Christmas from the M3IOX team.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-6-company-how-we-support.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-6-company-how-we-support.html</guid><pubDate>Fri, 25 Dec 2026 11:30:00 -0600</pubDate><description>Merry Christmas from the M3IOX team.
+
+Since it&#x27;s Friday, here&#x27;s a quick look at how we handle an M3 support ticket, because &quot;it&#x27;s fixed&quot; and &quot;it won&#x27;t happen again&quot; aren&#x27;t the same thing.
+
+First, we reproduce it. A screenshot of an error tells us what happened, not why.
+
+Then we find the real cause. Was it a setting, master data, an integration message, or someone using the screen in a way nobody planned for?
+
+We fix it, and we test the fix with the people who hit the problem.
+
+Last, we write down what happened and what to watch for. That note is what saves the next person an hour.
+
+Most of the value in support isn&#x27;t the fix. It&#x27;s the root cause and the note.
+
+What&#x27;s the one M3 issue your team keeps running into?
+
+#InforM3 #ERPSupport #M3IOX</description></item><item><title>Merry Christmas.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-1-christmas-note.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-1-christmas-note.html</guid><pubDate>Fri, 25 Dec 2026 07:49:00 -0600</pubDate><description>Merry Christmas.
+
+While most of us are home today, a lot of people aren&#x27;t. Drivers finishing last-mile routes. Warehouse teams on skeleton shifts so stores open on the 26th. The support desk person who answers when an integration fails at 2 AM. Finance folks already thinking about year-end close.
+
+Supply chains don&#x27;t take holidays, so the people who run them don&#x27;t get many either.
+
+If you&#x27;re working today, thank you. It&#x27;s noticed.
+
+And to everyone who&#x27;s read, commented, argued over quiz answers and shared these posts this month, thank you too. It&#x27;s made December a lot more fun.
+
+Wishing you and your family a peaceful Christmas.</description></item><item><title>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</guid><pubDate>Thu, 24 Dec 2026 17:18:00 -0600</pubDate><description>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third quarter of 2026 (July to September).
 
 The growth was broad: about 13.1% in the Americas, 11.7% in Europe, the Middle East and Africa, and 9.9% in Asia-Pacific. They also said they expect the total contract value of new deals signed in 2026 to come in well above €8 billion, from a pipeline of more than €36 billion.
 
@@ -158,57 +204,4 @@ This is how we built WMSOX. Pick work is planned around carrier cutoffs, and it 
 
 What&#x27;s your trick for making the last truck of the day?
 
-#WMS #Warehouse #Shipping</description></item><item><title>Quiz: Today&#x27;s works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-2-game-consignment-stock.html</guid><pubDate>Tue, 22 Dec 2026 13:14:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Credit control reviews the account and releases that one order with a note, without raising the limit for good.
-
-Leaderboard right now: Kelly Noto 24, Abhishek Agrawal 14, Disha Gaikwad 4.
-
-Today&#x27;s works in any ERP.
-
-In November you shipped $40,000 of parts to a customer&#x27;s site on consignment. They only pay you for what they actually use. By December 31 they&#x27;ve used $15,000 worth and been invoiced for it. The other $25,000 is sitting on their shelves.
-
-Whose inventory is that $25,000 at year-end?
-
-A) The customer&#x27;s. It&#x27;s in their building
-B) Yours, until they use it or buy it
-C) Nobody&#x27;s until the customer sends a count
-D) Split 50/50 until it&#x27;s used
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#Inventory #YearEnd</description></item><item><title>The M3IOX Brief, Issue 1: Infor M3 and ERP jobs this week.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-7-company-brief-1.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-7-company-brief-1.html</guid><pubDate>Tue, 22 Dec 2026 07:48:00 -0600</pubDate><description>The M3IOX Brief, Issue 1: Infor M3 and ERP jobs this week.
-
-First, one of ours. M3IOX is hiring an SAP ECC Project Manager for an M&amp;A ERP integration in Lisle, IL (hybrid, 6+ month contract). If you&#x27;ve led SAP cutovers and carve-outs, send your resume to contact@m3iox.com.
-
-Then we checked the job boards so you don&#x27;t have to. 13 more openings, Infor M3 first:
-
-Infor M3: a CloudSuite technical consultant (remote, full time), an M3 financial consultant, a lead M3 consultant in Plano or remote, a 12-month senior functional and technical contract, an order management lead in Chicago, a material supply planner, and finance, supply chain and manufacturing roles in the US and Germany.
-
-Also Infor LN, SAP S/4HANA (procurement, functional, and a big ECC to S/4 manufacturing project), NetSuite and Oracle.
-
-Full list with links:
-shashankerpexpert.github.io/m3iox-quiz/brief/issue-1.html
-
-Know someone looking for an M3 or ERP role? Tag them below. Hiring? Send your opening to contact@m3iox.com and we&#x27;ll list it free next week.
-
-A new Brief every Tuesday. Follow the page so you don&#x27;t miss it.
-
-#InforM3 #ERPJobs #Hiring</description></item><item><title>The least loved job in a warehouse might be the first one robots really take over.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-1-unloading-robots.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-1-unloading-robots.html</guid><pubDate>Tue, 22 Dec 2026 07:48:00 -0600</pubDate><description>The least loved job in a warehouse might be the first one robots really take over.
-
-FedEx says it will expand its use of trailer loading and unloading robots after peak season. The robots at its Hagerstown, Maryland hub have already unloaded close to a million packages. And a new industry report says UPS plans to spend about $120 million on roughly 400 unloading robots.
-
-Unloading trailers is hot, heavy, repetitive work, and it&#x27;s hard to staff. So it makes sense that this is where the money is going.
-
-But a robot at the dock only helps if what comes after it keeps up:
-
-Receiving has to be ready for a steadier, faster flow of cartons, not bursts when a crew is free.
-
-Your system has to know what&#x27;s on the trailer before it opens, so cartons can go straight to put-away or cross-dock.
-
-Labels and ASNs have to be right. A robot will happily unload a wrong shipment very quickly.
-
-The bottleneck usually just moves one step down the line.
-
-If you run a DC, which part of receiving would you automate first?
-
-#Warehouse #Robotics #SupplyChain</description></item></channel></rss>
+#WMS #Warehouse #Shipping</description></item></channel></rss>
