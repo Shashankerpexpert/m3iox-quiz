@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: A short Infor M3 one for Christmas Day.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</guid><pubDate>Fri, 25 Dec 2026 13:20:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Issue a return authorization and credit the customer once the goods are received and inspected.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A quiet security risk this week: the approver is on vacation, and everyone knows it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</guid><pubDate>Fri, 25 Dec 2026 17:14:00 -0600</pubDate><description>A quiet security risk this week: the approver is on vacation, and everyone knows it.
+
+That&#x27;s exactly when someone calls the AP team sounding like the CFO. The voice is right, the urgency is right, and the request is &quot;I&#x27;m traveling, just push this payment through today, I&#x27;ll sign off when I&#x27;m back.&quot;
+
+With AI voice and video tools, faking a familiar voice is cheap now. The holidays make it easier because people expect odd hours and short messages.
+
+A few rules that hold up no matter what ERP you use:
+
+No payment or bank change gets approved because of a call or a message alone. It goes through the normal approval in the system.
+
+If someone &quot;can&#x27;t access the system,&quot; the payment waits. Real executives can wait two days.
+
+Agree on a simple callback rule: you hang up and call back on the number you already have.
+
+Name a backup approver before people leave, so nobody feels pressure to bend the rules.
+
+Quick question for finance teams: does your ERP force a second approver on payments over a set amount, even during the holidays?
+
+#AISecurity #Fraud #ERP</description></item><item><title>Quiz: A short Infor M3 one for Christmas Day.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</guid><pubDate>Fri, 25 Dec 2026 13:20:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Issue a return authorization and credit the customer once the goods are received and inspected.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -186,22 +204,4 @@ You can turn it on for November and back off in January without a six-month inte
 
 If you could add automation for just your peak weeks, which job would you hand off first?
 
-#Warehouse #Robotics #Peak</description></item><item><title>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-22-3-feature-wmsox-carrier-cutoffs.html</guid><pubDate>Tue, 22 Dec 2026 17:37:00 -0600</pubDate><description>This week every warehouse is racing the same clock: the carrier&#x27;s last pickup.
-
-Miss the cutoff by ten minutes and an order that was &quot;shipped today&quot; becomes a late Christmas gift.
-
-What I see go wrong most often isn&#x27;t speed. It&#x27;s order. Pickers work through orders in the sequence they came in, while the ground shipments that need to leave in the next hour sit behind next-day orders that have until 6 PM.
-
-Here&#x27;s what helps:
-
-Pick by cutoff, not by order date. Group the work by when each carrier leaves, and start with the earliest truck.
-
-Know your real cutoff, not the one on the website. If the driver comes at 3:30, the packing station&#x27;s cutoff is 3:00.
-
-Watch the gap live. If a wave is falling behind, someone should know at 1 PM, not at 3:25.
-
-This is how we built WMSOX. Pick work is planned around carrier cutoffs, and it does that the same way no matter which ERP the orders come from.
-
-What&#x27;s your trick for making the last truck of the day?
-
-#WMS #Warehouse #Shipping</description></item></channel></rss>
+#Warehouse #Robotics #Peak</description></item></channel></rss>
