@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Year-end cutoff, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</guid><pubDate>Sat, 26 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Have the buyer check the agreed price, then approve the variance with a reason or ask the supplier for a credit note.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</guid><pubDate>Sat, 26 Dec 2026 17:47:00 -0600</pubDate><description>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is done, things are calmer, and any problems are fresh in everyone&#x27;s mind.
+
+Here&#x27;s what I&#x27;d look at:
+
+Year-end close notes. What went wrong or took longer than it should? Write it down now, while people still remember.
+
+Background jobs and integrations. Are any failing quietly? Check the error logs, not just the dashboards.
+
+User access. Who left, who changed roles, and who still has temporary access from last year&#x27;s projects?
+
+Master data. Items with no movement in a year, duplicate customers, suppliers with old bank details.
+
+Your upgrade plan. If a CloudSuite update is coming in 2027, it&#x27;s much easier on a clean system.
+
+None of this takes long, but it makes the next year-end a lot calmer.
+
+This is a big part of our M3 support work in January. What&#x27;s the first thing you&#x27;d check?
+
+#InforM3 #ERP #M3Support</description></item><item><title>Quiz: Year-end cutoff, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</guid><pubDate>Sat, 26 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Have the buyer check the agreed price, then approve the variance with a reason or ask the supplier for a credit note.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -185,22 +203,4 @@ To everyone working a warehouse shift, driving a route, or closing the books tod
 
 What was the biggest supply chain surprise of the year for you?
 
-#SupplyChain #Logistics #YearInReview</description></item><item><title>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-3-feature-wmsox-vs-sap-ewm.html</guid><pubDate>Wed, 23 Dec 2026 17:36:00 -0600</pubDate><description>I get asked about SAP EWM a lot, usually by companies that aren&#x27;t sure they need it.
-
-To be fair, EWM is a very capable WMS. If you run SAP, have big, complex DCs with heavy automation, and a team that knows SAP well, it&#x27;s a strong choice. It&#x27;s tightly tied into SAP, and that&#x27;s a big advantage for an SAP shop.
-
-Where it gets harder is the mid-size picture:
-
-You don&#x27;t run SAP, or you run more than one ERP after an acquisition.
-
-Your warehouses are conventional. Racking, forklifts, handhelds, maybe a few conveyors.
-
-You don&#x27;t have SAP specialists in-house, and every change needs a project.
-
-That&#x27;s the gap we built WMSOX for. It works with whatever ERP you already have, M3, NetSuite, SAP, Dynamics or others, and it&#x27;s set up for regular warehouse work: receiving, put-away, picking by carrier cutoff, cycle counts, shipping.
-
-The honest test I&#x27;d use: how many of EWM&#x27;s big features would you actually turn on in year one? If the answer is &quot;a handful,&quot; you may be paying for a system you won&#x27;t use.
-
-Running EWM or looking at it? What made you choose it, or not?
-
-#WMS #SAPEWM #Warehouse</description></item></channel></rss>
+#SupplyChain #Logistics #YearInReview</description></item></channel></rss>
