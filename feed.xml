@@ -1,4 +1,51 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A quiet security risk this week: the approver is on vacation, and everyone knows it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</guid><pubDate>Fri, 25 Dec 2026 17:14:00 -0600</pubDate><description>A quiet security risk this week: the approver is on vacation, and everyone knows it.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Year-end cutoff, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</guid><pubDate>Sat, 26 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Have the buyer check the agreed price, then approve the variance with a reason or ask the supplier for a credit note.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+Year-end cutoff, any ERP.
+
+Your fiscal year ends December 31. A truckload leaves your dock on the afternoon of December 31 and arrives at the customer on January 3. The shipping terms are FOB destination.
+
+At year-end, whose inventory is that truckload?
+
+A) Still yours, and the sale belongs in January
+B) The customer&#x27;s, because it left your dock
+C) The carrier&#x27;s, while it&#x27;s on the truck
+D) Split, because it was in transit over year-end
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#YearEnd #Inventory</description></item><item><title>Saturday checklist: getting your warehouse ready for January returns.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-6-company-returns-checklist.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-6-company-returns-checklist.html</guid><pubDate>Sat, 26 Dec 2026 11:25:00 -0600</pubDate><description>Saturday checklist: getting your warehouse ready for January returns.
+
+1. Clear a dedicated returns area, away from outbound shipping.
+2. Set four simple outcomes for every return: restock, refurbish, resell, scrap.
+3. Check the item, quantity and serial or lot against the original order before you credit anything.
+4. Put sellable items back into available stock the same day, so purchasing doesn&#x27;t reorder them.
+5. Track return reasons. Wrong size, damaged, not as described. That&#x27;s free product feedback.
+6. Review the numbers weekly in January, not once in March.
+
+Simple, but most of the cost of returns comes from skipping one of these.
+
+Which step does your team find hardest?
+
+#Returns #Warehouse #ERP</description></item><item><title>Today is the real start of returns season.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-1-holiday-returns-rate.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-1-holiday-returns-rate.html</guid><pubDate>Sat, 26 Dec 2026 07:40:00 -0600</pubDate><description>Today is the real start of returns season.
+
+According to preliminary numbers from the National Retail Federation and ReturnPro, retailers expect 18.6% of this year&#x27;s holiday sales to come back, up from 16.8% last year. And 78% of retailers expect fraudulent returns to go up this season too.
+
+Nearly one in five sales reversing is a warehouse problem as much as a store problem. A few things I&#x27;d look at this week:
+
+Do returns have their own space and their own process, or do they pile up next to outbound shipping?
+
+Can your team decide quickly what each item is: back to stock, refurbish, resell, or scrap? Every day a returned item sits waiting, it loses value.
+
+Does your system put sellable returns back into available stock the same day? If not, you might be reordering things you already have.
+
+And for fraud, does someone check that what came back matches what was sold?
+
+How is your returns area looking this morning?
+
+#Returns #ReverseLogistics #Warehouse</description></item><item><title>A quiet security risk this week: the approver is on vacation, and everyone knows it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</guid><pubDate>Fri, 25 Dec 2026 17:14:00 -0600</pubDate><description>A quiet security risk this week: the approver is on vacation, and everyone knows it.
 
 That&#x27;s exactly when someone calls the AP team sounding like the CFO. The voice is right, the urgency is right, and the request is &quot;I&#x27;m traveling, just push this payment through today, I&#x27;ll sign off when I&#x27;m back.&quot;
 
@@ -156,52 +203,4 @@ The honest test I&#x27;d use: how many of EWM&#x27;s big features would you actu
 
 Running EWM or looking at it? What made you choose it, or not?
 
-#WMS #SAPEWM #Warehouse</description></item><item><title>Quiz: Infor M3 Wednesday, food and lot control edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-2-game-m3-shelf-life.html</guid><pubDate>Wed, 23 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Consignment stock stays yours until the customer uses or buys it.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-Infor M3 Wednesday, food and lot control edition.
-
-You sell a chilled product with lot control and expiry dates. One big grocery customer only accepts product with at least 30 days of shelf life left. This morning M3 allocated a lot that expires in 9 days to their order, and the customer rejected the whole pallet at their dock.
-
-What&#x27;s the best fix so it doesn&#x27;t happen again?
-
-A) Tell the warehouse to always check expiry dates by eye before loading
-B) Stop using expiry dates for that item
-C) Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left
-D) Allocate everything manually for that customer from now on
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #FoodAndBeverage</description></item><item><title>A question for everyone who works in Infor M3.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-6-company-claude-m3-question.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-6-company-claude-m3-question.html</guid><pubDate>Wed, 23 Dec 2026 11:21:00 -0600</pubDate><description>A question for everyone who works in Infor M3.
-
-@[Infor](urn:li:organization:1711) and @[Anthropic](urn:li:organization:74126343) now have a connector that lets M3 users work with Claude: ask about a late order in plain language, see which production runs and customer deliveries depend on it, compare the options, and approve the fix. It runs through Infor Velocity Suite and keeps your existing M3 roles, permissions and approvals.
-
-We think the interesting part isn&#x27;t the chat. It&#x27;s the approval step. Today a buyer checks three screens and a spreadsheet before expediting a PO. If that becomes one conversation, the controls around who can approve what become the whole story.
-
-So we&#x27;re curious:
-
-Would you let an AI assistant suggest the fix and you click approve?
-
-Or do you want it to stop at &quot;here&#x27;s what I found&quot; and leave the action to you?
-
-Tell us in the comments. Buyers, planners and M3 admins especially.
-
-#InforM3 #AI #ERP</description></item><item><title>One detail from DHL Supply Chain&#x27;s peak season stood out to me: they rent some of their robots.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-1-dhl-rented-robots.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-23-1-dhl-rented-robots.html</guid><pubDate>Wed, 23 Dec 2026 07:53:00 -0600</pubDate><description>One detail from DHL Supply Chain&#x27;s peak season stood out to me: they rent some of their robots.
-
-According to Supply Chain Dive, DHL has kept holiday hiring steady for the past few years by giving robots more of the work. It buys some robots for use across sites and rents others just for the peak surge. The robots fetch items in the warehouse and bring them to the workers, so people walk a lot less.
-
-Renting for peak is a smart way to think about automation if you&#x27;re not DHL. You don&#x27;t have to bet the whole building on robots to get some of the benefit in the busiest six weeks of the year.
-
-But it only works if a few things are already in place:
-
-Your locations and inventory are accurate. A robot sent to an empty bin is just a fast way to waste a trip.
-
-Your WMS can hand out work to people and robots from the same queue.
-
-You can turn it on for November and back off in January without a six-month integration project each time.
-
-If you could add automation for just your peak weeks, which job would you hand off first?
-
-#Warehouse #Robotics #Peak</description></item></channel></rss>
+#WMS #SAPEWM #Warehouse</description></item></channel></rss>
