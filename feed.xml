@@ -1,4 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Sunday, planning edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</guid><pubDate>Sun, 27 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: A. With FOB destination the goods stay yours until they arrive, so the inventory is on your books at year-end and the sale lands in January.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot,...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</guid><pubDate>Sun, 27 Dec 2026 17:44:00 -0600</pubDate><description>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot, especially when a company is growing into more countries.
+
+Both are serious systems. The difference is mostly in fit and in what you&#x27;re signing up to run.
+
+S/4HANA makes a lot of sense if your parent company or key customers already run SAP, you have big finance and global reporting needs, and you can build or hire SAP skills for the long term.
+
+M3 tends to fit better when you&#x27;re in an industry it was built for, like food and beverage, fashion, distribution or equipment, and you want those processes out of the box: catch weight, lot and shelf life, style and color, rental and service.
+
+The things people underestimate on both sides:
+
+How many partners and consultants are actually available in your region.
+
+How much of your process is standard versus &quot;we&#x27;ve always done it this way.&quot;
+
+What the yearly cost of running and updating the system really looks like after go-live, not just the project.
+
+The best decision usually comes from a few scripted demos using your own data, not from feature lists.
+
+Have you compared these two? What tipped the decision?
+
+#InforM3 #SAP #ERP</description></item><item><title>Quiz: Infor M3 Sunday, planning edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</guid><pubDate>Sun, 27 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: A. With FOB destination the goods stay yours until they arrive, so the inventory is on your books at year-end and the sale lands in January.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -199,42 +219,4 @@ If you&#x27;re working today, thank you. It&#x27;s noticed.
 
 And to everyone who&#x27;s read, commented, argued over quiz answers and shared these posts this month, thank you too. It&#x27;s made December a lot more fun.
 
-Wishing you and your family a peaceful Christmas.</description></item><item><title>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-3-feature-dhl-supply-chain-q3.html</guid><pubDate>Thu, 24 Dec 2026 17:18:00 -0600</pubDate><description>DHL Supply Chain, the contract logistics arm of DHL Group, grew revenue 12.0% year on year in the third quarter of 2026 (July to September).
-
-The growth was broad: about 13.1% in the Americas, 11.7% in Europe, the Middle East and Africa, and 9.9% in Asia-Pacific. They also said they expect the total contract value of new deals signed in 2026 to come in well above €8 billion, from a pipeline of more than €36 billion.
-
-The reason they gave is the interesting part. Manufacturers and retailers are restructuring their supply chains because of trade and geopolitical swings, and a lot of them are handing warehouse work to a partner instead of building it themselves.
-
-If you&#x27;re one of those companies, here&#x27;s what I&#x27;d watch when you outsource:
-
-Who owns the inventory data, and how fast you see it. Daily files aren&#x27;t enough anymore.
-
-How your ERP and the provider&#x27;s WMS talk to each other. Most outsourcing pain shows up as mismatched stock and late confirmations.
-
-What happens when you switch providers or bring work back in-house. Make sure your data and processes can move with you.
-
-Not investment advice, just what the numbers say about where warehouse work is going.
-
-Have you moved warehouse work to a 3PL this year, or brought it back?
-
-#Logistics #3PL #SupplyChain</description></item><item><title>Quiz: A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-2-game-returns-credit.html</guid><pubDate>Thu, 24 Dec 2026 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set a minimum remaining shelf life for that customer so M3 only allocates lots with 30+ days left.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-A Christmas Eve one, because returns season starts on the 26th. Works in any ERP.
-
-A business customer emails on December 28: they want to return 200 units of an item they over-ordered for the holidays, and they&#x27;d like the credit right away so their January invoice is lower.
-
-What&#x27;s the usual best practice?
-
-A) Credit them now. They&#x27;re a good customer
-B) Issue a return authorization and credit them once the goods are received and inspected
-C) Refuse all returns after Christmas
-D) Credit half now and half when the goods arrive
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-Merry Christmas to everyone playing along.
-
-#Returns #OrderToCash</description></item></channel></rss>
+Wishing you and your family a peaceful Christmas.</description></item></channel></rss>
