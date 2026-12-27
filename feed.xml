@@ -1,4 +1,76 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</guid><pubDate>Sat, 26 Dec 2026 17:47:00 -0600</pubDate><description>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is done, things are calmer, and any problems are fresh in everyone&#x27;s mind.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Sunday, planning edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</guid><pubDate>Sun, 27 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: A. With FOB destination the goods stay yours until they arrive, so the inventory is on your books at year-end and the sale lands in January.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+Infor M3 Sunday, planning edition.
+
+A buyer opens the planned purchase orders on Monday and finds 47 proposals for the same packaging item, most of them for 1 to 5 units, one for almost every day. The supplier only sells it in cartons of 500.
+
+What&#x27;s the real fix?
+
+A) Delete the proposals every morning and order by hand
+B) Turn off planning for that item
+C) Set lot-size rules on the item and warehouse, like a minimum order quantity, so MRP groups the demand
+D) Release all 47 and let the supplier sort it out
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #Planning</description></item><item><title>Week in review, and a thank you.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-6-company-week-recap-2.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-6-company-week-recap-2.html</guid><pubDate>Sun, 27 Dec 2026 11:18:00 -0600</pubDate><description>Week in review, and a thank you.
+
+This page is just a few followers away from 1,000. Two weeks ago it barely posted. Thanks to everyone who followed, commented and shared.
+
+What came up this week:
+
+The quiz people argued about most: a short-dated lot shipped to a grocery customer who only takes 30+ days of shelf life. The fix is a minimum shelf-life rule for that customer, so allocation skips short-dated lots on its own.
+
+Our question about letting an AI assistant suggest fixes in Infor M3 got some strong opinions, including from people who&#x27;ve worked on M3 for decades. Keep them coming.
+
+The first M3IOX Brief went out with real Infor M3, SAP and Oracle openings. Issue 2 lands on Tuesday.
+
+What&#x27;s next: four more quizzes this year, the new Brief, and a few posts on getting your ERP ready for 2027.
+
+What would you like to see more of on this page?
+
+#InforM3 #ERP #SupplyChain</description></item><item><title>Sunday scoreboard for the ERP quiz.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-4-scoreboard-week4.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-4-scoreboard-week4.html</guid><pubDate>Sun, 27 Dec 2026 11:18:00 -0600</pubDate><description>Sunday scoreboard for the ERP quiz.
+
+Kelly Noto 28
+Abhishek Agrawal 16
+Disha Gaikwad 4
+SignalEDI 4
+Bianca van Tol 3
+Shailesh 3
+
+Look at places 3 to 6. One point separates all four. A single right answer this week could move you up two spots.
+
+There are four quizzes left this year, Monday to Thursday, with Infor M3 questions on Tuesday and Thursday. It takes about 30 seconds to join: open the link, add your name, and lock in your answer.
+
+Thank you to the 14 people playing and everyone who comments on the options. Some of the best explanations this month came from you, not from me.
+
+Join or check your score here:
+shashankerpexpert.github.io/m3iox-quiz
+
+And if you like this kind of thing, follow the M3IOX LLC page. We&#x27;re just a few followers short of 1,000.
+
+#InforM3 #ERP</description></item><item><title>Two numbers worth knowing before the year closes.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-1-rare-earth-licences-scfi.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-1-rare-earth-licences-scfi.html</guid><pubDate>Sun, 27 Dec 2026 07:47:00 -0600</pubDate><description>Two numbers worth knowing before the year closes.
+
+First, the Shanghai Containerized Freight Index ended 2026 at 3,881 points, a new high for the year, according to Globalior&#x27;s daily briefing. Traffic through the Strait of Hormuz is still about 80% below pre-war levels.
+
+Second, more details came out on the extended US-China truce. China is set to issue general licences for rare earth exports, while the possibility of retaliation over a US chip bill is still hanging there.
+
+Rare earths sound far away until you remember they&#x27;re in motors, sensors, batteries and a lot of electronics. If you make or distribute anything with those parts inside, a licence system means supply can open or close on paperwork.
+
+What I&#x27;d do in January:
+
+Find out which of your items depend on rare earth components, even two or three tiers down. Your ERP&#x27;s bill of materials and supplier records are the place to start.
+
+Look at your safety stock on those items. Lean inventory is great until a licence gets delayed.
+
+And budget freight with the year-end rate in mind, not the summer one.
+
+Do you know which of your products would be hit if rare earth supply tightened?
+
+#SupplyChain #RareEarths #Freight</description></item><item><title>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</guid><pubDate>Sat, 26 Dec 2026 17:47:00 -0600</pubDate><description>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is done, things are calmer, and any problems are fresh in everyone&#x27;s mind.
 
 Here&#x27;s what I&#x27;d look at:
 
@@ -165,42 +237,4 @@ shashankerpexpert.github.io/m3iox-quiz
 
 Merry Christmas to everyone playing along.
 
-#Returns #OrderToCash</description></item><item><title>Myth vs reality, Christmas Eve edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-6-company-myth-data.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-6-company-myth-data.html</guid><pubDate>Thu, 24 Dec 2026 11:36:00 -0600</pubDate><description>Myth vs reality, Christmas Eve edition.
-
-Myth: &quot;Once we&#x27;re on the new ERP, our data problems go away.&quot;
-
-Reality: you move the data you have. Duplicate customers, old item numbers nobody uses, suppliers with three different addresses. All of it lands in the shiny new system unless someone cleans it first.
-
-What we&#x27;ve seen work on M3 and other ERP projects:
-
-Pick an owner for each kind of master data before the project starts, not during testing.
-
-Clean in the old system, early. It&#x27;s cheaper to fix a record once than to migrate it and fix it again.
-
-Decide what doesn&#x27;t come over at all. Items with no movement in years usually don&#x27;t need a new home.
-
-A quiet week between Christmas and New Year is actually a great time to start this.
-
-What&#x27;s the messiest data you&#x27;ve had to bring into a new system?
-
-Merry Christmas from all of us at M3IOX.
-
-#ERP #InforM3 #DataQuality</description></item><item><title>Christmas Eve feels like the right day to look back at what a year it&#x27;s been for anyone who moves goods.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-1-year-in-supply-chain.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-24-1-year-in-supply-chain.html</guid><pubDate>Thu, 24 Dec 2026 07:42:00 -0600</pubDate><description>Christmas Eve feels like the right day to look back at what a year it&#x27;s been for anyone who moves goods.
-
-Looking at the year-end roundups from Logistics Management and Supply Chain Dive, a few things stood out to me:
-
-The Supreme Court blocked the broad tariff plan, after months of companies rebuilding their sourcing around it.
-
-Strikes on Iran and the threat to the Strait of Hormuz snarled global shipping and pushed fuel costs around.
-
-FedEx finished spinning off FedEx Freight, and Amazon launched Supply Chain Services, which a lot of people read as a big shift in freight.
-
-Stockpiling drove import volumes, and ports kept building. Georgia got approval for a new terminal that will take Savannah to about 12 million TEUs.
-
-If I had to sum up 2026 in one line: the plan changed every quarter, and the companies that did well were the ones whose systems let them change with it.
-
-To everyone working a warehouse shift, driving a route, or closing the books today, thank you. Merry Christmas.
-
-What was the biggest supply chain surprise of the year for you?
-
-#SupplyChain #Logistics #YearInReview</description></item></channel></rss>
+#Returns #OrderToCash</description></item></channel></rss>
