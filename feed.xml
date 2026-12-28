@@ -1,4 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Year-end cost question, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</guid><pubDate>Mon, 28 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set lot-size rules on the item and warehouse so MRP groups the demand into sensible orders.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</guid><pubDate>Mon, 28 Dec 2026 17:26:00 -0600</pubDate><description>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the counts, and later someone else types it into the ERP.
+
+It works until it doesn&#x27;t. The usual problems:
+
+Counts get typed in hours later, so the stock nobody can see yet gets ordered again.
+
+A wrong item number on the paper becomes a wrong item in the system.
+
+Lot numbers and expiry dates get skipped because writing them down is slow.
+
+Scanning at the dock fixes most of this without a big project. Scan the PO, scan each carton, confirm the count, and the receipt is posted while the truck is still there.
+
+That&#x27;s how receiving works in WMSOX, and it posts straight into whatever ERP you run, whether that&#x27;s M3, NetSuite, SAP, Dynamics or something else.
+
+If your team receives on paper today, how long does it take before a receipt shows up in the system?
+
+#WMS #Warehouse #Receiving</description></item><item><title>Quiz: Year-end cost question, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</guid><pubDate>Mon, 28 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set lot-size rules on the item and warehouse so MRP groups the demand into sensible orders.
 
 Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
 
@@ -203,42 +219,4 @@ And for fraud, does someone check that what came back matches what was sold?
 
 How is your returns area looking this morning?
 
-#Returns #ReverseLogistics #Warehouse</description></item><item><title>A quiet security risk this week: the approver is on vacation, and everyone knows it.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-3-feature-holiday-deepfake-approvals.html</guid><pubDate>Fri, 25 Dec 2026 17:14:00 -0600</pubDate><description>A quiet security risk this week: the approver is on vacation, and everyone knows it.
-
-That&#x27;s exactly when someone calls the AP team sounding like the CFO. The voice is right, the urgency is right, and the request is &quot;I&#x27;m traveling, just push this payment through today, I&#x27;ll sign off when I&#x27;m back.&quot;
-
-With AI voice and video tools, faking a familiar voice is cheap now. The holidays make it easier because people expect odd hours and short messages.
-
-A few rules that hold up no matter what ERP you use:
-
-No payment or bank change gets approved because of a call or a message alone. It goes through the normal approval in the system.
-
-If someone &quot;can&#x27;t access the system,&quot; the payment waits. Real executives can wait two days.
-
-Agree on a simple callback rule: you hang up and call back on the number you already have.
-
-Name a backup approver before people leave, so nobody feels pressure to bend the rules.
-
-Quick question for finance teams: does your ERP force a second approver on payments over a set amount, even during the holidays?
-
-#AISecurity #Fraud #ERP</description></item><item><title>Quiz: A short Infor M3 one for Christmas Day.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-2-game-m3-invoice-price-variance.html</guid><pubDate>Fri, 25 Dec 2026 13:20:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Issue a return authorization and credit the customer once the goods are received and inspected.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-A short Infor M3 one for Christmas Day.
-
-A supplier invoice comes in for $10.80 per unit. The purchase order says $10.00. The goods were received in full, but the invoice won&#x27;t match because the price difference is over your tolerance.
-
-What should happen next?
-
-A) Change the price on the PO to $10.80 so the invoice matches
-B) Pay it. It&#x27;s only 8%
-C) Have the buyer check the agreed price, then either approve the variance with a reason or ask the supplier for a credit note
-D) Delete the invoice and wait for the supplier to call
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-Merry Christmas.
-
-#InforM3 #ProcureToPay</description></item></channel></rss>
+#Returns #ReverseLogistics #Warehouse</description></item></channel></rss>
