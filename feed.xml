@@ -1,4 +1,52 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot,...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</guid><pubDate>Sun, 27 Dec 2026 17:44:00 -0600</pubDate><description>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot, especially when a company is growing into more countries.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Year-end cost question, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</guid><pubDate>Mon, 28 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set lot-size rules on the item and warehouse so MRP groups the demand into sensible orders.
+
+Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
+
+Year-end cost question, any ERP.
+
+On December 20 you receive $50,000 of parts. The inbound freight bill for that shipment is $4,000 and arrives a week later. Most of the parts are still on the shelf at December 31.
+
+Where should that $4,000 go?
+
+A) Straight to freight expense in December
+B) Into the cost of the inventory as landed cost, so it hits cost of goods sold when the parts are sold
+C) Into January, since the bill arrived late
+D) Split evenly between December and January
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#Costing #YearEnd</description></item><item><title>&quot;Do we need a separate WMS with Infor M3?&quot;</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-6-company-article-wms-for-infor-m3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-6-company-article-wms-for-infor-m3.html</guid><pubDate>Mon, 28 Dec 2026 10:41:00 -0600</pubDate><description>&quot;Do we need a separate WMS with Infor M3?&quot;
+
+We hear this a lot, and the honest answer is often no.
+
+M3 already does locations, lots, picking lists and wave picking. Plenty of sites have wave picking sitting there and have never set it up.
+
+And if stock is wrong because people type movements in hours later, scanning at the shelf will usually help more than a new system.
+
+A separate WMS earns its place when you need the system to direct each worker, run automation, bill warehouse clients or serve more than one ERP.
+
+We wrote up the four options side by side. We make a WMS ourselves, so we also say when ours is the wrong choice. Link in the comments.
+
+How are you running the warehouse today: plain M3, M3 with scanning, or a separate WMS?
+
+#InforM3 #WMS #Warehouse</description></item><item><title>Trucking had a wild week before Christmas.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-1-truckload-spot-record.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-1-truckload-spot-record.html</guid><pubDate>Mon, 28 Dec 2026 07:52:00 -0600</pubDate><description>Trucking had a wild week before Christmas.
+
+According to SupplyQuant, US truckload spot rates hit a record $3.81 a mile in the run-up to the holiday, with carriers turning down more than 16% of the loads they had already contracted to haul. At the same time, intermodal volume rose 10.5% in November, mostly on import containers.
+
+When carriers start rejecting contract loads, those shipments fall to the spot market, and that&#x27;s where budgets get hurt.
+
+What I&#x27;d look at before the January rush:
+
+How many of your loads got rejected by your primary carrier last month, and what you paid instead. Your freight invoices and your ERP&#x27;s actual landed costs will tell you.
+
+Which lanes could move by rail without hurting service. Intermodal is growing for a reason.
+
+Whether your shipping dates are realistic. Booking trucks last-minute is the most expensive way to ship.
+
+Did your contract rates hold up this December, or did a lot of freight end up on the spot market?
+
+#Trucking #Freight #SupplyChain</description></item><item><title>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot,...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-3-feature-m3-vs-s4hana.html</guid><pubDate>Sun, 27 Dec 2026 17:44:00 -0600</pubDate><description>M3 or SAP S/4HANA? For mid-size manufacturers and distributors, I see this decision come up a lot, especially when a company is growing into more countries.
 
 Both are serious systems. The difference is mostly in fit and in what you&#x27;re signing up to run.
 
@@ -193,30 +241,4 @@ shashankerpexpert.github.io/m3iox-quiz
 
 Merry Christmas.
 
-#InforM3 #ProcureToPay</description></item><item><title>Merry Christmas from the M3IOX team.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-6-company-how-we-support.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-6-company-how-we-support.html</guid><pubDate>Fri, 25 Dec 2026 11:30:00 -0600</pubDate><description>Merry Christmas from the M3IOX team.
-
-Since it&#x27;s Friday, here&#x27;s a quick look at how we handle an M3 support ticket, because &quot;it&#x27;s fixed&quot; and &quot;it won&#x27;t happen again&quot; aren&#x27;t the same thing.
-
-First, we reproduce it. A screenshot of an error tells us what happened, not why.
-
-Then we find the real cause. Was it a setting, master data, an integration message, or someone using the screen in a way nobody planned for?
-
-We fix it, and we test the fix with the people who hit the problem.
-
-Last, we write down what happened and what to watch for. That note is what saves the next person an hour.
-
-Most of the value in support isn&#x27;t the fix. It&#x27;s the root cause and the note.
-
-What&#x27;s the one M3 issue your team keeps running into?
-
-#InforM3 #ERPSupport #M3IOX</description></item><item><title>Merry Christmas.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-1-christmas-note.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-25-1-christmas-note.html</guid><pubDate>Fri, 25 Dec 2026 07:49:00 -0600</pubDate><description>Merry Christmas.
-
-While most of us are home today, a lot of people aren&#x27;t. Drivers finishing last-mile routes. Warehouse teams on skeleton shifts so stores open on the 26th. The support desk person who answers when an integration fails at 2 AM. Finance folks already thinking about year-end close.
-
-Supply chains don&#x27;t take holidays, so the people who run them don&#x27;t get many either.
-
-If you&#x27;re working today, thank you. It&#x27;s noticed.
-
-And to everyone who&#x27;s read, commented, argued over quiz answers and shared these posts this month, thank you too. It&#x27;s made December a lot more fun.
-
-Wishing you and your family a peaceful Christmas.</description></item></channel></rss>
+#InforM3 #ProcureToPay</description></item></channel></rss>
