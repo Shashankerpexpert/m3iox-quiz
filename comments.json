@@ -214,5 +214,50 @@
     "why": "Credit control reviews and releases just this order. In M3 the order sits on a credit stop (CO stop 3) and the delivery can't create a picking list until someone releases it in OIS120. Splitting the order doesn't help because the check covers all the customer's open orders, and raising the limit for good is a different decision.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-23T22:53:01-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 22,
+    "letter": "C",
+    "why": "I think the fix is a minimum shelf life for that customer in the allocation table (MMS123/MMS124), with Allocation deviation = 30 days and allocation method 2 on the item/warehouse. This only works for items with lot and expiry date control (MMS001). Auto allocation should then skip lots with fewer than 30 days left. Sales time in MMS002/I is item level, so it would hit every customer, not just this one.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-26T17:48:23-06:00",
+    "name": "Ashish Avasthi",
+    "day": 25,
+    "letter": "B",
+    "why": "Customer’s risk as it already left the dock and it is FOB",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/ashish-avasthi-4802b5101/"
+  },
+  {
+    "ts": "2026-12-27T07:41:36-06:00",
+    "name": "Kelly Noto",
+    "day": 25,
+    "letter": "A",
+    "why": "FOB Destination means that the company retains ownership until the shipment arrives at the customer's location. The question assumes that the shipment did not arrive on December 31. If the customer was a few hours away and the shipment arrived on December 31, then even with FOB Destination, the sale is in this year.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-27T13:46:23-06:00",
+    "name": "Kelly Noto",
+    "day": 26,
+    "letter": "C",
+    "why": "but also think about alternate secondary suppliers who may have smaller lot sizes.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-27T22:38:50-06:00",
+    "name": "Abhishek Agrawal",
+    "day": 26,
+    "letter": "C",
+    "why": "I think the fix is lot-size rules on the item/warehouse in MMS002, like order quantity or minimum order quantity and an order multiple of 500. Then MRP groups the demand into fewer planned POs instead of 47 small ones.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
   }
 ]
