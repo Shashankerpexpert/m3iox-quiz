@@ -3,16 +3,16 @@
   "players": [
     {
       "name": "Kelly Noto",
-      "points": 28,
-      "correct": 8,
-      "firsts": 7,
+      "points": 36,
+      "correct": 10,
+      "firsts": 9,
       "profile": "https://www.linkedin.com/in/kellynoto/"
     },
     {
       "name": "Abhishek Agrawal",
-      "points": 16,
-      "correct": 6,
-      "firsts": 2,
+      "points": 22,
+      "correct": 8,
+      "firsts": 3,
       "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
     },
     {
@@ -34,12 +34,6 @@
       "correct": 1,
       "firsts": 1,
       "profile": "https://www.linkedin.com/in/bianca-van-tol-6208b428/"
-    },
-    {
-      "name": "Shailesh",
-      "points": 3,
-      "correct": 1,
-      "firsts": 1
     },
     {
       "name": "Shiva Sai",
@@ -76,6 +70,12 @@
       "profile": "https://www.linkedin.com/in/guilherme-galhardo-484b69a3/"
     },
     {
+      "name": "Shailesh",
+      "points": 1,
+      "correct": 1,
+      "firsts": 0
+    },
+    {
       "name": "Shraddha Pawan",
       "points": 1,
       "correct": 1,
@@ -95,6 +95,13 @@
       "correct": 1,
       "firsts": 0,
       "profile": "https://www.linkedin.com/in/william-vaughn-5b980590/"
+    },
+    {
+      "name": "Ashish Avasthi",
+      "points": 0,
+      "correct": 0,
+      "firsts": 0,
+      "profile": "https://www.linkedin.com/in/ashish-avasthi-4802b5101/"
     }
   ],
   "quizzes": [
