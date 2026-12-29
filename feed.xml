@@ -1,4 +1,59 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</guid><pubDate>Mon, 28 Dec 2026 17:26:00 -0600</pubDate><description>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the counts, and later someone else types it into the ERP.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Tuesday, year-end edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</guid><pubDate>Tue, 29 Dec 2026 13:19:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Inbound freight goes into the inventory cost as landed cost, so it reaches cost of goods sold when the parts are sold.
+
+Leaderboard right now: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
+
+Infor M3 Tuesday, year-end edition.
+
+It&#x27;s December 31. A big batch of customer orders shipped on the 30th and the deliveries were reported in M3. But the invoicing job didn&#x27;t run, so those order lines are sitting as delivered but not invoiced. Finance is about to close December.
+
+What should happen?
+
+A) Leave it. They&#x27;ll be invoiced in January and it evens out
+B) Run invoicing for the delivered lines and check the delivered-but-not-invoiced list before closing December
+C) Reverse the deliveries and ship them again in January
+D) Post a manual journal for the sales and skip the invoices
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #YearEnd</description></item><item><title>The M3IOX Brief, Issue 2: ERP jobs for the last week of the year.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-7-company-brief-2.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-7-company-brief-2.html</guid><pubDate>Tue, 29 Dec 2026 07:47:00 -0600</pubDate><description>The M3IOX Brief, Issue 2: ERP jobs for the last week of the year.
+
+First, five openings our own recruiting team is filling right now:
+
+Senior Techno-Functional Consultant, Oracle OTM, Miami (hybrid, contract-to-hire)
+Business Systems Analyst, Grain Marketing, Minneapolis (hybrid)
+Senior Business Analyst, Healthcare Payer (C2C)
+Enterprise Architect, Healthcare, New York (hybrid)
+Mechanical Engineer, Mossville, IL (12 months)
+
+Send your resume to joinus@m3iox.com with the role in the subject.
+
+Then we checked the job boards: 8 Infor M3 roles this week, including a lead consultant (remote), functional roles in Pennsylvania and Seattle, a CloudSuite technical role and an M3 implementation project manager. Plus SAP S/4HANA and NetSuite openings.
+
+Full list with links:
+shashankerpexpert.github.io/m3iox-quiz/brief/issue-2.html
+
+Know someone looking? Tag them below. Hiring for M3 or ERP? Send your opening to contact@m3iox.com and we&#x27;ll list it free.
+
+And thank you. This page just passed 1,000 followers.
+
+#InforM3 #ERPJobs #Hiring</description></item><item><title>If you booked ocean freight in December, check whether it&#x27;s really priced in December.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-1-january-surcharges.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-1-january-surcharges.html</guid><pubDate>Tue, 29 Dec 2026 07:47:00 -0600</pubDate><description>If you booked ocean freight in December, check whether it&#x27;s really priced in December.
+
+Globalior&#x27;s daily briefing pointed out something easy to miss this week. Carriers apply January surcharges differently. Some go by the loading date, others by the date the price is calculated. So a container booked in December can still pick up a January charge. One example from their surcharge tracker: CMA CGM peak season charges from China to West Africa of 400 per TEU to Senegal and 600 to Cotonou.
+
+Meanwhile, the US and China agreed on December 23 to extend their trade truce to July 10, which helps a bit with planning, if it holds.
+
+A few things worth doing before the new year:
+
+Ask your forwarder which date each surcharge is based on, for every booking that loads in early January.
+
+Make sure your ERP&#x27;s landed cost estimates for January receipts include the new surcharges, not December&#x27;s rates.
+
+Keep a simple list of what was quoted versus what was invoiced. Surcharge surprises are where freight budgets quietly leak.
+
+Have you had a December booking hit with a January charge before?
+
+#Shipping #Freight #SupplyChain</description></item><item><title>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</guid><pubDate>Mon, 28 Dec 2026 17:26:00 -0600</pubDate><description>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the counts, and later someone else types it into the ERP.
 
 It works until it doesn&#x27;t. The usual problems:
 
@@ -172,51 +227,4 @@ None of this takes long, but it makes the next year-end a lot calmer.
 
 This is a big part of our M3 support work in January. What&#x27;s the first thing you&#x27;d check?
 
-#InforM3 #ERP #M3Support</description></item><item><title>Quiz: Year-end cutoff, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-2-game-fob-destination-cutoff.html</guid><pubDate>Sat, 26 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Have the buyer check the agreed price, then approve the variance with a reason or ask the supplier for a credit note.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-Year-end cutoff, any ERP.
-
-Your fiscal year ends December 31. A truckload leaves your dock on the afternoon of December 31 and arrives at the customer on January 3. The shipping terms are FOB destination.
-
-At year-end, whose inventory is that truckload?
-
-A) Still yours, and the sale belongs in January
-B) The customer&#x27;s, because it left your dock
-C) The carrier&#x27;s, while it&#x27;s on the truck
-D) Split, because it was in transit over year-end
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#YearEnd #Inventory</description></item><item><title>Saturday checklist: getting your warehouse ready for January returns.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-6-company-returns-checklist.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-6-company-returns-checklist.html</guid><pubDate>Sat, 26 Dec 2026 11:25:00 -0600</pubDate><description>Saturday checklist: getting your warehouse ready for January returns.
-
-1. Clear a dedicated returns area, away from outbound shipping.
-2. Set four simple outcomes for every return: restock, refurbish, resell, scrap.
-3. Check the item, quantity and serial or lot against the original order before you credit anything.
-4. Put sellable items back into available stock the same day, so purchasing doesn&#x27;t reorder them.
-5. Track return reasons. Wrong size, damaged, not as described. That&#x27;s free product feedback.
-6. Review the numbers weekly in January, not once in March.
-
-Simple, but most of the cost of returns comes from skipping one of these.
-
-Which step does your team find hardest?
-
-#Returns #Warehouse #ERP</description></item><item><title>Today is the real start of returns season.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-1-holiday-returns-rate.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-1-holiday-returns-rate.html</guid><pubDate>Sat, 26 Dec 2026 07:40:00 -0600</pubDate><description>Today is the real start of returns season.
-
-According to preliminary numbers from the National Retail Federation and ReturnPro, retailers expect 18.6% of this year&#x27;s holiday sales to come back, up from 16.8% last year. And 78% of retailers expect fraudulent returns to go up this season too.
-
-Nearly one in five sales reversing is a warehouse problem as much as a store problem. A few things I&#x27;d look at this week:
-
-Do returns have their own space and their own process, or do they pile up next to outbound shipping?
-
-Can your team decide quickly what each item is: back to stock, refurbish, resell, or scrap? Every day a returned item sits waiting, it loses value.
-
-Does your system put sellable returns back into available stock the same day? If not, you might be reordering things you already have.
-
-And for fraud, does someone check that what came back matches what was sold?
-
-How is your returns area looking this morning?
-
-#Returns #ReverseLogistics #Warehouse</description></item></channel></rss>
+#InforM3 #ERP #M3Support</description></item></channel></rss>
