@@ -24,6 +24,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SCORES = ROOT / "scores.json"
 TZ = ZoneInfo("America/Chicago")
 DAY1 = datetime(2026, 12, 2, 13, 0, tzinfo=TZ)
+# Day numbers never restart: Dec 2, 2026 is day 1, Jan 1, 2027 is day 31.
+# Points start from zero in each season. Every season keeps its own file in
+# seasons/, which its page on www.m3iox.com reads. scores.json holds all quizzes
+# and the players of the newest season.
+SEASONS = [("2026", 1, 30), ("2027-01", 31, 61)]
 
 
 def norm(name):
@@ -53,8 +58,28 @@ def main():
         if e[5].startswith("https://www.linkedin.com/in/"):
             profiles.setdefault(norm(e[2]), e[5])
 
+    now = datetime.now(TZ).strftime("%Y-%m-%d")
+    newest = max((int(q["day"]) for q in data.get("quizzes", [])), default=1)
+    (ROOT / "seasons").mkdir(exist_ok=True)
+    for slug, first, last in SEASONS:
+        quizzes = [q for q in data.get("quizzes", []) if first <= int(q["day"]) <= last]
+        ranked = rank(quizzes, entries, profiles)
+        write(ROOT / "seasons" / f"{slug}.json", {"season": slug, "first_day": first, "updated": now, "answers_api": api, "quizzes": quizzes, "players": ranked})
+        if first <= newest <= last or (newest > last and slug == SEASONS[-1][0]):
+            data["players"] = ranked
+        print(f"{slug}: {len(quizzes)} quizzes, {len(ranked)} players.")
+    data["updated"] = now
+    write(SCORES, data)
+    print(f"Scored {len(entries)} answers.")
+
+
+def write(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def rank(quizzes, entries, profiles):
     players = {}
-    for q in data.get("quizzes", []):
+    for q in quizzes:
         key = (q.get("answer") or "").strip()
         if not key:
             continue
@@ -87,10 +112,7 @@ def main():
                 if len(why) >= 20:
                     p["points"] += 1
 
-    data["players"] = sorted(players.values(), key=lambda p: (-p["points"], -p["firsts"], p["name"].lower()))
-    data["updated"] = datetime.now(TZ).strftime("%Y-%m-%d")
-    SCORES.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Scored {len(entries)} answers; {len(players)} players.")
+    return sorted(players.values(), key=lambda p: (-p["points"], -p["firsts"], p["name"].lower()))
 
 
 if __name__ == "__main__":

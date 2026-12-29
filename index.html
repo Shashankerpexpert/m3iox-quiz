@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>if(location.hostname==='shashankerpexpert.github.io')location.replace('https://www.m3iox.com/quiz/erp-daily-2026')</script>
+<script>if(location.hostname==='shashankerpexpert.github.io')location.replace('https://www.m3iox.com/quiz/daily')</script>
 <link rel="canonical" href="https://www.m3iox.com/quiz/erp-daily-2026">
 <title>M3IOX Quiz Leaderboard</title>
 <meta name="description" content="Daily ERP and warehouse scenario quizzes from M3IOX. Answer on LinkedIn, earn points, see the standings and every answer.">
@@ -160,7 +160,7 @@ fetch('scores.json?'+Date.now()).then(r=>r.json()).then(D=>{
  document.getElementById('updated').textContent='Updated '+new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
  const lanes=document.getElementById('lanes');
  if(!ps.length){
-  lanes.innerHTML='<div class="empty"><b>Scores start tomorrow</b><span>Day 1\'s scenario is live on LinkedIn now. The first points go up when the answer is revealed on December 3.</span></div>';
+  lanes.innerHTML='<div class="empty"><b>No scores yet</b><span>The first points go up the day after the first quiz, when its answer is revealed.</span></div>';
  }else{
   const top=ps[0].points||1;
   lanes.innerHTML=ps.slice(0,3).map((p,i)=>`<div class="lane"><div class="rank">${i+1}</div><div><div class="who">${who(p)}</div><div class="bar"><i style="width:${Math.max(6,Math.round(p.points/top*100))}%"></i></div></div><div class="pts">${esc(p.points)}<small>pts</small></div></div>`).join('');

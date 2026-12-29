@@ -15,7 +15,7 @@ const ORIGINS = (process.env.ALLOWED_ORIGINS ||
   "https://shashankerpexpert.github.io,https://www.m3iox.com,https://quiz.m3iox.com").split(",").map(s => s.trim());
 const DAY1_OPEN = Date.parse("2026-12-02T13:00:00-06:00"); // quiz day 1 goes live 1 PM Central
 const DAY_MS = 24 * 3600 * 1000;
-const MAX_DAY = Number(process.env.MAX_DAY || 30);
+const MAX_DAY = Number(process.env.MAX_DAY || 61);
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
