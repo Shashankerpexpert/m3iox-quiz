@@ -1,4 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: Infor M3 Tuesday, year-end edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</guid><pubDate>Tue, 29 Dec 2026 13:19:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Inbound freight goes into the inventory cost as landed cost, so it reaches cost of goods sold when the parts are sold.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</guid><pubDate>Tue, 29 Dec 2026 17:40:00 -0600</pubDate><description>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.
+
+From January 1, companies there with revenue of AED 50 million or more have to send invoices as structured data through an accredited provider. Everyone else follows in July.
+
+On December 21 the Ministry of Finance took a few things out: board members&#x27; duties, some imports worth AED 1,000 or less, and business done by individuals who aren&#x27;t taxable for VAT.
+
+That sounds small until you ask your ERP to tell those apart from a normal invoice.
+
+If your group has a company in the UAE, one check is worth doing this week. Has a real test invoice gone from your system to the provider and come back?
+
+We put the rest of the checklist on our site. Link in the comments.
+
+Which was harder for you, getting the invoice data right or connecting the provider?
+
+#EInvoicing #ERP #UAE</description></item><item><title>Manhattan is one of the best warehouse systems out there. If you run big, high-volume DCs with heavy...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-3-feature-wmsox-vs-manhattan.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-3-feature-wmsox-vs-manhattan.html</guid><pubDate>Tue, 29 Dec 2026 17:40:00 -0600</pubDate><description>Manhattan is one of the best warehouse systems out there. If you run big, high-volume DCs with heavy automation and a team to support it, it&#x27;s hard to beat.
+
+But I talk to a lot of mid-size companies who look at it and wonder if it&#x27;s too much. Usually, they&#x27;re asking the right question.
+
+Here&#x27;s how I&#x27;d think about it:
+
+If you have a handful of conventional warehouses, a few hundred orders a day per site, and a small IT team, a large WMS can take longer to set up and cost more to run than the problem it solves.
+
+If your ERP already handles the basics well, like Infor M3 does with locations, lots and wave picking, you may not need a separate WMS at all. Start by using what you have.
+
+If you run more than one ERP, have a 3PL in the mix, or need scanning, carrier cutoffs and returns handled the same way across sites, that&#x27;s where a lighter WMS like WMSOX fits. It works with whichever ERP each site uses.
+
+The right answer depends on volume, complexity and who will support it. Not on which name is biggest.
+
+What made you choose your current WMS, or decide you didn&#x27;t need one?
+
+#WMS #Warehouse #SupplyChain</description></item><item><title>Quiz: Infor M3 Tuesday, year-end edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</guid><pubDate>Tue, 29 Dec 2026 13:19:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Inbound freight goes into the inventory cost as landed cost, so it reaches cost of goods sold when the parts are sold.
 
 Leaderboard right now: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
 
