@@ -405,9 +405,24 @@
         "C) Into January, since the bill arrived late",
         "D) Split evenly between December and January"
       ],
+      "answer": "B) Into the cost of the inventory as landed cost, so it hits cost of goods sold when the parts are sold",
+      "explanation": "Freight to bring goods in is part of their cost; expensing it right away makes December look worse and January look better than they really are.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7543394934016491520/"
+    },
+    {
+      "day": 28,
+      "date": "Dec 29",
+      "title": "Delivered but not invoiced at year-end (Infor M3)",
+      "question": "It's December 31. A big batch of customer orders shipped on the 30th and the deliveries were reported in M3, but the invoicing job didn't run, so the lines sit as delivered but not invoiced. Finance is about to close December. What should happen?",
+      "options": [
+        "A) Leave it. They'll be invoiced in January and it evens out",
+        "B) Run invoicing for the delivered lines and check the delivered-but-not-invoiced list before closing December",
+        "C) Reverse the deliveries and ship them again in January",
+        "D) Post a manual journal for the sales and skip the invoices"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7543394934016491520/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7543757562098176000/"
     }
   ],
   "players": [
