@@ -259,5 +259,14 @@
     "why": "I think the fix is lot-size rules on the item/warehouse in MMS002, like order quantity or minimum order quantity and an order multiple of 500. Then MRP groups the demand into fewer planned POs instead of 47 small ones.",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/abhishek-agrawal-2841b874/"
+  },
+  {
+    "ts": "2026-12-29T13:39:12-06:00",
+    "name": "Kelly Noto",
+    "day": 28,
+    "letter": "B",
+    "why": "Run the invoicing job and book the revenue. The cost of goods sold was hit when the shipment left the building. GAAP accounting needs the associated revenue recorded. Simultaneously, looked for any deliveries that shipped some lines but not all lines. Unless those lines are going to ship and invoice on the 31st, delete the unshipped lines to close the delivery and allow it to invoice. The deleted lines will move to a new delivery for January. Assuming 12/31 is a quarter end or month end, get it",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
   }
 ]
