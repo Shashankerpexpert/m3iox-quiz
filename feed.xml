@@ -1,4 +1,56 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</guid><pubDate>Tue, 29 Dec 2026 17:40:00 -0600</pubDate><description>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: One more year-end question, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-2-game-prepaid-license.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-2-game-prepaid-license.html</guid><pubDate>Wed, 30 Dec 2026 13:19:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Run invoicing for the delivered lines and check the delivered-but-not-invoiced list before closing December.
+
+Leaderboard right now: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
+
+One more year-end question, any ERP.
+
+On December 15 you pay $24,000 for a software subscription that covers January 1 to December 31, 2027. Your fiscal year ends December 31.
+
+How should it be recorded?
+
+A) Expense the full $24,000 in December, since that&#x27;s when it was paid
+B) Leave it out of the books until January
+C) Record it as a prepaid asset, then expense $2,000 a month during 2027
+D) Expense half in December and half in January
+
+Comment your letter, then lock it in on the leaderboard so it counts:
+shashankerpexpert.github.io/m3iox-quiz
+
+Two quizzes left this year.
+
+#YearEnd #Accounting</description></item><item><title>An M3 message didn&#x27;t arrive. Do you look in ION or in MEC?</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-6-company-article-ion-vs-mec.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-6-company-article-ion-vs-mec.html</guid><pubDate>Wed, 30 Dec 2026 11:21:00 -0600</pubDate><description>An M3 message didn&#x27;t arrive. Do you look in ION or in MEC?
+
+People mix these two up all the time, and it costs hours when an order or an invoice goes missing.
+
+Short version: MEC translates. It takes an M3 message and turns it into the format your bank, customer or EDI partner expects.
+
+ION moves things. It routes messages between systems, runs the workflows and shows you where something stopped.
+
+So if the content is wrong, start with the mapping in MEC. If the content is fine but it never got there, start in ION.
+
+Plenty of M3 sites need both. We wrote up which one fits which job, for on-premise and for CloudSuite. Link in the comments.
+
+Where do your messages usually get stuck?
+
+#InforM3 #ERP #Integration</description></item><item><title>A sobering number to end the year: more than 200 trucking companies filed for bankruptcy in 2026,...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-1-trucking-bankruptcies.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-1-trucking-bankruptcies.html</guid><pubDate>Wed, 30 Dec 2026 07:45:00 -0600</pubDate><description>A sobering number to end the year: more than 200 trucking companies filed for bankruptcy in 2026, according to Sourcing Journal&#x27;s year in review.
+
+The reasons stacked up. Weak freight demand and too much capacity squeezed carriers for years. Then a nationwide compliance crackdown took drivers off the road, and diesel prices jumped.
+
+For shippers, that has two sides. In a soft market, the cheapest carrier looked like the smart choice. Now some of those carriers are gone, sometimes with loads in the middle of a move.
+
+A few things I&#x27;d do going into 2027:
+
+Look at how much of your freight sits with small carriers you&#x27;ve never checked out beyond a quote.
+
+Have a backup carrier for every key lane, already set up in your system. A name on a list won&#x27;t help at 4 pm on a Friday.
+
+Watch for early signs of trouble: late invoices, sudden rate drops, missed pickups, new contacts every week.
+
+Cheap freight is only cheap if it arrives.
+
+Did any of your carriers go out of business this year?
+
+#Trucking #Freight #SupplyChain</description></item><item><title>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-8-company-news-uae-e-invoicing.html</guid><pubDate>Tue, 29 Dec 2026 17:40:00 -0600</pubDate><description>E-invoicing starts in the UAE on Friday, and the list of what&#x27;s excluded changed last week.
 
 From January 1, companies there with revenue of AED 50 million or more have to send invoices as structured data through an accredited provider. Everyone else follows in July.
 
@@ -167,94 +219,4 @@ The best decision usually comes from a few scripted demos using your own data, n
 
 Have you compared these two? What tipped the decision?
 
-#InforM3 #SAP #ERP</description></item><item><title>Quiz: Infor M3 Sunday, planning edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-2-game-m3-mrp-lot-sizing.html</guid><pubDate>Sun, 27 Dec 2026 13:17:00 -0600</pubDate><description>Yesterday&#x27;s answer: A. With FOB destination the goods stay yours until they arrive, so the inventory is on your books at year-end and the sale lands in January.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-Infor M3 Sunday, planning edition.
-
-A buyer opens the planned purchase orders on Monday and finds 47 proposals for the same packaging item, most of them for 1 to 5 units, one for almost every day. The supplier only sells it in cartons of 500.
-
-What&#x27;s the real fix?
-
-A) Delete the proposals every morning and order by hand
-B) Turn off planning for that item
-C) Set lot-size rules on the item and warehouse, like a minimum order quantity, so MRP groups the demand
-D) Release all 47 and let the supplier sort it out
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #Planning</description></item><item><title>Week in review, and a thank you.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-6-company-week-recap-2.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-6-company-week-recap-2.html</guid><pubDate>Sun, 27 Dec 2026 11:18:00 -0600</pubDate><description>Week in review, and a thank you.
-
-This page is just a few followers away from 1,000. Two weeks ago it barely posted. Thanks to everyone who followed, commented and shared.
-
-What came up this week:
-
-The quiz people argued about most: a short-dated lot shipped to a grocery customer who only takes 30+ days of shelf life. The fix is a minimum shelf-life rule for that customer, so allocation skips short-dated lots on its own.
-
-Our question about letting an AI assistant suggest fixes in Infor M3 got some strong opinions, including from people who&#x27;ve worked on M3 for decades. Keep them coming.
-
-The first M3IOX Brief went out with real Infor M3, SAP and Oracle openings. Issue 2 lands on Tuesday.
-
-What&#x27;s next: four more quizzes this year, the new Brief, and a few posts on getting your ERP ready for 2027.
-
-What would you like to see more of on this page?
-
-#InforM3 #ERP #SupplyChain</description></item><item><title>Sunday scoreboard for the ERP quiz.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-4-scoreboard-week4.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-4-scoreboard-week4.html</guid><pubDate>Sun, 27 Dec 2026 11:18:00 -0600</pubDate><description>Sunday scoreboard for the ERP quiz.
-
-Kelly Noto 28
-Abhishek Agrawal 16
-Disha Gaikwad 4
-SignalEDI 4
-Bianca van Tol 3
-Shailesh 3
-
-Look at places 3 to 6. One point separates all four. A single right answer this week could move you up two spots.
-
-There are four quizzes left this year, Monday to Thursday, with Infor M3 questions on Tuesday and Thursday. It takes about 30 seconds to join: open the link, add your name, and lock in your answer.
-
-Thank you to the 14 people playing and everyone who comments on the options. Some of the best explanations this month came from you, not from me.
-
-Join or check your score here:
-shashankerpexpert.github.io/m3iox-quiz
-
-And if you like this kind of thing, follow the M3IOX LLC page. We&#x27;re just a few followers short of 1,000.
-
-#InforM3 #ERP</description></item><item><title>Two numbers worth knowing before the year closes.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-1-rare-earth-licences-scfi.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-27-1-rare-earth-licences-scfi.html</guid><pubDate>Sun, 27 Dec 2026 07:47:00 -0600</pubDate><description>Two numbers worth knowing before the year closes.
-
-First, the Shanghai Containerized Freight Index ended 2026 at 3,881 points, a new high for the year, according to Globalior&#x27;s daily briefing. Traffic through the Strait of Hormuz is still about 80% below pre-war levels.
-
-Second, more details came out on the extended US-China truce. China is set to issue general licences for rare earth exports, while the possibility of retaliation over a US chip bill is still hanging there.
-
-Rare earths sound far away until you remember they&#x27;re in motors, sensors, batteries and a lot of electronics. If you make or distribute anything with those parts inside, a licence system means supply can open or close on paperwork.
-
-What I&#x27;d do in January:
-
-Find out which of your items depend on rare earth components, even two or three tiers down. Your ERP&#x27;s bill of materials and supplier records are the place to start.
-
-Look at your safety stock on those items. Lean inventory is great until a licence gets delayed.
-
-And budget freight with the year-end rate in mind, not the summer one.
-
-Do you know which of your products would be hit if rare earth supply tightened?
-
-#SupplyChain #RareEarths #Freight</description></item><item><title>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-26-3-feature-m3-january-health-check.html</guid><pubDate>Sat, 26 Dec 2026 17:47:00 -0600</pubDate><description>The first two weeks of January are a good time to give your M3 system a quick health check. Year-end is done, things are calmer, and any problems are fresh in everyone&#x27;s mind.
-
-Here&#x27;s what I&#x27;d look at:
-
-Year-end close notes. What went wrong or took longer than it should? Write it down now, while people still remember.
-
-Background jobs and integrations. Are any failing quietly? Check the error logs, not just the dashboards.
-
-User access. Who left, who changed roles, and who still has temporary access from last year&#x27;s projects?
-
-Master data. Items with no movement in a year, duplicate customers, suppliers with old bank details.
-
-Your upgrade plan. If a CloudSuite update is coming in 2027, it&#x27;s much easier on a clean system.
-
-None of this takes long, but it makes the next year-end a lot calmer.
-
-This is a big part of our M3 support work in January. What&#x27;s the first thing you&#x27;d check?
-
-#InforM3 #ERP #M3Support</description></item></channel></rss>
+#InforM3 #SAP #ERP</description></item></channel></rss>
