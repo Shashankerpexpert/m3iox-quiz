@@ -420,9 +420,24 @@
         "C) Reverse the deliveries and ship them again in January",
         "D) Post a manual journal for the sales and skip the invoices"
       ],
+      "answer": "B) Run invoicing for the delivered lines and check the delivered-but-not-invoiced list before closing December",
+      "explanation": "The goods left in December, so the sales and receivables belong in December; invoice before the close instead of letting it slide into January.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7543757562098176000/"
+    },
+    {
+      "day": 29,
+      "date": "2026-12-30",
+      "title": "Prepaid software license at year end",
+      "question": "On December 15 you pay $24,000 for a software subscription that covers January 1 to December 31, 2027. Your fiscal year ends December 31. How should it be recorded?",
+      "options": [
+        "A) Expense the full $24,000 in December, since that's when it was paid",
+        "B) Leave it out of the books until January",
+        "C) Record it as a prepaid asset, then expense $2,000 a month during 2027",
+        "D) Expense half in December and half in January"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7543757562098176000/"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544120101357309952"
     }
   ],
   "players": [
