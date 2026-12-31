@@ -277,5 +277,14 @@
     "why": "Software subscriptions are not treated as assets unlike large on-premise ERPs with depreciation spread over several years.. The answer depends on the prepaid expense policy, which typically sets a minimum threshold. If the prepaid expense policy is set at 25k, then A is the correct answer. If the fee is above the threshold, a prepaid expense asset is recorded. I have worked with clients to use the asset amortization functionality to automate the monthly allocations for prepaid expenses. In this",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-31T01:54:33-06:00",
+    "name": "Pavaman Anavatti",
+    "day": 29,
+    "letter": "C",
+    "why": "Since the subscription covers 2027, the payment should be recorded as a prepaid asset in December and expensed at $2,000 per month over the subscription period. A good example of the matching principle in ERP accounting.",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/pavaman-anavatti-analyst/"
   }
 ]
