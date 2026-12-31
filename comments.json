@@ -268,5 +268,14 @@
     "why": "Run the invoicing job and book the revenue. The cost of goods sold was hit when the shipment left the building. GAAP accounting needs the associated revenue recorded. Simultaneously, looked for any deliveries that shipped some lines but not all lines. Unless those lines are going to ship and invoice on the 31st, delete the unshipped lines to close the delivery and allow it to invoice. The deleted lines will move to a new delivery for January. Assuming 12/31 is a quarter end or month end, get it",
     "source": "linkedin",
     "profile": "https://www.linkedin.com/in/kellynoto/"
+  },
+  {
+    "ts": "2026-12-30T13:35:29-06:00",
+    "name": "Kelly Noto",
+    "day": 29,
+    "letter": "",
+    "why": "Software subscriptions are not treated as assets unlike large on-premise ERPs with depreciation spread over several years.. The answer depends on the prepaid expense policy, which typically sets a minimum threshold. If the prepaid expense policy is set at 25k, then A is the correct answer. If the fee is above the threshold, a prepaid expense asset is recorded. I have worked with clients to use the asset amortization functionality to automate the monthly allocations for prepaid expenses. In this",
+    "source": "linkedin",
+    "profile": "https://www.linkedin.com/in/kellynoto/"
   }
 ]
