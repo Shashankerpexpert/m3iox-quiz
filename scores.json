@@ -536,9 +536,24 @@
         "C) Record it as a prepaid asset, then expense $2,000 a month during 2027",
         "D) Expense half in December and half in January"
       ],
+      "answer": "C) Record it as a prepaid asset, then expense $2,000 a month during 2027",
+      "explanation": "The license covers 2027, so the cost belongs to 2027. Paying early creates a prepaid asset, not a December expense. Many companies expense small amounts under a prepaid threshold, but $24,000 is usually above it.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544120101357309952"
+    },
+    {
+      "day": 30,
+      "date": "2026-12-31",
+      "title": "Goods receipt rejected on January 4",
+      "question": "It's January 4. The warehouse tries to report a goods receipt in M3 and the transaction is rejected. The error says the accounting period isn't valid. Everything worked fine on December 31. What's the most likely cause?",
+      "options": [
+        "A) The purchase order was closed at year end",
+        "B) The 2027 accounting periods haven't been set up or opened for that division",
+        "C) The warehouse is still locked from the year-end count",
+        "D) The supplier was blocked during the December cleanup"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544120101357309952"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544480997560524801"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"

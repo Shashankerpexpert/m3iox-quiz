@@ -1,4 +1,54 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>If you import into the US, there&#x27;s a new question on every customs entry from Tuesday, January 5.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-8-company-news-importer-declaration.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-8-company-news-importer-declaration.html</guid><pubDate>Wed, 30 Dec 2026 17:22:00 -0600</pubDate><description>If you import into the US, there&#x27;s a new question on every customs entry from Tuesday, January 5.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</guid><pubDate>Thu, 31 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.
+
+Final standings for 2026: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
+
+Last quiz of the year, and it&#x27;s an Infor M3 one.
+
+It&#x27;s January 4. The warehouse tries to report a goods receipt in M3 and the transaction is rejected. The error says the accounting period isn&#x27;t valid. Everything worked fine on December 31.
+
+What&#x27;s the most likely cause?
+
+A) The purchase order was closed at year end
+B) The 2027 accounting periods haven&#x27;t been set up or opened for that division
+C) The warehouse is still locked from the year-end count
+D) The supplier was blocked during the December cleanup
+
+Comment your letter, then lock it in on the leaderboard:
+shashankerpexpert.github.io/m3iox-quiz
+
+#InforM3 #YearEnd</description></item><item><title>Myth: customizing the ERP is the fastest way to make it fit the business.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-6-company-myth-customize.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-6-company-myth-customize.html</guid><pubDate>Thu, 31 Dec 2026 11:45:00 -0600</pubDate><description>Myth: customizing the ERP is the fastest way to make it fit the business.
+
+Reality: it&#x27;s the fastest way to make the next upgrade painful.
+
+We see it often. A screen gets changed so one team can skip a step. A custom report replaces a standard one. Five years later nobody remembers why, and every upgrade turns into a project to retest all of it.
+
+Before you change something, ask three things:
+
+Can a setting, a view or a standard extension do the same job?
+
+Will this still matter in two years?
+
+Who owns it when the person who asked for it leaves?
+
+Sometimes the answer really is a change. Most of the time it&#x27;s a conversation about the process.
+
+What&#x27;s one customization in your ERP you&#x27;d remove tomorrow if you could?
+
+#ERP #InforM3 #Upgrades</description></item><item><title>Last post of the year, so a quick thank you.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-1-year-end-thanks.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-1-year-end-thanks.html</guid><pubDate>Thu, 31 Dec 2026 07:37:00 -0600</pubDate><description>Last post of the year, so a quick thank you.
+
+This month I posted three times a day. Supply chain news in the morning, an ERP quiz at lunch, and something on Infor M3, WMS or security in the evening.
+
+I wasn&#x27;t sure anyone would play the quiz. Fifteen of you did, and some of you came back every single day. Kelly, Abhishek, Disha, you kept me honest.
+
+The comments were the best part. A few of you corrected me, a few of you added things I hadn&#x27;t thought of, and one of you made me rethink an answer about prepaid expenses yesterday. That&#x27;s exactly what I hoped for.
+
+The M3IOX page also crossed 1,000 followers this month. Small number for some, big one for us.
+
+In January I want to do more of what you responded to: more Infor M3 questions, more real problems from the floor and fewer generic posts.
+
+If there&#x27;s a topic you want me to cover, tell me below.
+
+Happy New Year, and see you in 2027.</description></item><item><title>If you import into the US, there&#x27;s a new question on every customs entry from Tuesday, January 5.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-8-company-news-importer-declaration.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-30-8-company-news-importer-declaration.html</guid><pubDate>Wed, 30 Dec 2026 17:22:00 -0600</pubDate><description>If you import into the US, there&#x27;s a new question on every customs entry from Tuesday, January 5.
 
 Is the importer of record US or foreign?
 
@@ -203,34 +253,4 @@ D) Split evenly between December and January
 Comment your letter, then lock it in on the leaderboard so it counts:
 shashankerpexpert.github.io/m3iox-quiz
 
-#Costing #YearEnd</description></item><item><title>&quot;Do we need a separate WMS with Infor M3?&quot;</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-6-company-article-wms-for-infor-m3.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-6-company-article-wms-for-infor-m3.html</guid><pubDate>Mon, 28 Dec 2026 10:41:00 -0600</pubDate><description>&quot;Do we need a separate WMS with Infor M3?&quot;
-
-We hear this a lot, and the honest answer is often no.
-
-M3 already does locations, lots, picking lists and wave picking. Plenty of sites have wave picking sitting there and have never set it up.
-
-And if stock is wrong because people type movements in hours later, scanning at the shelf will usually help more than a new system.
-
-A separate WMS earns its place when you need the system to direct each worker, run automation, bill warehouse clients or serve more than one ERP.
-
-We wrote up the four options side by side. We make a WMS ourselves, so we also say when ours is the wrong choice. Link in the comments.
-
-How are you running the warehouse today: plain M3, M3 with scanning, or a separate WMS?
-
-#InforM3 #WMS #Warehouse</description></item><item><title>Trucking had a wild week before Christmas.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-1-truckload-spot-record.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-1-truckload-spot-record.html</guid><pubDate>Mon, 28 Dec 2026 07:52:00 -0600</pubDate><description>Trucking had a wild week before Christmas.
-
-According to SupplyQuant, US truckload spot rates hit a record $3.81 a mile in the run-up to the holiday, with carriers turning down more than 16% of the loads they had already contracted to haul. At the same time, intermodal volume rose 10.5% in November, mostly on import containers.
-
-When carriers start rejecting contract loads, those shipments fall to the spot market, and that&#x27;s where budgets get hurt.
-
-What I&#x27;d look at before the January rush:
-
-How many of your loads got rejected by your primary carrier last month, and what you paid instead. Your freight invoices and your ERP&#x27;s actual landed costs will tell you.
-
-Which lanes could move by rail without hurting service. Intermodal is growing for a reason.
-
-Whether your shipping dates are realistic. Booking trucks last-minute is the most expensive way to ship.
-
-Did your contract rates hold up this December, or did a lot of freight end up on the spot market?
-
-#Trucking #Freight #SupplyChain</description></item></channel></rss>
+#Costing #YearEnd</description></item></channel></rss>
