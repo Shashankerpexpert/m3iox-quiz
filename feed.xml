@@ -1,4 +1,42 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</guid><pubDate>Thu, 31 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</guid><pubDate>Thu, 31 Dec 2026 17:52:00 -0600</pubDate><description>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.
+
+Before you do, three questions I&#x27;d ask.
+
+Whose account is it using? If the AI logs in as a real person, every change it makes looks like that person made it. Give it its own user so you can tell the difference later.
+
+What can it actually do? Reading open orders is one thing. Changing prices, releasing payments or editing supplier bank details is something else. Start with read only and add rights one at a time.
+
+Who checks what it did? Keep the logs, and have someone look at them every week, at least for the first few months.
+
+None of this is new. It&#x27;s the same thinking we use for a new employee or an outside consultant. The difference is that an AI can do a month of work in an afternoon, mistakes included.
+
+Is your company planning to give AI tools access to the ERP next year?
+
+#AISecurity #ERP #InforM3</description></item><item><title>Do you sell coffee, cocoa, wood, rubber, soy, palm oil or cattle products into the EU?</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-8-company-news-eu-deforestation.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-8-company-news-eu-deforestation.html</guid><pubDate>Thu, 31 Dec 2026 17:22:00 -0600</pubDate><description>Do you sell coffee, cocoa, wood, rubber, soy, palm oil or cattle products into the EU?
+
+A new rule started yesterday. Large and medium companies now need to file a statement before those goods go on the EU market, and it has to say where the crop or wood was harvested. The actual plot of land.
+
+Most ERPs can tell you the supplier and the lot. Very few can tell you the plot.
+
+Here&#x27;s a quick test for the first week of January. Pick one finished item and trace it back as far as your system lets you. Where does the trail stop?
+
+If it stops at the supplier&#x27;s name, that&#x27;s your gap.
+
+We put three checks on our site. Link in the comments.
+
+How far back can your ERP trace a lot today: supplier, lot, or farm?
+
+#EUDR #Traceability #ERP</description></item><item><title>Happy New Year 2027 from all of us at M3IOX!</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-9-company-happy-new-year-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-9-company-happy-new-year-2027.html</guid><pubDate>Thu, 31 Dec 2026 14:36:00 -0600</pubDate><description>Happy New Year 2027 from all of us at M3IOX!
+
+To our families, friends, clients and partners, thank you for being with us through 2026. Every project, every conversation and every bit of support meant a lot to our small team.
+
+We&#x27;re starting 2027 grateful and excited for what&#x27;s ahead.
+
+Wishing you and your loved ones a healthy, happy and successful new year.
+
+Team M3IOX LLC
+
+#HappyNewYear2027 #M3IOX</description></item><item><title>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-2-quiz-m3-period-closed.html</guid><pubDate>Thu, 31 Dec 2026 13:13:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Record it as a prepaid asset, then expense $2,000 a month during 2027.
 
 Final standings for 2026: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
 
@@ -219,38 +257,4 @@ Keep a simple list of what was quoted versus what was invoiced. Surcharge surpri
 
 Have you had a December booking hit with a January charge before?
 
-#Shipping #Freight #SupplyChain</description></item><item><title>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the...</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-3-feature-wmsox-scanning-receiving.html</guid><pubDate>Mon, 28 Dec 2026 17:26:00 -0600</pubDate><description>A lot of mid-size warehouses still receive on paper. Someone checks a printed packing list, writes the counts, and later someone else types it into the ERP.
-
-It works until it doesn&#x27;t. The usual problems:
-
-Counts get typed in hours later, so the stock nobody can see yet gets ordered again.
-
-A wrong item number on the paper becomes a wrong item in the system.
-
-Lot numbers and expiry dates get skipped because writing them down is slow.
-
-Scanning at the dock fixes most of this without a big project. Scan the PO, scan each carton, confirm the count, and the receipt is posted while the truck is still there.
-
-That&#x27;s how receiving works in WMSOX, and it posts straight into whatever ERP you run, whether that&#x27;s M3, NetSuite, SAP, Dynamics or something else.
-
-If your team receives on paper today, how long does it take before a receipt shows up in the system?
-
-#WMS #Warehouse #Receiving</description></item><item><title>Quiz: Year-end cost question, any ERP.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-28-2-game-landed-cost-freight.html</guid><pubDate>Mon, 28 Dec 2026 13:18:00 -0600</pubDate><description>Yesterday&#x27;s answer: C. Set lot-size rules on the item and warehouse so MRP groups the demand into sensible orders.
-
-Leaderboard right now: Kelly Noto 28, Abhishek Agrawal 16, Disha Gaikwad 4.
-
-Year-end cost question, any ERP.
-
-On December 20 you receive $50,000 of parts. The inbound freight bill for that shipment is $4,000 and arrives a week later. Most of the parts are still on the shelf at December 31.
-
-Where should that $4,000 go?
-
-A) Straight to freight expense in December
-B) Into the cost of the inventory as landed cost, so it hits cost of goods sold when the parts are sold
-C) Into January, since the bill arrived late
-D) Split evenly between December and January
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#Costing #YearEnd</description></item></channel></rss>
+#Shipping #Freight #SupplyChain</description></item></channel></rss>
