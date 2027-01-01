@@ -3,6 +3,22 @@
   "first_day": 31,
   "updated": "2027-01-01",
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app",
-  "quizzes": [],
+  "quizzes": [
+    {
+      "day": 31,
+      "date": "2027-01-01",
+      "title": "FX revaluation reversed on January 1",
+      "question": "On December 31 you ran foreign currency revaluation on open supplier invoices in euros. This morning your controller sees an entry dated January 1 that exactly reverses it. What's going on?",
+      "options": [
+        "A) It's a duplicate posting and should be deleted",
+        "B) It's normal. The unrealized gain or loss is reversed in the new period, so the real difference is measured at payment",
+        "C) Someone loaded the wrong exchange rate for January",
+        "D) The December period wasn't closed properly"
+      ],
+      "answer": "",
+      "explanation": "",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544845649574420480"
+    }
+  ],
   "players": []
 }

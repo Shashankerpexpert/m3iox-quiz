@@ -450,8 +450,8 @@
         "C) The warehouse is still locked from the year-end count",
         "D) The supplier was blocked during the December cleanup"
       ],
-      "answer": "",
-      "explanation": "",
+      "answer": "B) The 2027 accounting periods haven't been set up or opened for that division",
+      "explanation": "M3 only accepts transactions in an open accounting period. If the 2027 periods weren't created and opened before the new year, the first January transaction fails, even though nothing else changed.",
       "post": "https://www.linkedin.com/feed/update/urn:li:share:7544480997560524801"
     }
   ],
