@@ -558,9 +558,24 @@
         "C) The warehouse is still locked from the year-end count",
         "D) The supplier was blocked during the December cleanup"
       ],
+      "answer": "B) The 2027 accounting periods haven't been set up or opened for that division",
+      "explanation": "M3 only accepts transactions in an open accounting period. If the 2027 periods weren't created and opened before the new year, the first January transaction fails, even though nothing else changed.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544480997560524801"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-01",
+      "title": "FX revaluation reversed on January 1",
+      "question": "On December 31 you ran foreign currency revaluation on open supplier invoices in euros. This morning your controller sees an entry dated January 1 that exactly reverses it. What's going on?",
+      "options": [
+        "A) It's a duplicate posting and should be deleted",
+        "B) It's normal. The unrealized gain or loss is reversed in the new period, so the real difference is measured at payment",
+        "C) Someone loaded the wrong exchange rate for January",
+        "D) The December period wasn't closed properly"
+      ],
       "answer": "",
       "explanation": "",
-      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544480997560524801"
+      "post": "https://www.linkedin.com/feed/update/urn:li:share:7544845649574420480"
     }
   ],
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app"

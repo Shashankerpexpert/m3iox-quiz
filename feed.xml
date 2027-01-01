@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</guid><pubDate>Thu, 31 Dec 2026 17:52:00 -0600</pubDate><description>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>M3IOX posts</title><link>https://shashankerpexpert.github.io/m3iox-quiz/</link><description>ERP, Infor M3, WMS and supply chain posts from M3IOX</description><language>en-us</language><item><title>Quiz: New year, new season. Everyone starts from zero today.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2027-01-01-2-game-fx-reval-reversal.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2027-01-01-2-game-fx-reval-reversal.html</guid><pubDate>Fri, 01 Jan 2027 13:22:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. The 2027 accounting periods hadn&#x27;t been set up or opened for that division. M3 only takes transactions in an open period, so the first January receipt fails even though nothing else changed.
+
+New year, new season. Everyone starts from zero today.
+
+First question of 2027, any ERP.
+
+On December 31 you ran foreign currency revaluation on open supplier invoices in euros. This morning your controller sees an entry dated January 1 that exactly reverses it.
+
+What&#x27;s going on?
+
+A) It&#x27;s a duplicate posting and should be deleted
+B) It&#x27;s normal. The unrealized gain or loss is reversed in the new period, so the real difference is measured at payment
+C) Someone loaded the wrong exchange rate for January
+D) The December period wasn&#x27;t closed properly
+
+Comment your letter, then lock it in on the leaderboard. The link is in the first comment.
+
+#ERP #MonthEnd</description></item><item><title>Happy New Year. One rule that quietly started today if you move goods through India.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2027-01-01-1-india-customs-warehousing.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2027-01-01-1-india-customs-warehousing.html</guid><pubDate>Fri, 01 Jan 2027 07:47:00 -0600</pubDate><description>Happy New Year. One rule that quietly started today if you move goods through India.
+
+India&#x27;s new customs warehousing rules took effect January 1. Goods moving between bonded warehouses now need electronic cargo tracking, with e-locks or e-seals. Warehouses also have to keep digital inventory records and file monthly reports online.
+
+For anyone with stock sitting in a bonded warehouse there, this is really a data problem.
+
+If your inventory lives in a spreadsheet next to the ERP, monthly online reporting gets painful fast. Every move between warehouses now has a trail. And when the customs numbers and your ERP numbers don&#x27;t match, someone has to explain why.
+
+A few things I&#x27;d check this month:
+
+Does your ERP or WMS track bonded stock separately from duty-paid stock?
+
+Can you pull movements by warehouse and date without rebuilding the report by hand every month?
+
+Does your 3PL or warehouse partner in India already have the tracking seals sorted?
+
+Rules like this tend to spread. Good inventory data is cheaper than a surprise audit.
+
+Anyone here running bonded warehouses in India? How ready were you for today?
+
+#CustomsCompliance #Warehousing #SupplyChain</description></item><item><title>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-31-3-feature-ai-agents-erp-2027.html</guid><pubDate>Thu, 31 Dec 2026 17:52:00 -0600</pubDate><description>A lot of companies will connect an AI assistant to their ERP in 2027. Some already have.
 
 Before you do, three questions I&#x27;d ask.
 
@@ -202,59 +239,4 @@ The right answer depends on volume, complexity and who will support it. Not on w
 
 What made you choose your current WMS, or decide you didn&#x27;t need one?
 
-#WMS #Warehouse #SupplyChain</description></item><item><title>Quiz: Infor M3 Tuesday, year-end edition.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-2-game-m3-delivered-not-invoiced.html</guid><pubDate>Tue, 29 Dec 2026 13:19:00 -0600</pubDate><description>Yesterday&#x27;s answer: B. Inbound freight goes into the inventory cost as landed cost, so it reaches cost of goods sold when the parts are sold.
-
-Leaderboard right now: Kelly Noto 36, Abhishek Agrawal 22, Disha Gaikwad 4.
-
-Infor M3 Tuesday, year-end edition.
-
-It&#x27;s December 31. A big batch of customer orders shipped on the 30th and the deliveries were reported in M3. But the invoicing job didn&#x27;t run, so those order lines are sitting as delivered but not invoiced. Finance is about to close December.
-
-What should happen?
-
-A) Leave it. They&#x27;ll be invoiced in January and it evens out
-B) Run invoicing for the delivered lines and check the delivered-but-not-invoiced list before closing December
-C) Reverse the deliveries and ship them again in January
-D) Post a manual journal for the sales and skip the invoices
-
-Comment your letter, then lock it in on the leaderboard so it counts:
-shashankerpexpert.github.io/m3iox-quiz
-
-#InforM3 #YearEnd</description></item><item><title>The M3IOX Brief, Issue 2: ERP jobs for the last week of the year.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-7-company-brief-2.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-7-company-brief-2.html</guid><pubDate>Tue, 29 Dec 2026 07:47:00 -0600</pubDate><description>The M3IOX Brief, Issue 2: ERP jobs for the last week of the year.
-
-First, five openings our own recruiting team is filling right now:
-
-Senior Techno-Functional Consultant, Oracle OTM, Miami (hybrid, contract-to-hire)
-Business Systems Analyst, Grain Marketing, Minneapolis (hybrid)
-Senior Business Analyst, Healthcare Payer (C2C)
-Enterprise Architect, Healthcare, New York (hybrid)
-Mechanical Engineer, Mossville, IL (12 months)
-
-Send your resume to joinus@m3iox.com with the role in the subject.
-
-Then we checked the job boards: 8 Infor M3 roles this week, including a lead consultant (remote), functional roles in Pennsylvania and Seattle, a CloudSuite technical role and an M3 implementation project manager. Plus SAP S/4HANA and NetSuite openings.
-
-Full list with links:
-shashankerpexpert.github.io/m3iox-quiz/brief/issue-2.html
-
-Know someone looking? Tag them below. Hiring for M3 or ERP? Send your opening to contact@m3iox.com and we&#x27;ll list it free.
-
-And thank you. This page just passed 1,000 followers.
-
-#InforM3 #ERPJobs #Hiring</description></item><item><title>If you booked ocean freight in December, check whether it&#x27;s really priced in December.</title><link>https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-1-january-surcharges.html</link><guid isPermaLink="true">https://shashankerpexpert.github.io/m3iox-quiz/posts/2026-12-29-1-january-surcharges.html</guid><pubDate>Tue, 29 Dec 2026 07:47:00 -0600</pubDate><description>If you booked ocean freight in December, check whether it&#x27;s really priced in December.
-
-Globalior&#x27;s daily briefing pointed out something easy to miss this week. Carriers apply January surcharges differently. Some go by the loading date, others by the date the price is calculated. So a container booked in December can still pick up a January charge. One example from their surcharge tracker: CMA CGM peak season charges from China to West Africa of 400 per TEU to Senegal and 600 to Cotonou.
-
-Meanwhile, the US and China agreed on December 23 to extend their trade truce to July 10, which helps a bit with planning, if it holds.
-
-A few things worth doing before the new year:
-
-Ask your forwarder which date each surcharge is based on, for every booking that loads in early January.
-
-Make sure your ERP&#x27;s landed cost estimates for January receipts include the new surcharges, not December&#x27;s rates.
-
-Keep a simple list of what was quoted versus what was invoiced. Surcharge surprises are where freight budgets quietly leak.
-
-Have you had a December booking hit with a January charge before?
-
-#Shipping #Freight #SupplyChain</description></item></channel></rss>
+#WMS #Warehouse #SupplyChain</description></item></channel></rss>
