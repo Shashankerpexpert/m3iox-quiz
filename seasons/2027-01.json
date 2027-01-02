@@ -1,7 +1,7 @@
 {
   "season": "2027-01",
   "first_day": 31,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "answers_api": "https://quiz-api-production-aa7dad61.up.railway.app",
   "quizzes": [
     {
